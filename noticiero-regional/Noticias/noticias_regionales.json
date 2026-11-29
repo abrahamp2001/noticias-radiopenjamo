@@ -24,12 +24,20 @@
     "resumen": "Los gobiernos de Abasolo y Guanajuato firmaron el 26 de noviembre un convenio para crear la Unidad Municipal de Atención a Víctimas. La medida busca acercar orientación, atención y acompañamiento…"
   },
   {
-    "prioridad": 0,
-    "titulo": "Todavía puedes hacer esa llamada",
-    "fecha": "27/11/2026 21:57",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/todavia-puedes-hacer-esa-llamada/",
-    "resumen": "Un minuto para ti · PénjamoTV A veces, mientras lavas las dos tazas de la cena, te acuerdas de alguien. Piensas: «El domingo le marco, cuando tenga algo que contarle».…"
+    "prioridad": 2,
+    "titulo": "Lluvias dejan encharcamientos en Irapuato, pero Japami descarta riesgos",
+    "fecha": "28/11/2026 21:30",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/nov/28/lluvias-dejan-encharcamientos-en-irapuato-pero-japami-descarta-riesgos-172658.html",
+    "resumen": "Las lluvias en Irapuato dejaron encharcamientos en distintos puntos y un cierre menor, aunque Japami descartó zonas de riesgo alto"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Zoológico de Irapuato descarta casos de gripe aviar y mantiene vigilancia sanitaria",
+    "fecha": "28/11/2026 21:21",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/nov/28/zoologico-de-irapuato-descarta-casos-de-gripe-aviar-y-mantiene-vigilancia-sanitaria-172657.html",
+    "resumen": "El Zoológico de Irapuato descartó casos positivos o sospechosos de influenza aviar H5N1 en sus especies y mantiene vigilancia sanitaria"
   },
   {
     "prioridad": 2,
@@ -110,37 +118,5 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/si-vas-a-tomar-no-manejes-irapuato-alista-operativos-para-reducir-accidentes-durante-las-fiestas-33352529",
     "resumen": "Movilidad y Transporte presentará una estrategia interinstitucional para prevenir percances durante diciembre; el director defendió los alcoholímetros"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato quiere jugar en las grandes ligas: va por más conciertos y eventos en 2027",
-    "fecha": "28/11/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/hoteleros-de-irapuato-buscaran-atraer-mas-eventos-en-2027-33341316",
-    "resumen": "El sector busca consolidar al municipio como sede de competencias deportivas y espectáculos para elevar la ocupación y la derrama económica; la apuesta será salir a buscar organizadores y promover el destino."
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Acumula Guanajuato diez denuncias por campañas anticipadas previo a comicios de 2027",
-    "fecha": "27/11/2026 21:50",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/vida-publica/2026/nov/27/acumula-guanajuato-diez-denuncias-por-campanas-anticipadas-previo-a-comicios-de-2027-172610.html",
-    "resumen": "Existen cuatro indagatorias iniciadas contra actores políticos de Dolores Hidalgo, así como dos casos contra aspirantes a las alcaldías de Irapuato y León"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Se incendia un tráiler frigorífico en la Carretera Federal 45, cerca de Fipasi",
-    "fecha": "27/11/2026 20:49",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/nov/27/se-incendia-un-trailer-frigorifico-en-la-carretera-federal-45-cerca-de-fipasi-172602.html",
-    "resumen": "Un tráiler frigorífico se incendió alrededor de las 6:00 de la tarde de este viernes en la Carretera Federal 45, en el tramo Silao-Irapuato"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Reconocen a profesionistas y colegios en el Cuarto Congreso de Profesionistas de Guanajuato",
-    "fecha": "27/11/2026 20:32",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/nov/27/reconocen-a-profesionistas-y-colegios-en-el-cuarto-congreso-de-profesionistas-de-guanajuato-172598.html",
-    "resumen": "En el Cuarto Congreso de Profesionistas del Estado de Guanajuato, realizado este viernes en el Inforum de Irapuato, se reconocieron la trayectoria, preparación y aportaciones de profesionistas de distintas disciplinas"
   }
 ]
