@@ -25,35 +25,19 @@
   },
   {
     "prioridad": 0,
-    "titulo": "DIF Pénjamo orienta a madres de familia y estudiantes sobre alimentación equilibrada",
-    "fecha": "27/11/2026 21:29",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/dif-penjamo-orienta-a-madres-de-familia-y-estudiantes-sobre-alimentacion-equilibrada/",
-    "resumen": "Pénjamo, Guanajuato. El DIF Municipal de Pénjamo brindó orientación alimentaria a madres de familia y estudiantes con el propósito de fomentar hábitos saludables en la vida diaria. De acuerdo con…"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Porcicultores de Abasolo en “crisis” por precio del cerdo",
-    "fecha": "27/11/2026 16:31",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/porcicultores-de-abasolo-en-crisis-por-precio-del-cerdo/",
-    "resumen": "Por Christopher Rodríguez. Abasolo, Guanajuato.- Jorge Alberto Martínez García, presidente de la Asociación de Porcicultores de Abasolo informó que están a la espera de definir las acciones para defender el precio del cerdo en pie. El porcicultor, mencionó que será durante el próximo encuentro nacional cuando determinen los pasos a seguir, porque adelantó que la …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Fallas geológicas mantienen en alerta a vecinos de Abasolo",
-    "fecha": "27/11/2026 16:16",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/fallas-geologicas-mantienen-en-alerta-a-vecinos-de-abasolo/",
-    "resumen": "Por Christopher Rodríguez. Abasolo, Guanajuato.- Las fallas geológicas que atraviesan el municipio de Abasolo mantienen preocupados a sus habitantes. En distintas zonas se han reportado grietas en viviendas, daños en calles y movimientos de tierra que generan incertidumbre entre los vecinos. De acuerdo con el Atlas de Riesgo municipal, Abasolo cuenta con ocho fallas geológicas …"
-  },
-  {
-    "prioridad": 0,
     "titulo": "Todavía puedes hacer esa llamada",
     "fecha": "27/11/2026 21:57",
     "fuente": "Pénjamo TV",
     "url": "https://www.penjamotv.com/todavia-puedes-hacer-esa-llamada/",
     "resumen": "Un minuto para ti · PénjamoTV A veces, mientras lavas las dos tazas de la cena, te acuerdas de alguien. Piensas: «El domingo le marco, cuando tenga algo que contarle».…"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Refuerzan vigilancia en ligas de futbol de Irapuato tras ataque en campos Estrella",
+    "fecha": "28/11/2026 16:51",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/refuerzan-vigilancia-en-ligas-de-futbol-de-irapuato-tras-ataque-en-campos-estrella/",
+    "resumen": "Irapuato, Guanajuato.- Tras el ataque armado registrado en los campos de futbol Estrella, que dejó un hombre sin vida y varios lesionados, la Policía Municipal informó que mantiene presencia y acompañamiento durante las jornadas deportivas de las ligas de futbol en Irapuato. Ataque armado en campos de futbol Estrella deja un muerto y varios heridos …"
   },
   {
     "prioridad": 2,
@@ -83,7 +67,7 @@
     "prioridad": 2,
     "titulo": "¡Inician los Tradicionales Barrios de Irapuato este 30 de noviembre!",
     "fecha": "28/11/2026 12:05",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/inician-los-tradicionales-barrios-de-irapuato-este-30-de-noviembre/",
     "resumen": "Irapuato, Guanajuato.- Los Tradicionales Barrios de Irapuato arrancan este lunes 30 de noviembre y se extenderán durante todo diciembre, con celebraciones en diferentes colonias, calles y fraccionamientos del municipio. La temporada comenzará en Rinconada de los Fresnos, Residencial Floresta, Las Carmelitas, UCOPI y Emiliano Zapata III, para continuar diariamente con nuevas sedes hasta cerrar el …"
   },
@@ -91,7 +75,7 @@
     "prioridad": 2,
     "titulo": "Extorsión y narcomenudeo aumentan en Irapuato durante octubre de 2026",
     "fecha": "28/11/2026 11:28",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/extorsion-y-narcomenudeo-aumentan-en-irapuato-durante-octubre-de-2026/",
     "resumen": "Irapuato, Guanajuato.- La extorsión y el narcomenudeo registraron un incremento durante octubre de 2026 en Irapuato, de acuerdo con el reporte de incidencia delictiva presentado por el Observatorio Ciudadano Irapuato ¿Cómo Vamos? El informe señala que ambos delitos aumentaron respecto a octubre de 2025, con incrementos de 63por ciento en extorsión y 77 por ciento …"
   },
@@ -99,7 +83,7 @@
     "prioridad": 2,
     "titulo": "Valencianita y Cañada de la Muerte se enfrentarán en Torneo de béisbol",
     "fecha": "28/11/2026 10:36",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/valencianita-y-canada-de-la-muerte-se-enfrentaran-en-torneo-de-beisbol/",
     "resumen": "Por Christopher Rodríguez. Irapuato, Guanajuato.- La Liga Rural de Béisbol de Irapuato anunció un nuevo encuentro correspondiente al Torneo 15-20 años, donde los equipos Valencianita y Cañada de la Muerte se enfrentarán este sábado 28 de noviembre, a las 3:00 de la tarde. De acuerdo con el rol de juegos, Valencianita aparecerá como equipo local, mientras que Cañada …"
   },
