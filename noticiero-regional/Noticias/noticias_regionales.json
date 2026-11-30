@@ -1,6 +1,22 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Job Gallardo anuncia donación de terrenos por más de 100 millones de pesos para Abasolo",
+    "fecha": "29/11/2026 16:51",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/job-gallardo-anuncia-donacion-de-terrenos-por-mas-de-100-millones-de-pesos-para-abasolo/",
+    "resumen": "Abasolo, Guanajuato.- El alcalde de Abasolo, Job Gallardo, anunció que logró concretar la donación de diversos terrenos cuyo valor estimó en más de 100 millones de pesos, los cuales serán destinados a proyectos de infraestructura y espacios públicos para el municipio. A través de sus redes sociales, el presidente municipal informó que los predios permitirán …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Volcadura deja varias personas lesionadas en carretera, en Pénjamo",
+    "fecha": "29/11/2026 16:35",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/volcadura-deja-varias-personas-lesionadas-en-carretera-en-penjamo/",
+    "resumen": "Pénjamo, Guanajuato.- Un accidente tipo volcadura dejó varias personas lesionadas sobre la carretera federal 1110, a la altura del entronque con la carretera a Corralejo. Ante el percance, se pide a los automovilistas extremar precauciones al circular por la zona. Hasta el momento no se han dado a conocer mayores detalles sobre las personas lesionadas …"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Entregan primera etapa de pavimentación en Agua Tibia de Ayala, Pénjamo",
     "fecha": "29/11/2026 09:08",
     "fuente": "Pénjamo TV",
@@ -22,6 +38,22 @@
     "fuente": "Pénjamo TV",
     "url": "https://www.penjamotv.com/jennifer-alatorre-se-registra-en-la-contienda-interna-de-morena-por-el-distrito-xviii/",
     "resumen": "La regidora de Pénjamo busca la coordinación distrital local del partido, rumbo a las elecciones de 2027."
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Cabildo de Huanímaro presenta queja formal contra el contralor Jesús Ignacio Jaime",
+    "fecha": "29/11/2026 19:21",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/nov/29/cabildo-de-huanimaro-presenta-queja-formal-contra-el-contralor-jesus-ignacio-jaime-172707.html",
+    "resumen": "El Cabildo de Huanímaro realizó una queja formal en contra de Jesús Ignacio Jaime, contralor municipal, por dos acusaciones que el síndico Gustavo Núñez y varios regidores presentaron"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Asesinan a dos hombres en campo de fútbol de Campestre Hurtado en Irapuato",
+    "fecha": "29/11/2026 18:45",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/nov/29/asesinan-a-dos-hombres-en-campo-de-futbol-de-campestre-hurtado-en-irapuato-172704.html",
+    "resumen": "Dos hombres fueron atacados a balazos por sujetos en motocicleta en la colonia Campestre Hurtado; la Fiscalía investiga el doble homicidio"
   },
   {
     "prioridad": 2,
@@ -49,6 +81,14 @@
   },
   {
     "prioridad": 2,
+    "titulo": "Por segundo domingo consecutivo, un ataque armado deja víctimas en campos de fútbol de Irapuato",
+    "fecha": "29/11/2026 13:36",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/por-segundo-domingo-consecutivo-un-ataque-armado-deja-victimas-en-campos-de-futbol-de-irapuato-33373907",
+    "resumen": "Un ataque armado en campos de fútbol de Irapuato dejó dos hombres asesinados en Fresygol, una semana después de otro homicidio en La Estrella"
+  },
+  {
+    "prioridad": 2,
     "titulo": "Muere Luis tras sufrir un accidente en motocicleta sobre la avenida Obregón, Irapuato",
     "fecha": "29/11/2026 13:33",
     "fuente": "Periódico Correo",
@@ -70,6 +110,14 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/irapuato/2026/nov/29/protestan-animalistas-contra-eutanasias-en-cani-de-irapuato-exigen-nuevo-reglamento-172677.html",
     "resumen": "Colectivos, asociaciones y rescatistas demandan que el Gobierno de Irapuato emita una declaratoria de cero eutanasias y garantizar la protección animal"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "79 personas fueron detenidas en Irapuato del 22 al 28 de noviembre",
+    "fecha": "29/11/2026 11:40",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/79-personas-fueron-detenidas-en-irapuato-del-22-al-28-de-noviembre-33372089",
+    "resumen": "79 personas detenidas en Irapuato, 17 vehículos asegurados y 48 dosis de presunta droga dejó el operativo del 22 al 28 de noviembre"
   },
   {
     "prioridad": 2,
@@ -110,37 +158,5 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/linces-coyotes-y-aves-la-vida-silvestre-que-esconde-el-cerro-de-arandas-en-irapuato-33359467",
     "resumen": "En el Área Natural Protegida también fueron hallados vestigios de antiguas culturas y que fueron de importancia para la identidad de Irapuato"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Que las revisiones no terminen en conflictos: Irapuato busca acuerdos con los anexos",
-    "fecha": "29/11/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/que-las-revisiones-no-terminen-en-conflictos-irapuato-busca-acuerdos-con-los-anexos-33353729",
-    "resumen": "El municipio plantea trabajar con los centros de rehabilitación para coordinar la actuación de las autoridades, atender las preocupaciones de los establecimientos y proteger a las personas internadas"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Lluvias dejan encharcamientos en Irapuato, pero Japami descarta riesgos",
-    "fecha": "28/11/2026 21:30",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/nov/28/lluvias-dejan-encharcamientos-en-irapuato-pero-japami-descarta-riesgos-172658.html",
-    "resumen": "Las lluvias en Irapuato dejaron encharcamientos en distintos puntos y un cierre menor, aunque Japami descartó zonas de riesgo alto"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Zoológico de Irapuato descarta casos de gripe aviar y mantiene vigilancia sanitaria",
-    "fecha": "28/11/2026 21:21",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/nov/28/zoologico-de-irapuato-descarta-casos-de-gripe-aviar-y-mantiene-vigilancia-sanitaria-172657.html",
-    "resumen": "El Zoológico de Irapuato descartó casos positivos o sospechosos de influenza aviar H5N1 en sus especies y mantiene vigilancia sanitaria"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Refuerzan vigilancia en ligas de futbol de Irapuato tras ataque en campos Estrella",
-    "fecha": "28/11/2026 16:51",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/refuerzan-vigilancia-en-ligas-de-futbol-de-irapuato-tras-ataque-en-campos-estrella/",
-    "resumen": "Irapuato, Guanajuato.- Tras el ataque armado registrado en los campos de futbol Estrella, que dejó un hombre sin vida y varios lesionados, la Policía Municipal informó que mantiene presencia y acompañamiento durante las jornadas deportivas de las ligas de futbol en Irapuato. Ataque armado en campos de futbol Estrella deja un muerto y varios heridos …"
   }
 ]
