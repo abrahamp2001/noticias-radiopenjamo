@@ -25,14 +25,6 @@
   },
   {
     "prioridad": 0,
-    "titulo": "PAN Guanajuato perfila a sus nueve defensores para 2027; Erandi Bermúdez, por Pénjamo",
-    "fecha": "29/11/2026 06:00",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/pan-guanajuato-perfila-a-sus-nueve-defensores-para-2027-erandi-bermudez-por-penjamo/",
-    "resumen": "La dirigencia estatal perfila a nueve liderazgos para las alcaldías de 2027; las candidaturas aún deberán formalizarse."
-  },
-  {
-    "prioridad": 0,
     "titulo": "Jennifer Alatorre se registra en la contienda interna de Morena por el Distrito XVIII",
     "fecha": "29/11/2026 08:55",
     "fuente": "Pénjamo TV",
@@ -49,11 +41,51 @@
   },
   {
     "prioridad": 2,
+    "titulo": "Dicen que la gente no sale, pero los eventos están a reventar: Lorena Alfaro",
+    "fecha": "30/11/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/dicen-que-la-gente-no-sale-pero-los-eventos-estan-a-reventar-lorena-alfaro-33368797",
+    "resumen": "La alcaldesa de Irapuato rechazó que la ciudad esté vacía por temor de sus habitantes a salir a las calles y destacó la asistencia a eventos culturales, deportivos y empresariales, entre ellos la Expo Agroalimentaria, que reunió a 162 mil personas"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Karen Guerra llama a vigilar presupuesto de Irapuato ante elecciones de 2027",
+    "fecha": "30/11/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/karen-guerra-llama-a-vigilar-presupuesto-de-irapuato-ante-elecciones-de-2027-33367387",
+    "resumen": "La síndica Karen Guerra señaló que los recursos municipales deberán responder a las necesidades ciudadanas y evitar la creación de padrones clientelares; destacó la atención a becas, servicios públicos y sectores vulnerables"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Asesinan a balazos a dos hombres en campos de fútbol de la colonia San Gabriel, en Irapuato",
+    "fecha": "29/11/2026 21:46",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/asesinan-a-balazos-a-dos-hombres-en-campos-de-futbol-de-la-colonia-san-gabriel-en-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Dos hombres fueron asesinados a balazos la tarde de este domino en los campos de fútbol de la colonia San Gabriel, ubicados a un costado de la clínica del ISSSTE. De acuerdo con los reportes, dos sujetos armados que viajaban en una motocicleta llegaron al lugar y dispararon contra las víctimas, quienes quedaron …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Hundimientos y baches complican el paso en calle 5 de Febrero en Irapuato",
+    "fecha": "29/11/2026 20:26",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/nov/29/hundimientos-y-baches-complican-el-paso-en-calle-5-de-febrero-en-irapuato-172714.html",
+    "resumen": "Vecinos atribuyen el deterioro al paso constante del transporte público y piden atender la vialidad ante el riesgo para automovilistas y ciclistas"
+  },
+  {
+    "prioridad": 2,
     "titulo": "Asesinan a dos hombres en campo de fútbol de Campestre Hurtado en Irapuato",
     "fecha": "29/11/2026 18:45",
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/seguridad/2026/nov/29/asesinan-a-dos-hombres-en-campo-de-futbol-de-campestre-hurtado-en-irapuato-172704.html",
     "resumen": "Dos hombres fueron atacados a balazos por sujetos en motocicleta en la colonia Campestre Hurtado; la Fiscalía investiga el doble homicidio"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Mateo Flores, de Freseros de Irapuato, entra al equipo ideal de la Minicopa 2026 Sub-14",
+    "fecha": "29/11/2026 16:11",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/deportes/mateo-flores-de-freseros-de-irapuato-entra-al-equipo-ideal-de-la-minicopa-2026-sub-14-33374463",
+    "resumen": "Los Soles de Mexicali derrotaron 86-41 a las Panteras de Aguascalientes y conquistaron la Minicopa 2026 sub-14 de basquetbol"
   },
   {
     "prioridad": 2,
@@ -126,37 +158,5 @@
     "fuente": "Notus",
     "url": "https://notus.com.mx/motociclista-pierde-la-vida-en-accidente-en-el-paso-a-desnivel-de-obregon-en-irapuato/",
     "resumen": "Irapuato, Guanajuato.- Un motociclista identificado como Luis Sánchez perdió la vida durante un accidente registrado alrededor de las 2 de la madrugada de este domingo, cuando circulaba por el paso a desnivel de Obregón, en dirección al bulevar Solidaridad. De acuerdo con los primeros reportes, el hombre viajaba a bordo de una motocicleta y sufrió …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Animalistas de Irapuato exigen documento oficial que garantice cero eutanasias para control animal",
-    "fecha": "29/11/2026 08:32",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/animalistas-de-irapuato-exigen-documento-oficial-que-garantice-cero-eutanasias-para-control-animal-33368534",
-    "resumen": "Colectivos y rescatistas marcharon del Parque Irekua a la Presidencia Municipal para pedir transparencia por el presunto sacrificio de 30 mil animales entre 2017 y 2026"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Se despide noviembre con frío en Irapuato; prevén mínimas de siete grados",
-    "fecha": "29/11/2026 07:10",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/se-despide-noviembre-con-frio-en-irapuato-preven-minimas-de-siete-grados-33367063",
-    "resumen": "Protección Civil alertó por posibles heladas y bancos de niebla en comunidades y zonas altas; también se esperan rachas de viento de hasta 34 kilómetros por hora"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Balean a tres hombres en Irapuato; vecinos los llevan al hospital en sus vehículos",
-    "fecha": "29/11/2026 06:21",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/balean-a-tres-hombres-en-irapuato-vecinos-los-llevan-al-hospital-en-sus-vehiculos-33366255",
-    "resumen": "Las víctimas se encontraban reunidas en la calle Santa Clara, de la colonia El Milagro, cuando fueron atacadas a balazos desde un automóvil blanco"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Linces, coyotes y aves: la vida silvestre que esconde el Cerro de Arandas en Irapuato",
-    "fecha": "29/11/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/linces-coyotes-y-aves-la-vida-silvestre-que-esconde-el-cerro-de-arandas-en-irapuato-33359467",
-    "resumen": "En el Área Natural Protegida también fueron hallados vestigios de antiguas culturas y que fueron de importancia para la identidad de Irapuato"
   }
 ]
