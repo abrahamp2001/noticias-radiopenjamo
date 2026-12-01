@@ -1,6 +1,46 @@
 [
   {
     "prioridad": 0,
+    "titulo": "¡Pénjamo tendrá pista de hielo esta Navidad!",
+    "fecha": "01/12/2026 12:52",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/penjamo-tendra-pista-de-hielo-esta-navidad/",
+    "resumen": "Pénjamo, Guanajuato.- Pénjamo contará con una pista de hielo y los penjamenses no tendrán que viajar para patinar sobre hielo. Como parte del Festival y Villa Navideña Pénjamo 2026, el municipio contará con su propia pista de hielo, una atracción que se presenta como “un pedacito del Polo Norte” en el pueblo. Así lo anunció …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Pénjamo inicia rehabilitación de dos caminos rurales con inversión de 11.7 millones de pesos",
+    "fecha": "01/12/2026 10:57",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/penjamo-rehabilitacion-caminos-rurales-palo-verde-chincual/",
+    "resumen": "Los trabajos en Palo Verde y en el tramo Colonia Morelos–San José del Chincual abarcan 3.18 kilómetros, informó el municipio."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Pénjamo arranca rehabilitación de dos caminos rurales con inversión superior a 11.7 millones de pesos",
+    "fecha": "01/12/2026 10:17",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/penjamo-arranca-rehabilitacion-de-dos-caminos-rurales-con-inversion-superior-a-11-7-millones-de-pesos/",
+    "resumen": "Pénjamo, Guanajuato.- Con una inversión conjunta superior a los 11 millones 745 mil pesos, el Gobierno Municipal de Pénjamo y la Secretaría del Campo de Guanajuato iniciaron la segunda etapa de rehabilitación de dos caminos rurales en las comunidades de Palo Verde y Colonia Morelos-San José del Chincual, obras que beneficiarán directamente a 2 mil …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Empleo, seguridad y apoyo al campo, las urgencias de Pénjamo: Erandi Bermúdez",
+    "fecha": "01/12/2026 08:33",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/empleo-seguridad-y-apoyo-al-campo-las-urgencias-de-penjamo-erandi-bermudez-33396299",
+    "resumen": "El diputado local del PAN y exalcalde de Pénjamo señaló que el municipio requiere atraer inversiones, generar oportunidades laborales para los jóvenes, fortalecer la producción agrícola y mejorar las condiciones de seguridad"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Destinan más de 11 millones de pesos a caminos rurales de tres comunidades de Pénjamo",
+    "fecha": "01/12/2026 06:19",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/destinan-mas-de-11-millones-de-pesos-a-caminos-rurales-de-tres-comunidades-de-penjamo-33393941",
+    "resumen": "Los trabajos representan una inversión superior a los 11.7 millones de pesos y beneficiarán directamente a 2 mil 897 habitantes de estas localidades rurales"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Pénjamo desplaza a Irapuato como epicentro del huachicol",
     "fecha": "01/12/2026 02:14",
     "fuente": "Periódico Correo",
@@ -43,7 +83,7 @@
     "prioridad": 0,
     "titulo": "Abasolo reúne a representantes regionales para impulsar oportunidades para las juventudes",
     "fecha": "30/11/2026 16:29",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/abasolo-reune-a-representantes-regionales-para-impulsar-oportunidades-para-las-juventudes/",
     "resumen": "Abasolo, Guanajuato.- Con la participación de representantes del Instituto Mexicano de la Juventud (IMJUVE) y de distintas instancias municipales, Abasolo fue sede de una reunión regional enfocada en fortalecer las acciones y generar mayores oportunidades para las juventudes de Guanajuato. En el encuentro estuvo presente Arturo Rangel, territorial del estado de Guanajuato del Instituto Mexicano …"
   },
@@ -67,7 +107,7 @@
     "prioridad": 0,
     "titulo": "Gobierno de Abasolo y Gas Noel preparan Macro Simulacro de Emergencia de Gas LP",
     "fecha": "30/11/2026 16:16",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/gobierno-de-abasolo-y-gas-noel-preparan-macro-simulacro-de-emergencia-de-gas-lp/",
     "resumen": "Abasolo, Guanajuato.- Con la participación de distintas corporaciones de emergencia, la Coordinación de Protección Civil de Abasolo y la empresa Gas Noel realizaron una reunión de trabajo para establecer las bases del próximo Macro Simulacro de Emergencia de Gas LP, ejercicio que busca fortalecer la prevención y mejorar la capacidad de respuesta ante posibles situaciones …"
   },
@@ -75,7 +115,7 @@
     "prioridad": 0,
     "titulo": "Entregan despensas del programa Familias Fuertes a hogares de Abasolo",
     "fecha": "30/11/2026 16:04",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/entregan-despensas-del-programa-familias-fuertes-a-hogares-de-abasolo/",
     "resumen": "Abasolo, Guanajuato. Familias beneficiarias del programa Familias Fuertes recibieron una nueva entrega mensual de despensas en Abasolo, como parte de los apoyos alimentarios que buscan contribuir a la economía de los hogares del municipio. La jornada se llevó a cabo en las instalaciones del Centro Gerontológico, donde el presidente municipal, Job Gallardo, acompañó a las …"
   },
@@ -89,74 +129,34 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Estudiantes de la Zona Escolar 120 participan en Competencia de Léxico en Pénjamo",
-    "fecha": "30/11/2026 09:54",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/competencia-lexico-zona-escolar-120-penjamo/",
-    "resumen": "La actividad buscó ampliar el vocabulario de niñas y niños y fortalecer su confianza al expresarse."
+    "titulo": "Dejan cuerpo ’quemado’ de ‘abasolense’ en Pueblo Nuevo",
+    "fecha": "01/12/2026 11:16",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/dejan-cuerpo-quemado-de-abasolense-en-pueblo-nuevo/",
+    "resumen": "Pueblo Nuevo, Guanajuato.- El cuerpo de un hombre incinerado y con aparentes heridas de bala fue dejado en el entronque de la carretera Pueblo Nuevo-Huanímaro. De acuerdo con información extraoficial, la víctima sería presuntamente vecina de la comunidad de Zapote de Peralta, Abasolo. Los primeros reportes señalan que el hallazgo ocurrió cerca de las …"
   },
   {
-    "prioridad": 2,
-    "titulo": "Hombre muere apuñalado en la colonia San Cayetano de Luna I, Irapuato",
-    "fecha": "30/11/2026 23:43",
+    "prioridad": 1,
+    "titulo": "Dejan a hombre tirado a mitad de carretera entre Pueblo Nuevo y Huanímaro",
+    "fecha": "01/12/2026 12:44",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/nov/30/hombre-muere-apunalado-en-la-colonia-san-cayetano-de-luna-i-irapuato-172827.html",
-    "resumen": "Vecinos reportaron a un hombre herido en la calle Empresario; paramédicos confirmaron su muerte y extraoficialmente se informó de un detenido"
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/01/dejan-a-hombre-tirado-a-mitad-de-carretera-entre-pueblo-nuevo-y-huanimaro-172843.html",
+    "resumen": "El hallazgo fue en el entronque que comunica a los municipios de Pueblo Nuevo y Huanímaro; la víctima tenía quemaduras y heridas de bala"
   },
   {
-    "prioridad": 2,
-    "titulo": "Lorena Alfaro considera que no hay condiciones para retirar a las fuerzas federales de Irapuato",
-    "fecha": "30/11/2026 22:00",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/nov/30/lorena-alfaro-considera-que-no-hay-condiciones-para-retirar-a-las-fuerzas-federales-de-irapuato-172818.html",
-    "resumen": "La alcaldesa de Irapuato reconoció que no estuvo de acuerdo con la militarización, pero pidió que la presencia castrense sea temporal"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato recibirá el Festival Vikingo con música, danzas medievales y combates escénicos",
-    "fecha": "30/11/2026 20:58",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/nov/30/irapuato-recibira-el-festival-vikingo-con-musica-danzas-medievales-y-combates-escenicos-172806.html",
-    "resumen": "El Festival Vikingo llegará al parque Irekua de Irapuato el 5 de diciembre con música, danzas medievales, combates escénicos y actividades familiares"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "De las fresas a los festivales: Irapuato busca atraer más turistas",
-    "fecha": "30/11/2026 20:46",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/nov/30/de-las-fresas-a-los-festivales-irapuato-busca-atraer-mas-turistas-172803.html",
-    "resumen": "El sitio visitairapuato.mx concentra información sobre hoteles, restaurantes, atractivos y actividades para impulsar la promoción turística de la ciudad"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Asalto en el Libramiento Sur de Irapuato termina con el conductor de una camioneta muerto a balazos",
-    "fecha": "30/11/2026 20:22",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/nov/30/asalto-en-el-libramiento-sur-de-irapuato-termina-con-el-conductor-de-una-camioneta-muerto-a-balazos-172799.html",
-    "resumen": "Sujetos armados intentaron asaltarlo y le cerraron el paso; al tratar de huir, le dispararon frente a su esposa, quien sufrió crisis nerviosa"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Riña termina en tragedia: hombre muere apuñalado en San Cayetano de Luna I.",
-    "fecha": "30/11/2026 19:00",
+    "prioridad": 1,
+    "titulo": "Entre nacimientos y luces navideñas, Cuerámaro alista sus hogares para recibir a los migrantes",
+    "fecha": "01/12/2026 05:28",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/rina-en-irapuato-termina-con-un-hombre-muerto-detienen-a-presunto-agresor-33389324",
-    "resumen": "La pronta reacción de los policías municipales dio resultados cuando el presunto agresor fue localizado en la colonia San Miguelito, específicamente a la altura del mercadito de la calle Oaxaca en Irapuato"
+    "url": "https://oem.com.mx/elsoldeirapuato/local/entre-nacimientos-y-luces-navidenas-cueramaro-alista-sus-hogares-para-recibir-a-los-migrantes-33393192",
+    "resumen": "La temporada decembrina comenzó a reflejarse en la plaza principal de Cuerámaro, donde comerciantes instalaron puestos con figuras del nacimiento, luces, árboles y artículos de decoración navideña"
   },
   {
     "prioridad": 2,
-    "titulo": "Volcadura de camioneta que trasladaba mobiliario de oficina en el Libramiento Norte de Irapuato deja solo daños materiales",
-    "fecha": "30/11/2026 18:17",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/nov/30/volcadura-de-camioneta-que-trasladaba-mobiliario-de-oficina-en-el-libramiento-norte-de-irapuato-deja-solo-danos-materiales-172784.html",
-    "resumen": "El conductor perdió el control del vehículo, que derrapó y dio varias volteretas; él y sus acompañantes resultaron ilesos, aunque el tráfico se interrumpió por minutos"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Tras ataques armados, Irapuato reforzará la vigilancia en canchas de futbol amateur",
-    "fecha": "30/11/2026 17:39",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/nov/30/tras-ataques-armados-irapuato-reforzara-la-vigilancia-en-canchas-de-futbol-amateur-172780.html",
-    "resumen": "La alcaldesa Lorena Alfaro anunció que reforzará la vigilancia en canchas de futbol amateur tras los ataques en Irapuato que dejaron varias pérdidas"
+    "titulo": "Buscan regular consumo de alcohol en campos de futbol de Irapuato",
+    "fecha": "01/12/2026 13:42",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/buscan-regular-consumo-de-alcohol-en-campos-de-futbol-de-irapuato/",
+    "resumen": "Por Christopher Rodríguez. Irapuato, Guanajuato.- Regular la venta y el consumo de bebidas alcohólicas en los campos de futbol de Irapuato es una de las medidas que se plantean para prevenir hechos violentos en estos espacios deportivos, señaló Gerardo Barroso Rangel Secretario de Ayuntamiento de Irapuato. El funcionario consideró necesario atender esta situación desde los …"
   }
 ]
