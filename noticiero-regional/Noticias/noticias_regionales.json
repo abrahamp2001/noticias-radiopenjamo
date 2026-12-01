@@ -1,6 +1,22 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Pénjamo desplaza a Irapuato como epicentro del huachicol",
+    "fecha": "01/12/2026 02:14",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/01/penjamo-desplaza-a-irapuato-como-epicentro-del-huachicol-172828.html",
+    "resumen": "El municipio ubicado en los límites con Jalisco concentra más tomas clandestinas aseguradas que municipios que anteriormente encabezaban la incidencia"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Guardería del IMSS en Abasolo ayuda a niña de tres años a mejorar su lenguaje",
+    "fecha": "30/11/2026 21:52",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/nov/30/guarderia-del-imss-en-abasolo-ayuda-a-nina-de-tres-anos-a-mejorar-su-lenguaje-172815.html",
+    "resumen": "Una madre de Abasolo destacó los avances de su hija de tres años en el lenguaje tras ingresar a una guardería del IMSS en el municipio"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Dos jinetes desaparecen en Pénjamo y familiares temen que hayan caído al río Lerma",
     "fecha": "30/11/2026 21:07",
     "fuente": "Periódico Correo",
@@ -81,6 +97,14 @@
   },
   {
     "prioridad": 2,
+    "titulo": "Hombre muere apuñalado en la colonia San Cayetano de Luna I, Irapuato",
+    "fecha": "30/11/2026 23:43",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/nov/30/hombre-muere-apunalado-en-la-colonia-san-cayetano-de-luna-i-irapuato-172827.html",
+    "resumen": "Vecinos reportaron a un hombre herido en la calle Empresario; paramédicos confirmaron su muerte y extraoficialmente se informó de un detenido"
+  },
+  {
+    "prioridad": 2,
     "titulo": "Lorena Alfaro considera que no hay condiciones para retirar a las fuerzas federales de Irapuato",
     "fecha": "30/11/2026 22:00",
     "fuente": "Periódico Correo",
@@ -113,6 +137,14 @@
   },
   {
     "prioridad": 2,
+    "titulo": "Riña termina en tragedia: hombre muere apuñalado en San Cayetano de Luna I.",
+    "fecha": "30/11/2026 19:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/rina-en-irapuato-termina-con-un-hombre-muerto-detienen-a-presunto-agresor-33389324",
+    "resumen": "La pronta reacción de los policías municipales dio resultados cuando el presunto agresor fue localizado en la colonia San Miguelito, específicamente a la altura del mercadito de la calle Oaxaca en Irapuato"
+  },
+  {
+    "prioridad": 2,
     "titulo": "Volcadura de camioneta que trasladaba mobiliario de oficina en el Libramiento Norte de Irapuato deja solo daños materiales",
     "fecha": "30/11/2026 18:17",
     "fuente": "Periódico Correo",
@@ -126,37 +158,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/irapuato/2026/nov/30/tras-ataques-armados-irapuato-reforzara-la-vigilancia-en-canchas-de-futbol-amateur-172780.html",
     "resumen": "La alcaldesa Lorena Alfaro anunció que reforzará la vigilancia en canchas de futbol amateur tras los ataques en Irapuato que dejaron varias pérdidas"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato presenta nueva marca turística y plataforma digital para atraer visitantes",
-    "fecha": "30/11/2026 17:11",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/irapuato-presenta-nueva-marca-turistica-y-plataforma-digital-para-atraer-visitantes/",
-    "resumen": "Irapuato, Guanajuato.- Irapuato presentó su nueva identidad turística bajo el lema “Irapuato es el Destino”, acompañada de una plataforma digital que concentra información sobre atractivos, hoteles, restaurantes, actividades culturales y experiencias disponibles en el municipio, con el propósito de fortalecer su promoción a nivel nacional. La nueva marca y el sitio web fueron presentados por …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Los barrios se llenan de sabor y tradición en Hacienda de la Virgen",
-    "fecha": "30/11/2026 17:08",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/festejos-de-los-barrios-reunen-a-familias-en-hacienda-de-la-virgen-33388835",
-    "resumen": "Entre juegos mecánicos, antojitos mexicanos y ponche caliente, familias de Irapuato se reunieron para disfrutar de una de las celebraciones populares que mantienen vivas las costumbres de los barrios."
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato: Más del 90% de la población considera inseguro vivir en la ciudad; demandan a gobiernos atender crisis",
-    "fecha": "30/11/2026 16:01",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/nov/30/irapuato-mas-del-90-de-la-poblacion-considera-inseguro-vivir-en-la-ciudad-demandan-a-gobiernos-atender-crisis-172767.html",
-    "resumen": "Empresarios, profesionistas y asociaciones emitieron un posicionamiento con demandas a la gobernadora de Guanajuato para atender la inseguridad de Irapuato"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Aseguran tres autos y detienen a seis personas en Villas de Irapuato, Irapuato",
-    "fecha": "30/11/2026 15:37",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/nov/30/aseguran-tres-autos-y-detienen-a-seis-personas-en-villas-de-irapuato-irapuato-172765.html",
-    "resumen": "El operativo en la localidad de Irapuato se activó tras recibir reportes por detonaciones de arma de fuego y el ingreso de personas a domicilios"
   }
 ]
