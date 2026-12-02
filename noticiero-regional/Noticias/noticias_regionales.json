@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "DIF Pénjamo reporta 4,263 atenciones en nutrición, psicología y asesoría jurídica",
+    "fecha": "02/12/2026 09:22",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/dif-penjamo-reporta-4263-atenciones-2026/",
+    "resumen": "La atención psicológica concentró siete de cada diez servicios registrados por el DIF Municipal en su balance previo al cierre del año."
+  },
+  {
+    "prioridad": 0,
     "titulo": "Deudas por despidos obligan a Pénjamo a buscar recursos estatales",
     "fecha": "01/12/2026 19:26",
     "fuente": "Periódico Correo",
@@ -41,22 +49,6 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Pénjamo arranca rehabilitación de dos caminos rurales con inversión superior a 11.7 millones de pesos",
-    "fecha": "01/12/2026 10:17",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/penjamo-arranca-rehabilitacion-de-dos-caminos-rurales-con-inversion-superior-a-11-7-millones-de-pesos/",
-    "resumen": "Pénjamo, Guanajuato.- Con una inversión conjunta superior a los 11 millones 745 mil pesos, el Gobierno Municipal de Pénjamo y la Secretaría del Campo de Guanajuato iniciaron la segunda etapa de rehabilitación de dos caminos rurales en las comunidades de Palo Verde y Colonia Morelos-San José del Chincual, obras que beneficiarán directamente a 2 mil …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Empleo, seguridad y apoyo al campo, las urgencias de Pénjamo: Erandi Bermúdez",
-    "fecha": "01/12/2026 08:33",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/empleo-seguridad-y-apoyo-al-campo-las-urgencias-de-penjamo-erandi-bermudez-33396299",
-    "resumen": "El diputado local del PAN y exalcalde de Pénjamo señaló que el municipio requiere atraer inversiones, generar oportunidades laborales para los jóvenes, fortalecer la producción agrícola y mejorar las condiciones de seguridad"
-  },
-  {
-    "prioridad": 0,
     "titulo": "Buscan a 2 penjamenses en el río Lerma; uno de sus caballos regresó solo",
     "fecha": "01/12/2026 14:42",
     "fuente": "Notus",
@@ -86,6 +78,30 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/01/dejan-a-hombre-tirado-a-mitad-de-carretera-entre-pueblo-nuevo-y-huanimaro-172843.html",
     "resumen": "El hallazgo fue en el entronque que comunica a los municipios de Pueblo Nuevo y Huanímaro; la víctima tenía quemaduras y heridas de bala"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Asesinan a dos mujeres y una bebé en San Miguel El Brete en Irapuato",
+    "fecha": "02/12/2026 09:33",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/02/asesinan-a-dos-mujeres-y-una-bebe-en-san-miguel-el-brete-en-irapuato-172932.html",
+    "resumen": "El triple homicidio en San Miguel El Brete causó gran conmoción entre los vecinos de esta comunidad en los límites de Irapuato y Pueblo Nuevo"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Solo tres campos de futbol en Irapuato tienen permiso para vender alcohol",
+    "fecha": "02/12/2026 05:17",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/solo-tres-campos-de-futbol-en-irapuato-tienen-permiso-para-vender-alcohol-33409566",
+    "resumen": "Fiscalización revisará las condiciones de operación de estos espacios deportivos tras los ataques armados que dejaron tres hombres asesinados; también verificarán permisos y uso de suelo"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Asesinan a bebé de un año, su madre y su abuela en ataque armado en Irapuato",
+    "fecha": "02/12/2026 04:20",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/asesinan-a-bebe-de-un-ano-su-madre-y-su-abuela-en-ataque-armado-en-irapuato-33408978",
+    "resumen": "Otra menor de edad sobrevivió a la agresión y fue trasladada a recibir atención médica"
   },
   {
     "prioridad": 2,
@@ -142,21 +158,5 @@
     "fuente": "Notus",
     "url": "https://notus.com.mx/irapuato-busca-ampliar-relleno-sanitario-por-fallas-ambientales-y-saturacion/",
     "resumen": "Por Christopher Rodríguez. Irapuato, Guanajuato.- Ante las deficiencias ambientales y el riesgo de saturación del relleno sanitario Las Peñitas, el Gobierno de Irapuato prepara un proyecto para regularizar sus operaciones, rehabilitar el sitio actual y ampliar su capacidad, afirman autoridades que el espacio disponible tiene una vida útil estimada de entre 18 y 30 meses. …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Consejo Cívico se suma a demanda para que autoridades combatan la inseguridad en Irapuato",
-    "fecha": "01/12/2026 15:57",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/01/consejo-civico-se-suma-a-demanda-para-que-autoridades-combatan-la-inseguridad-en-irapuato-172864.html",
-    "resumen": "Empresarios y asociaciones Civiles de Irapuato emitieron una pronunciamiento que demanda acciones concretas en el combate a la inseguridad de la ciudad"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Concurso de fotografía reúne 120 imágenes sobre la biodiversidad y paisajes naturales de Irapuato",
-    "fecha": "01/12/2026 15:56",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/concurso-de-fotografia-reune-120-imagenes-sobre-la-biodiversidad-y-paisajes-naturales-de-irapuato/",
-    "resumen": "Irapuato, Gunajuato.- Un total de 120 fotografías realizadas por 60 participantes dieron muestra de la biodiversidad, los paisajes y la riqueza natural de Irapuato durante el quinto Concurso de Fotografía, organizado por el Gobierno Municipal a través de la Dirección General de Sustentabilidad, como parte de la Semana de la Conservación. Durante la ceremonia de …"
   }
 ]
