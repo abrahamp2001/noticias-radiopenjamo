@@ -1,9 +1,33 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Deudas por despidos obligan a Pénjamo a buscar recursos estatales",
+    "fecha": "01/12/2026 19:26",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/01/deudas-por-despidos-obligan-a-penjamo-a-buscar-recursos-estatales-172888.html",
+    "resumen": "Laudos a favor de extrabajadores del DIF comprometen las finanzas municipales; la alcaldesa señaló que todavía hay más resoluciones pendientes por cubrir"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Sacan a hombre de cantina en Abasolo y lo encuentran asesinado en carretera Pueblo Nuevo-Huanímaro",
+    "fecha": "01/12/2026 18:43",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/asesinato-en-la-carretera-pueblo-nuevo-huanimaro-hallan-a-un-hombre-33405472",
+    "resumen": "Sus familiares lo reconocieron y esperaron durante varias horas hasta la llegada de las autoridades"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "DIF Pénjamo equipa cocina escolar en Los Ocotes para beneficiar a 115 estudiantes",
+    "fecha": "01/12/2026 15:19",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/dif-penjamo-equipa-cocina-escolar-los-ocotes/",
+    "resumen": "La Primaria Lázaro Cárdenas recibió mobiliario y utensilios para mejorar las condiciones en las que se preparan los desayunos escolares."
+  },
+  {
+    "prioridad": 0,
     "titulo": "¡Pénjamo tendrá pista de hielo esta Navidad!",
     "fecha": "01/12/2026 12:52",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/penjamo-tendra-pista-de-hielo-esta-navidad/",
     "resumen": "Pénjamo, Guanajuato.- Pénjamo contará con una pista de hielo y los penjamenses no tendrán que viajar para patinar sobre hielo. Como parte del Festival y Villa Navideña Pénjamo 2026, el municipio contará con su propia pista de hielo, una atracción que se presenta como “un pedacito del Polo Norte” en el pueblo. Así lo anunció …"
   },
@@ -19,7 +43,7 @@
     "prioridad": 0,
     "titulo": "Pénjamo arranca rehabilitación de dos caminos rurales con inversión superior a 11.7 millones de pesos",
     "fecha": "01/12/2026 10:17",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/penjamo-arranca-rehabilitacion-de-dos-caminos-rurales-con-inversion-superior-a-11-7-millones-de-pesos/",
     "resumen": "Pénjamo, Guanajuato.- Con una inversión conjunta superior a los 11 millones 745 mil pesos, el Gobierno Municipal de Pénjamo y la Secretaría del Campo de Guanajuato iniciaron la segunda etapa de rehabilitación de dos caminos rurales en las comunidades de Palo Verde y Colonia Morelos-San José del Chincual, obras que beneficiarán directamente a 2 mil …"
   },
@@ -33,107 +57,27 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Destinan más de 11 millones de pesos a caminos rurales de tres comunidades de Pénjamo",
-    "fecha": "01/12/2026 06:19",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/destinan-mas-de-11-millones-de-pesos-a-caminos-rurales-de-tres-comunidades-de-penjamo-33393941",
-    "resumen": "Los trabajos representan una inversión superior a los 11.7 millones de pesos y beneficiarán directamente a 2 mil 897 habitantes de estas localidades rurales"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Pénjamo desplaza a Irapuato como epicentro del huachicol",
-    "fecha": "01/12/2026 02:14",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/01/penjamo-desplaza-a-irapuato-como-epicentro-del-huachicol-172828.html",
-    "resumen": "El municipio ubicado en los límites con Jalisco concentra más tomas clandestinas aseguradas que municipios que anteriormente encabezaban la incidencia"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Guardería del IMSS en Abasolo ayuda a niña de tres años a mejorar su lenguaje",
-    "fecha": "30/11/2026 21:52",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/nov/30/guarderia-del-imss-en-abasolo-ayuda-a-nina-de-tres-anos-a-mejorar-su-lenguaje-172815.html",
-    "resumen": "Una madre de Abasolo destacó los avances de su hija de tres años en el lenguaje tras ingresar a una guardería del IMSS en el municipio"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Dos jinetes desaparecen en Pénjamo y familiares temen que hayan caído al río Lerma",
-    "fecha": "30/11/2026 21:07",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/nov/30/dos-jinetes-desaparecen-en-penjamo-y-familiares-temen-que-hayan-caido-al-rio-lerma-172807.html",
-    "resumen": "Dos jinetes en Pénjamo permanecen desaparecidos luego de que sus caballos regresaron solos a la comunidad de Potreros"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Regidor Alberto Reyes deja la bancada del PAN en Pénjamo tras denunciar ataques por su orientación sexual",
-    "fecha": "30/11/2026 20:37",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/nov/30/regidor-alberto-reyes-deja-la-bancada-del-pan-en-penjamo-tras-denunciar-ataques-por-su-orientacion-sexual-172801.html",
-    "resumen": "El regidor Alberto Reyes anunció su salida de la bancada del PAN en Pénjamo tras denunciar presuntos ataques personales y hacia su orientación sexual"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Guardería El Arbolito de Abasolo exige al IMSS aumentar presupuesto para atender a niños",
-    "fecha": "30/11/2026 20:16",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/nov/30/guarderia-el-arbolito-de-abasolo-exige-al-imss-aumentar-presupuesto-para-atender-a-ninos-172797.html",
-    "resumen": "Los propietarios de la Guardería El Arbolito, en Abasolo, advierten que podrían suspender el servicio por falta de presupuesto del IMSS"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Abasolo reúne a representantes regionales para impulsar oportunidades para las juventudes",
-    "fecha": "30/11/2026 16:29",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/abasolo-reune-a-representantes-regionales-para-impulsar-oportunidades-para-las-juventudes/",
-    "resumen": "Abasolo, Guanajuato.- Con la participación de representantes del Instituto Mexicano de la Juventud (IMJUVE) y de distintas instancias municipales, Abasolo fue sede de una reunión regional enfocada en fortalecer las acciones y generar mayores oportunidades para las juventudes de Guanajuato. En el encuentro estuvo presente Arturo Rangel, territorial del estado de Guanajuato del Instituto Mexicano …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Abasolo reúne a instancias municipales para coordinar proyectos para jóvenes",
-    "fecha": "30/11/2026 16:18",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/abasolo-reunion-regional-proyectos-juventudes/",
-    "resumen": "El Gobierno Municipal de Abasolo informó el 30 de noviembre que el municipio fue sede de una reunión regional con representantes de distintas áreas municipales de atención a la juventud.…"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Protección Civil de Abasolo prepara un simulacro de emergencia de gas LP",
-    "fecha": "30/11/2026 16:18",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/proteccion-civil-abasolo-prepara-simulacro-gas-lp/",
-    "resumen": "La Coordinación de Protección Civil de Abasolo y la empresa Gas Noel realizaron una reunión de trabajo para preparar un simulacro de emergencia de gas LP, informó el Gobierno Municipal…"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Gobierno de Abasolo y Gas Noel preparan Macro Simulacro de Emergencia de Gas LP",
-    "fecha": "30/11/2026 16:16",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/gobierno-de-abasolo-y-gas-noel-preparan-macro-simulacro-de-emergencia-de-gas-lp/",
-    "resumen": "Abasolo, Guanajuato.- Con la participación de distintas corporaciones de emergencia, la Coordinación de Protección Civil de Abasolo y la empresa Gas Noel realizaron una reunión de trabajo para establecer las bases del próximo Macro Simulacro de Emergencia de Gas LP, ejercicio que busca fortalecer la prevención y mejorar la capacidad de respuesta ante posibles situaciones …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Entregan despensas del programa Familias Fuertes a hogares de Abasolo",
-    "fecha": "30/11/2026 16:04",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/entregan-despensas-del-programa-familias-fuertes-a-hogares-de-abasolo/",
-    "resumen": "Abasolo, Guanajuato. Familias beneficiarias del programa Familias Fuertes recibieron una nueva entrega mensual de despensas en Abasolo, como parte de los apoyos alimentarios que buscan contribuir a la economía de los hogares del municipio. La jornada se llevó a cabo en las instalaciones del Centro Gerontológico, donde el presidente municipal, Job Gallardo, acompañó a las …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Luis Alberto Reyes Valle se separa de la fracción del PAN en el Ayuntamiento de Pénjamo",
-    "fecha": "30/11/2026 15:02",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/luis-alberto-reyes-valle-se-separa-fraccion-pan-penjamo/",
-    "resumen": "El edil anunció que seguirá en el cargo como regidor ciudadano y que, por el momento, no se incorporará a otro partido político."
+    "titulo": "Buscan a 2 penjamenses en el río Lerma; uno de sus caballos regresó solo",
+    "fecha": "01/12/2026 14:42",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/buscan-a-2-penjamenses-en-el-rio-lerma-uno-de-sus-caballos-regreso-solo/",
+    "resumen": "Pénjamo, Guanajuato.- Los penjamenses José Antonio Jiménez González “el Chino” y Ricardo Mondragón Mendoza salieron a cabalgar y solamente regresó uno de sus caballos. Tras la desaparición de los jóvenes originarios de Potreros, habitantes de zonas aledañas y de Michoacán se unieron para buscarlos, pues se cree que pudieron caer al río Lerma. De acuerdo …"
   },
   {
     "prioridad": 0,
     "titulo": "Dejan cuerpo ’quemado’ de ‘abasolense’ en Pueblo Nuevo",
     "fecha": "01/12/2026 11:16",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/dejan-cuerpo-quemado-de-abasolense-en-pueblo-nuevo/",
     "resumen": "Pueblo Nuevo, Guanajuato.- El cuerpo de un hombre incinerado y con aparentes heridas de bala fue dejado en el entronque de la carretera Pueblo Nuevo-Huanímaro. De acuerdo con información extraoficial, la víctima sería presuntamente vecina de la comunidad de Zapote de Peralta, Abasolo. Los primeros reportes señalan que el hallazgo ocurrió cerca de las …"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Inauguran en Huanímaro la galería temporal “Cartonería del Bajío”",
+    "fecha": "01/12/2026 16:50",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/inauguran-en-huanimaro-la-galeria-temporal-cartoneria-del-bajio/",
+    "resumen": "Huanímaro, Guanajuato.- Con una ceremonia protocolaria y el corte de listón, autoridades municipales, acompañadas por representantes de la Secretaría de Cultura del Estado, inauguraron la galería temporal “Cartonería del Bajío”, instalada en la Casa de la Cultura Bicentenario de Huanímaro. La exposición busca promover y difundir las manifestaciones artísticas y culturales de la región mediante …"
   },
   {
     "prioridad": 1,
@@ -144,19 +88,75 @@
     "resumen": "El hallazgo fue en el entronque que comunica a los municipios de Pueblo Nuevo y Huanímaro; la víctima tenía quemaduras y heridas de bala"
   },
   {
-    "prioridad": 1,
-    "titulo": "Entre nacimientos y luces navideñas, Cuerámaro alista sus hogares para recibir a los migrantes",
-    "fecha": "01/12/2026 05:28",
+    "prioridad": 2,
+    "titulo": "Lorena Alfaro descarta golpeteo político en reclamo de empresarios por inseguridad en Irapuato",
+    "fecha": "02/12/2026 01:00",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/entre-nacimientos-y-luces-navidenas-cueramaro-alista-sus-hogares-para-recibir-a-los-migrantes-33393192",
-    "resumen": "La temporada decembrina comenzó a reflejarse en la plaza principal de Cuerámaro, donde comerciantes instalaron puestos con figuras del nacimiento, luces, árboles y artículos de decoración navideña"
+    "url": "https://oem.com.mx/elsoldeirapuato/local/lorena-alfaro-rechaza-golpeteo-politico-por-inseguridad-en-irapuato-33399776",
+    "resumen": "La alcaldesa reconoció como genuina la preocupación de empresarios y organizaciones civiles que solicitaron la intervención de la gobernadora Libia Dennise García Muñoz Ledo ante los hechos violentos en el municipio"
   },
   {
     "prioridad": 2,
-    "titulo": "Buscan regular consumo de alcohol en campos de futbol de Irapuato",
-    "fecha": "01/12/2026 13:42",
+    "titulo": "Detienen a tres sujetos armados tras persecución en la carretera de cuota Salamanca-Irapuato",
+    "fecha": "01/12/2026 22:05",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/01/detienen-a-tres-sujetos-armados-tras-persecucion-en-la-carretera-de-cuota-salamanca-irapuato-172918.html",
+    "resumen": "La Policía Municipal atendió el reporte de un vehículo sospechoso y aseguró armas largas y la unidad; elementos ministeriales perseguían una camioneta"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Hallan el cuerpo de un hombre en un camino de terracería cerca del canal de Coria en Irapuato",
+    "fecha": "01/12/2026 21:17",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/01/hallan-el-cuerpo-de-un-hombre-en-un-camino-de-terraceria-cerca-del-canal-de-coria-en-irapuato-172912.html",
+    "resumen": "El reporte se hizo desde la colonia Expo Fresas de Irapuato; paramédicos intentaron auxiliarlo, pero confirmaron que ya no tenía signos vitales"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato concesionará el sitio de disposición final de residuos ubicado en Peñitas",
+    "fecha": "01/12/2026 20:49",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/01/irapuato-concesionara-el-sitio-de-disposicion-final-de-residuos-ubicado-en-penitas-172906.html",
+    "resumen": "El Ayuntamiento de Irapuato aprobó concesionar el sitio de disposición final de residuos de Peñitas a una empresa privada, con el objetivo de regularizar"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "La familia Zamarripa Mendoza mantiene viva la tradición de los Barrios con pozole y ponche en Irapuato",
+    "fecha": "01/12/2026 18:03",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/familia-zamarripa-mantiene-viva-la-tradicion-de-los-barrios-en-irapuato-33405168",
+    "resumen": "Entre juegos mecánicos, antojitos mexicanos y reuniones familiares, la calle Presidencia de la República se convirtió en punto de encuentro para vecinos y visitantes; la convivencia y las tradiciones volvieron a ser protagonistas de esta celebración."
+  },
+  {
+    "prioridad": 2,
+    "titulo": "UQI amplía clínicas de odontología con 25 nuevas unidades dentales en Irapuato",
+    "fecha": "01/12/2026 17:31",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/01/uqi-amplia-clinicas-de-odontologia-con-25-nuevas-unidades-dentales-en-irapuato-172875.html",
+    "resumen": "La universidad suma 80 equipos para atender a la población con precios accesibles y fortalecer la formación de sus estudiantes"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato busca ampliar relleno sanitario por fallas ambientales y saturación",
+    "fecha": "01/12/2026 17:01",
     "fuente": "Notus",
-    "url": "https://notus.com.mx/buscan-regular-consumo-de-alcohol-en-campos-de-futbol-de-irapuato/",
-    "resumen": "Por Christopher Rodríguez. Irapuato, Guanajuato.- Regular la venta y el consumo de bebidas alcohólicas en los campos de futbol de Irapuato es una de las medidas que se plantean para prevenir hechos violentos en estos espacios deportivos, señaló Gerardo Barroso Rangel Secretario de Ayuntamiento de Irapuato. El funcionario consideró necesario atender esta situación desde los …"
+    "url": "https://notus.com.mx/irapuato-busca-ampliar-relleno-sanitario-por-fallas-ambientales-y-saturacion/",
+    "resumen": "Por Christopher Rodríguez. Irapuato, Guanajuato.- Ante las deficiencias ambientales y el riesgo de saturación del relleno sanitario Las Peñitas, el Gobierno de Irapuato prepara un proyecto para regularizar sus operaciones, rehabilitar el sitio actual y ampliar su capacidad, afirman autoridades que el espacio disponible tiene una vida útil estimada de entre 18 y 30 meses. …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Consejo Cívico se suma a demanda para que autoridades combatan la inseguridad en Irapuato",
+    "fecha": "01/12/2026 15:57",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/01/consejo-civico-se-suma-a-demanda-para-que-autoridades-combatan-la-inseguridad-en-irapuato-172864.html",
+    "resumen": "Empresarios y asociaciones Civiles de Irapuato emitieron una pronunciamiento que demanda acciones concretas en el combate a la inseguridad de la ciudad"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Concurso de fotografía reúne 120 imágenes sobre la biodiversidad y paisajes naturales de Irapuato",
+    "fecha": "01/12/2026 15:56",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/concurso-de-fotografia-reune-120-imagenes-sobre-la-biodiversidad-y-paisajes-naturales-de-irapuato/",
+    "resumen": "Irapuato, Gunajuato.- Un total de 120 fotografías realizadas por 60 participantes dieron muestra de la biodiversidad, los paisajes y la riqueza natural de Irapuato durante el quinto Concurso de Fotografía, organizado por el Gobierno Municipal a través de la Dirección General de Sustentabilidad, como parte de la Semana de la Conservación. Durante la ceremonia de …"
   }
 ]
