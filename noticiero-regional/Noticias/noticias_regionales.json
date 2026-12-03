@@ -1,6 +1,30 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Pénjamo conmemora el Día Internacional de las Personas con Discapacidad en la Técnica No. 9",
+    "fecha": "03/12/2026 10:52",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/penjamo-dia-personas-discapacidad-tecnica-9-2026/",
+    "resumen": "Durante la jornada, el DIF Municipal entregó una silla de ruedas a la escuela sede. En el encuentro participaron instituciones de Pénjamo, Irapuato y del Gobierno del Estado."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Pénjamo entrega nuevos locales en el Andador Norte del Mercado Hidalgo",
+    "fecha": "03/12/2026 09:26",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/penjamo-entrega-nuevos-locales-andador-norte-mercado-hidalgo/",
+    "resumen": "El Ayuntamiento informó que la obra incluyó la renovación de locales, mejoras al paso peatonal y trabajos en la barda del atrio parroquial."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Suman 48 horas sin localizar a dos jinetes que cayeron al Río Lerma en Pénjamo",
+    "fecha": "02/12/2026 20:14",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/02/suman-48-horas-sin-localizar-a-dos-jinetes-que-cayeron-al-rio-lerma-en-penjamo-172996.html",
+    "resumen": "José Antonio Jiménez y Ricardo Mondragón desaparecieron tras regresar de una cabalgata en Pénjamo; la búsqueda comenzó en Potreros"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Juan Luis desapareció mientras iba de Pénjamo a La Piedad",
     "fecha": "02/12/2026 16:46",
     "fuente": "Notus",
@@ -32,28 +56,20 @@
     "resumen": "El Gobierno Municipal informó que la última entrega de 2026 se realizó en el auditorio de la Secundaria Técnica No. 9 y estuvo dirigida a personas cuidadoras."
   },
   {
-    "prioridad": 0,
-    "titulo": "DIF Pénjamo reporta 4,263 atenciones en nutrición, psicología y asesoría jurídica",
-    "fecha": "02/12/2026 09:22",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/dif-penjamo-reporta-4263-atenciones-2026/",
-    "resumen": "La atención psicológica concentró siete de cada diez servicios registrados por el DIF Municipal en su balance previo al cierre del año."
+    "prioridad": 1,
+    "titulo": "Vinculan a José Enrique por ‘homicidio’ en deportiva de Huanímaro",
+    "fecha": "03/12/2026 10:51",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/vinculan-a-jose-enrique-por-homicidio-en-deportiva-de-huanimaro/",
+    "resumen": "Huanímaro, Guanajuato.- José Enrique “N” fue vinculado a proceso tras ser el presunto autor de la muerte de un huanimarense en la deportiva de la comunidad de San Cristóbal en el municipio. La Fiscalía de Guanajuato sigue investigando el hecho. De acuerdo con los datos proporcionados por la institución, los hechos ocurrieron el 2 de …"
   },
   {
-    "prioridad": 0,
-    "titulo": "Pénjamo respalda a familias cuidadoras de niñas, niños y adolescentes con programa municipal “Transformando con el Corazón”",
-    "fecha": "02/12/2026 08:43",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/penjamo-respalda-a-familias-cuidadoras-de-ninas-ninos-y-adolescentes-con-programa-municipal-33412974",
-    "resumen": "Con la entrega del sexto y último bimestre de “Transformando con el Corazón”, el municipio mantiene el apoyo económico y acompañamiento a madres, abuelas y tutores que tienen bajo su responsabilidad a menores en situación de orfandad o vulnerabilidad, incluidos quienes son víctimas indirectas de la violencia"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Abasolo prepara simulacro para fortalecer la prevención ante emergencias por gas LP",
-    "fecha": "02/12/2026 08:07",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/abasolo-prepara-simulacro-para-fortalecer-la-prevencion-ante-emergencias-por-gas-lp-33412353",
-    "resumen": "La Coordinación de Protección Civil y Gas Noel comenzaron los trabajos de organización del ejercicio, en el que participarán Bomberos, Seguridad Pública, Movilidad y Transporte, servicios médicos y el sistema de emergencias 911"
+    "prioridad": 1,
+    "titulo": "Vinculan a proceso a José Enrique \"N\" por homicidio en San Cristóbal de Huanímaro",
+    "fecha": "02/12/2026 20:33",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/02/vinculan-a-proceso-a-jose-enrique-n-por-homicidio-en-san-cristobal-de-huanimaro-172999.html",
+    "resumen": "La Fiscalía de Guanajuato lo señala por el ataque armado del 2 de agosto en las inmediaciones de la deportiva de la comunidad"
   },
   {
     "prioridad": 1,
@@ -72,12 +88,68 @@
     "resumen": "La feria comenzará a las 11:00 en el Jardín Principal. Habrá orientación sobre financiamiento y una exhibición de productos de la región."
   },
   {
-    "prioridad": 1,
-    "titulo": "“Cartonería del Bajío” reúne en Huanímaro las tradiciones artesanales de seis municipios",
-    "fecha": "02/12/2026 09:27",
+    "prioridad": 2,
+    "titulo": "Hombre es hallado sin vida afuera de Farmacias Guadalajara, frente a IMSS de Irapuato",
+    "fecha": "03/12/2026 10:24",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/03/hombre-es-hallado-sin-vida-afuera-de-farmacias-guadalajara-frente-a-imss-de-irapuato-173032.html",
+    "resumen": "Paramédicos revisaron al hombre al exterior de Farmacias Guadalajara en la avenida La Reforma de Irapuato y confirmaron que este ya había fallecido"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Dos unidades de transporte de personal chocan en Nuevo Libramiento de Irapuato, hay 1 muerto y 11 heridos",
+    "fecha": "03/12/2026 10:01",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/03/dos-unidades-de-transporte-de-personal-chocan-en-nuevo-libramiento-de-irapuato-hay-1-muerto-y-11-heridos-173031.html",
+    "resumen": "El accidente se dio a la altura de El Copalillo sobre el Nuevo Libramiento de Irapuato, en el tramo Salamanca-Silao la mañana de este jueves"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Hallan sin vida a hombre frente al IMSS de Irapuato; solía dormir en la zona",
+    "fecha": "03/12/2026 04:20",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/cartoneria-del-bajio-reune-en-huanimaro-las-tradiciones-artesanales-de-seis-municipios-33413656",
-    "resumen": "La Galería Temporal abrió sus puertas en la Casa de la Cultura Bicentenario, con piezas elaboradas por artistas y artesanos de la región. La exposición permanecerá abierta al público hasta el próximo 15 de enero"
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/hallan-sin-vida-a-hombre-frente-al-imss-de-irapuato-solia-dormir-en-la-zona-33427239",
+    "resumen": "El hallazgo ocurrió a las ocho de la mañana de este jueves, detrás de unos transformadores eléctricos, en el cruce de Avenida Reforma y calle Isabel; testigos señalaron que el hombre permanecía habitualmente en ese punto"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Choque de transporte de personal en Irapuato deja un muerto y 11 lesionados",
+    "fecha": "03/12/2026 03:12",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/choque-de-transporte-de-personal-en-irapuato-deja-un-muerto-y-11-lesionados-33426544",
+    "resumen": "El choque entre dos vehículos de transporte de personal en Irapuato dejó una persona muerta y 11 lesionadas; cuatro fueron clasificadas con mayor gravedad"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Alcohol llega a campos de futbol desde negocios cercanos; Irapuato buscará acuerdos para evitarlo",
+    "fecha": "03/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/alcohol-llega-a-campos-de-futbol-desde-negocios-cercanos-irapuato-buscara-acuerdos-para-evitarlo-33416522",
+    "resumen": "Fiscalización buscará involucrar a establecimientos que venden bebidas alcohólicas alrededor de las canchas para evitar su ingreso a los espacios deportivos"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato va por una transformación de sus parques: busca recuperar el río Silao y proteger nuevas áreas naturales",
+    "fecha": "03/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-va-por-una-transformacion-de-sus-parques-busca-recuperar-el-rio-silao-y-proteger-nuevas-areas-naturales-33416153",
+    "resumen": "El Ayuntamiento aprobó el Sistema de Parques Irekua para extender el modelo de conservación del Parque Irekua a colonias y comunidades; mientras tanto, el parque lineal del río Silao continúa en preparación"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "UQI recibe acreditaciones de los CIEES para cinco licenciaturas en Irapuato",
+    "fecha": "02/12/2026 21:22",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/02/uqi-recibe-acreditaciones-de-los-ciees-para-cinco-licenciaturas-en-irapuato-173008.html",
+    "resumen": "Derecho, Psicología, Arquitectura, Diseño Gráfico e Ingeniería Civil obtuvieron el reconocimiento tras una evaluación externa de calidad"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Libia Dennise pide a organismos de Irapuato acudir a mesas de seguridad y conocer avances",
+    "fecha": "02/12/2026 19:50",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/02/libia-dennise-pide-a-organismos-de-irapuato-acudir-a-mesas-de-seguridad-y-conocer-avances-172992.html",
+    "resumen": "La gobernadora Libia Dennise respondió al comunicado de empresarios y ciudadanos que exigieron estrategia conjunta ante la violencia"
   },
   {
     "prioridad": 2,
@@ -86,77 +158,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/02/irapuato-intensifica-pruebas-rapidas-de-vih-durante-el-dia-mundial-de-la-lucha-contra-el-sida-172985.html",
     "resumen": "Salud Municipal  de Irapuato ofrece detección gratuita en centros de salud, unidades móviles, universidades y espacios públicos"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Gerardo Barroso queda a cargo temporalmente de la Unidad de Diversidad y Género de Irapuato",
-    "fecha": "02/12/2026 17:34",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/02/gerardo-barroso-queda-a-cargo-temporalmente-de-la-unidad-de-diversidad-y-genero-de-irapuato-172976.html",
-    "resumen": "El secretario del Ayuntamiento asume el área tras la salida de Evera Vica Chávez, nombrada subsecretaria estatal de Diversidad Sexual y de Género"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "La mamá de la bebé asesinada en San Miguel El Brete tenía 15 años",
-    "fecha": "02/12/2026 17:34",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/la-mama-de-la-bebe-asesinada-en-san-miguel-el-brete-tenia-15-anos/",
-    "resumen": "Irapuato, Guanajuato.- La adolescente asesinada junto con su hija en San Miguel El Brete, apenas, tenía 15 años, es decir, al parecer se embarazó entre los 13 o 14 años de edad. La abuela de la bebé, tenía 35 años, es decir, tuvo a su hija a los 20 años. En San Miguel el Brete …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Motociclista muere al impactarse contra un poste en el bulevar Cuarto Cinturón Vial de Irapuato",
-    "fecha": "02/12/2026 17:17",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/02/motociclista-muere-al-impactarse-contra-un-poste-en-el-bulevar-cuarto-cinturon-vial-de-irapuato-172975.html",
-    "resumen": "El accidente ocurrió alrededor del mediodía a la altura del fraccionamiento La Giralda en Irapuato ; el conductor perdió el control de una motocicleta gris"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Usan drones para detener a tres “delincuentes” en Irapuato",
-    "fecha": "02/12/2026 17:01",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/usan-drones-para-detener-a-tres-delincuentes-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Mediante el uso de drones, elementos de los grupos GOE y Lobo de la Secretaría de Seguridad Ciudadana Municipal (SSCM) de Irapuato detuvieron a tres hombres que viajaban en una camioneta con reporte de robo, luego de una agresión contra policías. Los detenidos fueron identificados como Francisco “N”, de 21 años; Abraham “N”, …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Empresarios buscan a la gobernadora por inseguridad en Irapuato",
-    "fecha": "02/12/2026 16:50",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/empresarios-buscan-a-la-gobernadora-por-inseguridad-en-irapuato/",
-    "resumen": "Por Christopher Rodríguez. Irapuato, Guanajuato.- Más de 20 empresarios e instituciones educativas del Consejo Cívico de Irapuato, decidieron “saltarse a la alcaldesa” Lorena Alfaro García, y pidieron una reunión directa con la Gobernadora del Estado Libia Denisse García Muñoz Ledo para tratar el tema de inseguridad en el municipio. Tras el llamado del Consejo Cívico …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato acerca servicios especializados a personas con discapacidad y neurodivergentes",
-    "fecha": "02/12/2026 16:25",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/irapuato-acerca-servicios-especializados-a-personas-con-discapacidad-y-neurodivergentes/",
-    "resumen": "Irapuato, Guanajuato.- Personas con discapacidad, neurodivergentes y sus familias recibieron atención especializada, orientación y acompañamiento durante el Miércoles Ciudadano Incluyente, una jornada impulsada por el Gobierno Municipal, a través del DIF Irapuato y la Dirección de Inclusión Social. La actividad reunió a ocho asociaciones civiles especializadas y a la Unidad de Servicios de Apoyo a …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Libia Dennise responde al Consejo Cívico de Irapuato: ya intervenimos en seguridad",
-    "fecha": "02/12/2026 14:44",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/libia-dennise-responde-al-consejo-civico-de-irapuato-ya-intervenimos-en-seguridad-33420556",
-    "resumen": "La gobernadora señaló que algunos promotores de la agrupación empresarial fueron invitados a reuniones de seguridad y no acudieron"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato traza su futuro turístico hacia 2050: plantea 116 proyectos y reconoce rezagos en el sector",
-    "fecha": "02/12/2026 14:01",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-presenta-su-plan-maestro-de-turismo-2050-con-116-proyectos-33419473",
-    "resumen": "El Plan Maestro de Turismo contempla 13 estrategias y 65 acciones para diversificar la oferta del municipio; el diagnóstico identifica problemas de articulación entre prestadores de servicios, falta de profesionalización y poco arraigo de los jóvenes."
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Asesinan a bebé, su madre y abuela en ataque armado en Irapuato",
-    "fecha": "02/12/2026 13:43",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/asesinan-a-bebe-su-madre-y-abuela-en-ataque-armado-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Un ataque armado al interior de una vivienda dejó tres personas sin vida, entre ellas un menor de un año, su madre, su abuela, y otro menor de edad resultó gravemente herido. La agresión ocurrió presuntamente alrededor de las 21:30 horas del martes 1 de diciembre, en la comunidad de San Miguel El …"
   }
 ]
