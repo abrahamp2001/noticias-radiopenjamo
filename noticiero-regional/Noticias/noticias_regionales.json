@@ -1,6 +1,38 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Juan Luis desapareció mientras iba de Pénjamo a La Piedad",
+    "fecha": "02/12/2026 16:46",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/juan-luis-desaparecio-mientras-iba-de-penjamo-a-la-piedad/",
+    "resumen": "Pénjamo, Guanajuato.- Tras casi 7 meses de desaparecido, los familiares de Juan Luis Sandoval Hernández solicitan ayuda para localizarlo. El habitante de la comunidad de Tacubaya en Pénjamo salió de su hogar rumbo a su trabajo en La Piedad, Michoacán; su auto fue hallado tiempo después, pero él no. El 8 de mayo de 2025, …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Muere automovilista tras volcar en la carretera Irapuato-Abasolo",
+    "fecha": "02/12/2026 14:29",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/02/muere-automovilista-tras-volcar-en-la-carretera-irapuato-abasolo-172956.html",
+    "resumen": "Hasta el momento se desconoce la identidad de la víctima, así como la mecánica del accidente registrado en Irapuato, a la altura de Venado de Yóstiro"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Pénjamo entrega último apoyo anual del programa Transformando con el Corazón",
+    "fecha": "02/12/2026 14:20",
+    "fuente": "Notus página 2",
+    "url": "https://notus.com.mx/penjamo-entrega-ultimo-apoyo-anual-del-programa-transformando-con-el-corazon/",
+    "resumen": "Pénjamo, Guanajuato.- El Gobierno Municipal de Pénjamo realizó la sexta y última entrega del año del programa Transformando con el Corazón, una iniciativa que brinda apoyo económico y acompañamiento a madres, abuelas y tutores responsables del cuidado de niñas, niños y adolescentes en situación de orfandad o vulnerabilidad. La entrega correspondiente al último bimestre se …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Pénjamo entrega apoyos del sexto bimestre de «Transformando con el Corazón»",
+    "fecha": "02/12/2026 13:10",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/penjamo-entrega-apoyos-del-sexto-bimestre-de-transformando-con-el-corazon/",
+    "resumen": "El Gobierno Municipal informó que la última entrega de 2026 se realizó en el auditorio de la Secundaria Técnica No. 9 y estuvo dirigida a personas cuidadoras."
+  },
+  {
+    "prioridad": 0,
     "titulo": "DIF Pénjamo reporta 4,263 atenciones en nutrición, psicología y asesoría jurídica",
     "fecha": "02/12/2026 09:22",
     "fuente": "Pénjamo TV",
@@ -9,154 +41,122 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Deudas por despidos obligan a Pénjamo a buscar recursos estatales",
-    "fecha": "01/12/2026 19:26",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/01/deudas-por-despidos-obligan-a-penjamo-a-buscar-recursos-estatales-172888.html",
-    "resumen": "Laudos a favor de extrabajadores del DIF comprometen las finanzas municipales; la alcaldesa señaló que todavía hay más resoluciones pendientes por cubrir"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Sacan a hombre de cantina en Abasolo y lo encuentran asesinado en carretera Pueblo Nuevo-Huanímaro",
-    "fecha": "01/12/2026 18:43",
+    "titulo": "Pénjamo respalda a familias cuidadoras de niñas, niños y adolescentes con programa municipal “Transformando con el Corazón”",
+    "fecha": "02/12/2026 08:43",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/asesinato-en-la-carretera-pueblo-nuevo-huanimaro-hallan-a-un-hombre-33405472",
-    "resumen": "Sus familiares lo reconocieron y esperaron durante varias horas hasta la llegada de las autoridades"
+    "url": "https://oem.com.mx/elsoldeirapuato/local/penjamo-respalda-a-familias-cuidadoras-de-ninas-ninos-y-adolescentes-con-programa-municipal-33412974",
+    "resumen": "Con la entrega del sexto y último bimestre de “Transformando con el Corazón”, el municipio mantiene el apoyo económico y acompañamiento a madres, abuelas y tutores que tienen bajo su responsabilidad a menores en situación de orfandad o vulnerabilidad, incluidos quienes son víctimas indirectas de la violencia"
   },
   {
     "prioridad": 0,
-    "titulo": "DIF Pénjamo equipa cocina escolar en Los Ocotes para beneficiar a 115 estudiantes",
-    "fecha": "01/12/2026 15:19",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/dif-penjamo-equipa-cocina-escolar-los-ocotes/",
-    "resumen": "La Primaria Lázaro Cárdenas recibió mobiliario y utensilios para mejorar las condiciones en las que se preparan los desayunos escolares."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "¡Pénjamo tendrá pista de hielo esta Navidad!",
-    "fecha": "01/12/2026 12:52",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/penjamo-tendra-pista-de-hielo-esta-navidad/",
-    "resumen": "Pénjamo, Guanajuato.- Pénjamo contará con una pista de hielo y los penjamenses no tendrán que viajar para patinar sobre hielo. Como parte del Festival y Villa Navideña Pénjamo 2026, el municipio contará con su propia pista de hielo, una atracción que se presenta como “un pedacito del Polo Norte” en el pueblo. Así lo anunció …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Pénjamo inicia rehabilitación de dos caminos rurales con inversión de 11.7 millones de pesos",
-    "fecha": "01/12/2026 10:57",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/penjamo-rehabilitacion-caminos-rurales-palo-verde-chincual/",
-    "resumen": "Los trabajos en Palo Verde y en el tramo Colonia Morelos–San José del Chincual abarcan 3.18 kilómetros, informó el municipio."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Buscan a 2 penjamenses en el río Lerma; uno de sus caballos regresó solo",
-    "fecha": "01/12/2026 14:42",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/buscan-a-2-penjamenses-en-el-rio-lerma-uno-de-sus-caballos-regreso-solo/",
-    "resumen": "Pénjamo, Guanajuato.- Los penjamenses José Antonio Jiménez González “el Chino” y Ricardo Mondragón Mendoza salieron a cabalgar y solamente regresó uno de sus caballos. Tras la desaparición de los jóvenes originarios de Potreros, habitantes de zonas aledañas y de Michoacán se unieron para buscarlos, pues se cree que pudieron caer al río Lerma. De acuerdo …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Dejan cuerpo ’quemado’ de ‘abasolense’ en Pueblo Nuevo",
-    "fecha": "01/12/2026 11:16",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/dejan-cuerpo-quemado-de-abasolense-en-pueblo-nuevo/",
-    "resumen": "Pueblo Nuevo, Guanajuato.- El cuerpo de un hombre incinerado y con aparentes heridas de bala fue dejado en el entronque de la carretera Pueblo Nuevo-Huanímaro. De acuerdo con información extraoficial, la víctima sería presuntamente vecina de la comunidad de Zapote de Peralta, Abasolo. Los primeros reportes señalan que el hallazgo ocurrió cerca de las …"
+    "titulo": "Abasolo prepara simulacro para fortalecer la prevención ante emergencias por gas LP",
+    "fecha": "02/12/2026 08:07",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/abasolo-prepara-simulacro-para-fortalecer-la-prevencion-ante-emergencias-por-gas-lp-33412353",
+    "resumen": "La Coordinación de Protección Civil y Gas Noel comenzaron los trabajos de organización del ejercicio, en el que participarán Bomberos, Seguridad Pública, Movilidad y Transporte, servicios médicos y el sistema de emergencias 911"
   },
   {
     "prioridad": 1,
-    "titulo": "Inauguran en Huanímaro la galería temporal “Cartonería del Bajío”",
-    "fecha": "01/12/2026 16:50",
+    "titulo": "Arranca pavimentación de la calle Vicente Guerrero en la comunidad San Pablo, en Manuel Doblado",
+    "fecha": "02/12/2026 16:40",
     "fuente": "Notus",
-    "url": "https://notus.com.mx/inauguran-en-huanimaro-la-galeria-temporal-cartoneria-del-bajio/",
-    "resumen": "Huanímaro, Guanajuato.- Con una ceremonia protocolaria y el corte de listón, autoridades municipales, acompañadas por representantes de la Secretaría de Cultura del Estado, inauguraron la galería temporal “Cartonería del Bajío”, instalada en la Casa de la Cultura Bicentenario de Huanímaro. La exposición busca promover y difundir las manifestaciones artísticas y culturales de la región mediante …"
+    "url": "https://notus.com.mx/arranca-pavimentacion-de-la-calle-vicente-guerrero-en-la-comunidad-san-pablo-en-manuel-doblado/",
+    "resumen": "Manuel Doblado, Guanajuato.- Habitantes de la comunidad San Pablo reconocieron el inicio de los trabajos de pavimentación de la calle Vicente Guerrero, una obra que busca mejorar las condiciones de movilidad y atender una de las solicitudes de los vecinos. El arranque se realizó la mañana de este miércoles con la presencia del presidente municipal, Gustavo …"
   },
   {
     "prioridad": 1,
-    "titulo": "Dejan a hombre tirado a mitad de carretera entre Pueblo Nuevo y Huanímaro",
-    "fecha": "01/12/2026 12:44",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/01/dejan-a-hombre-tirado-a-mitad-de-carretera-entre-pueblo-nuevo-y-huanimaro-172843.html",
-    "resumen": "El hallazgo fue en el entronque que comunica a los municipios de Pueblo Nuevo y Huanímaro; la víctima tenía quemaduras y heridas de bala"
+    "titulo": "Cuerámaro será sede de una feria de apoyos para emprendedores el 4 de diciembre",
+    "fecha": "02/12/2026 15:31",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/cueramaro-sede-feria-apoyos-emprendedores-diciembre-2026/",
+    "resumen": "La feria comenzará a las 11:00 en el Jardín Principal. Habrá orientación sobre financiamiento y una exhibición de productos de la región."
   },
   {
-    "prioridad": 2,
-    "titulo": "Asesinan a dos mujeres y una bebé en San Miguel El Brete en Irapuato",
-    "fecha": "02/12/2026 09:33",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/02/asesinan-a-dos-mujeres-y-una-bebe-en-san-miguel-el-brete-en-irapuato-172932.html",
-    "resumen": "El triple homicidio en San Miguel El Brete causó gran conmoción entre los vecinos de esta comunidad en los límites de Irapuato y Pueblo Nuevo"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Solo tres campos de futbol en Irapuato tienen permiso para vender alcohol",
-    "fecha": "02/12/2026 05:17",
+    "prioridad": 1,
+    "titulo": "“Cartonería del Bajío” reúne en Huanímaro las tradiciones artesanales de seis municipios",
+    "fecha": "02/12/2026 09:27",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/solo-tres-campos-de-futbol-en-irapuato-tienen-permiso-para-vender-alcohol-33409566",
-    "resumen": "Fiscalización revisará las condiciones de operación de estos espacios deportivos tras los ataques armados que dejaron tres hombres asesinados; también verificarán permisos y uso de suelo"
+    "url": "https://oem.com.mx/elsoldeirapuato/local/cartoneria-del-bajio-reune-en-huanimaro-las-tradiciones-artesanales-de-seis-municipios-33413656",
+    "resumen": "La Galería Temporal abrió sus puertas en la Casa de la Cultura Bicentenario, con piezas elaboradas por artistas y artesanos de la región. La exposición permanecerá abierta al público hasta el próximo 15 de enero"
   },
   {
     "prioridad": 2,
-    "titulo": "Asesinan a bebé de un año, su madre y su abuela en ataque armado en Irapuato",
-    "fecha": "02/12/2026 04:20",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/asesinan-a-bebe-de-un-ano-su-madre-y-su-abuela-en-ataque-armado-en-irapuato-33408978",
-    "resumen": "Otra menor de edad sobrevivió a la agresión y fue trasladada a recibir atención médica"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Lorena Alfaro descarta golpeteo político en reclamo de empresarios por inseguridad en Irapuato",
-    "fecha": "02/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/lorena-alfaro-rechaza-golpeteo-politico-por-inseguridad-en-irapuato-33399776",
-    "resumen": "La alcaldesa reconoció como genuina la preocupación de empresarios y organizaciones civiles que solicitaron la intervención de la gobernadora Libia Dennise García Muñoz Ledo ante los hechos violentos en el municipio"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Detienen a tres sujetos armados tras persecución en la carretera de cuota Salamanca-Irapuato",
-    "fecha": "01/12/2026 22:05",
+    "titulo": "Irapuato intensifica pruebas rápidas de VIH durante el Día Mundial de la Lucha contra el Sida",
+    "fecha": "02/12/2026 18:55",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/01/detienen-a-tres-sujetos-armados-tras-persecucion-en-la-carretera-de-cuota-salamanca-irapuato-172918.html",
-    "resumen": "La Policía Municipal atendió el reporte de un vehículo sospechoso y aseguró armas largas y la unidad; elementos ministeriales perseguían una camioneta"
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/02/irapuato-intensifica-pruebas-rapidas-de-vih-durante-el-dia-mundial-de-la-lucha-contra-el-sida-172985.html",
+    "resumen": "Salud Municipal  de Irapuato ofrece detección gratuita en centros de salud, unidades móviles, universidades y espacios públicos"
   },
   {
     "prioridad": 2,
-    "titulo": "Hallan el cuerpo de un hombre en un camino de terracería cerca del canal de Coria en Irapuato",
-    "fecha": "01/12/2026 21:17",
+    "titulo": "Gerardo Barroso queda a cargo temporalmente de la Unidad de Diversidad y Género de Irapuato",
+    "fecha": "02/12/2026 17:34",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/01/hallan-el-cuerpo-de-un-hombre-en-un-camino-de-terraceria-cerca-del-canal-de-coria-en-irapuato-172912.html",
-    "resumen": "El reporte se hizo desde la colonia Expo Fresas de Irapuato; paramédicos intentaron auxiliarlo, pero confirmaron que ya no tenía signos vitales"
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/02/gerardo-barroso-queda-a-cargo-temporalmente-de-la-unidad-de-diversidad-y-genero-de-irapuato-172976.html",
+    "resumen": "El secretario del Ayuntamiento asume el área tras la salida de Evera Vica Chávez, nombrada subsecretaria estatal de Diversidad Sexual y de Género"
   },
   {
     "prioridad": 2,
-    "titulo": "Irapuato concesionará el sitio de disposición final de residuos ubicado en Peñitas",
-    "fecha": "01/12/2026 20:49",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/01/irapuato-concesionara-el-sitio-de-disposicion-final-de-residuos-ubicado-en-penitas-172906.html",
-    "resumen": "El Ayuntamiento de Irapuato aprobó concesionar el sitio de disposición final de residuos de Peñitas a una empresa privada, con el objetivo de regularizar"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "La familia Zamarripa Mendoza mantiene viva la tradición de los Barrios con pozole y ponche en Irapuato",
-    "fecha": "01/12/2026 18:03",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/familia-zamarripa-mantiene-viva-la-tradicion-de-los-barrios-en-irapuato-33405168",
-    "resumen": "Entre juegos mecánicos, antojitos mexicanos y reuniones familiares, la calle Presidencia de la República se convirtió en punto de encuentro para vecinos y visitantes; la convivencia y las tradiciones volvieron a ser protagonistas de esta celebración."
-  },
-  {
-    "prioridad": 2,
-    "titulo": "UQI amplía clínicas de odontología con 25 nuevas unidades dentales en Irapuato",
-    "fecha": "01/12/2026 17:31",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/01/uqi-amplia-clinicas-de-odontologia-con-25-nuevas-unidades-dentales-en-irapuato-172875.html",
-    "resumen": "La universidad suma 80 equipos para atender a la población con precios accesibles y fortalecer la formación de sus estudiantes"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato busca ampliar relleno sanitario por fallas ambientales y saturación",
-    "fecha": "01/12/2026 17:01",
+    "titulo": "La mamá de la bebé asesinada en San Miguel El Brete tenía 15 años",
+    "fecha": "02/12/2026 17:34",
     "fuente": "Notus",
-    "url": "https://notus.com.mx/irapuato-busca-ampliar-relleno-sanitario-por-fallas-ambientales-y-saturacion/",
-    "resumen": "Por Christopher Rodríguez. Irapuato, Guanajuato.- Ante las deficiencias ambientales y el riesgo de saturación del relleno sanitario Las Peñitas, el Gobierno de Irapuato prepara un proyecto para regularizar sus operaciones, rehabilitar el sitio actual y ampliar su capacidad, afirman autoridades que el espacio disponible tiene una vida útil estimada de entre 18 y 30 meses. …"
+    "url": "https://notus.com.mx/la-mama-de-la-bebe-asesinada-en-san-miguel-el-brete-tenia-15-anos/",
+    "resumen": "Irapuato, Guanajuato.- La adolescente asesinada junto con su hija en San Miguel El Brete, apenas, tenía 15 años, es decir, al parecer se embarazó entre los 13 o 14 años de edad. La abuela de la bebé, tenía 35 años, es decir, tuvo a su hija a los 20 años. En San Miguel el Brete …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Motociclista muere al impactarse contra un poste en el bulevar Cuarto Cinturón Vial de Irapuato",
+    "fecha": "02/12/2026 17:17",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/02/motociclista-muere-al-impactarse-contra-un-poste-en-el-bulevar-cuarto-cinturon-vial-de-irapuato-172975.html",
+    "resumen": "El accidente ocurrió alrededor del mediodía a la altura del fraccionamiento La Giralda en Irapuato ; el conductor perdió el control de una motocicleta gris"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Usan drones para detener a tres “delincuentes” en Irapuato",
+    "fecha": "02/12/2026 17:01",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/usan-drones-para-detener-a-tres-delincuentes-en-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Mediante el uso de drones, elementos de los grupos GOE y Lobo de la Secretaría de Seguridad Ciudadana Municipal (SSCM) de Irapuato detuvieron a tres hombres que viajaban en una camioneta con reporte de robo, luego de una agresión contra policías. Los detenidos fueron identificados como Francisco “N”, de 21 años; Abraham “N”, …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Empresarios buscan a la gobernadora por inseguridad en Irapuato",
+    "fecha": "02/12/2026 16:50",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/empresarios-buscan-a-la-gobernadora-por-inseguridad-en-irapuato/",
+    "resumen": "Por Christopher Rodríguez. Irapuato, Guanajuato.- Más de 20 empresarios e instituciones educativas del Consejo Cívico de Irapuato, decidieron “saltarse a la alcaldesa” Lorena Alfaro García, y pidieron una reunión directa con la Gobernadora del Estado Libia Denisse García Muñoz Ledo para tratar el tema de inseguridad en el municipio. Tras el llamado del Consejo Cívico …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato acerca servicios especializados a personas con discapacidad y neurodivergentes",
+    "fecha": "02/12/2026 16:25",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/irapuato-acerca-servicios-especializados-a-personas-con-discapacidad-y-neurodivergentes/",
+    "resumen": "Irapuato, Guanajuato.- Personas con discapacidad, neurodivergentes y sus familias recibieron atención especializada, orientación y acompañamiento durante el Miércoles Ciudadano Incluyente, una jornada impulsada por el Gobierno Municipal, a través del DIF Irapuato y la Dirección de Inclusión Social. La actividad reunió a ocho asociaciones civiles especializadas y a la Unidad de Servicios de Apoyo a …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Libia Dennise responde al Consejo Cívico de Irapuato: ya intervenimos en seguridad",
+    "fecha": "02/12/2026 14:44",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/libia-dennise-responde-al-consejo-civico-de-irapuato-ya-intervenimos-en-seguridad-33420556",
+    "resumen": "La gobernadora señaló que algunos promotores de la agrupación empresarial fueron invitados a reuniones de seguridad y no acudieron"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato traza su futuro turístico hacia 2050: plantea 116 proyectos y reconoce rezagos en el sector",
+    "fecha": "02/12/2026 14:01",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-presenta-su-plan-maestro-de-turismo-2050-con-116-proyectos-33419473",
+    "resumen": "El Plan Maestro de Turismo contempla 13 estrategias y 65 acciones para diversificar la oferta del municipio; el diagnóstico identifica problemas de articulación entre prestadores de servicios, falta de profesionalización y poco arraigo de los jóvenes."
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Asesinan a bebé, su madre y abuela en ataque armado en Irapuato",
+    "fecha": "02/12/2026 13:43",
+    "fuente": "Notus página 3",
+    "url": "https://notus.com.mx/asesinan-a-bebe-su-madre-y-abuela-en-ataque-armado-en-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Un ataque armado al interior de una vivienda dejó tres personas sin vida, entre ellas un menor de un año, su madre, su abuela, y otro menor de edad resultó gravemente herido. La agresión ocurrió presuntamente alrededor de las 21:30 horas del martes 1 de diciembre, en la comunidad de San Miguel El …"
   }
 ]
