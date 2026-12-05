@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Bomberos de Abasolo buscan recaudar 200 mil pesos para renovar una de sus ambulancias",
+    "fecha": "04/12/2026 17:39",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/04/bomberos-de-abasolo-buscan-recaudar-200-mil-pesos-para-renovar-una-de-sus-ambulancias-173156.html",
+    "resumen": "Los Bomberos de Abasolo han atendido más de mil 100 emergencias durante este año y buscan recaudar 200 mil pesos con apoyo de la ciudadanía"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Encuentran ahogados a José y Ricardo, los jinetes desaparecidos de Potreros, Pénjamo",
     "fecha": "04/12/2026 13:44",
     "fuente": "Periódico Correo",
@@ -49,30 +57,6 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Más de 500 menores han quedado huérfanos por la violencia en Pénjamo",
-    "fecha": "03/12/2026 16:37",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/03/mas-de-500-menores-han-quedado-huerfanos-por-la-violencia-en-penjamo-173066.html",
-    "resumen": "El gobierno de Pénjamo entregó 344 apoyos a tutores cuidadores en el bimestre noviembre-diciembre; la cifra creció desde 310 familias beneficiadas"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Abasolo inicia pavimentación con concreto hidráulico en la comunidad de Boquillas",
-    "fecha": "03/12/2026 16:27",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/abasolo-inicia-pavimentacion-con-concreto-hidraulico-en-la-comunidad-de-boquillas/",
-    "resumen": "Abasolo, Guanajuato.- El presidente municipal, Job Gallardo, encabezó el arranque de los trabajos de construcción de pavimento con concreto hidráulico en las calles 16 de Septiembre e Insurgentes, de la comunidad de Boquillas, como parte de las acciones coordinadas entre el Gobierno Municipal y el Gobierno del Estado para fortalecer la infraestructura y mejorar las …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Abasolo inicia la pavimentación de dos calles en Boquillas",
-    "fecha": "03/12/2026 16:23",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/abasolo-inicia-pavimentacion-boquillas-16-de-septiembre-insurgentes/",
-    "resumen": "La obra abarca las calles 16 de Septiembre e Insurgentes. El municipio informó que también instalará redes de agua potable y drenaje sanitario."
-  },
-  {
-    "prioridad": 0,
     "titulo": "Reportan localización sin vida de los dos jóvenes desaparecidos de Potreros",
     "fecha": "04/12/2026 13:53",
     "fuente": "Pénjamo TV",
@@ -81,11 +65,35 @@
   },
   {
     "prioridad": 0,
+    "titulo": "Más de 141.8 millones de pesos llegan a negocios del Suroeste de Guanajuato",
+    "fecha": "04/12/2026 12:37",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/tu-puedes-guanajuato-canaliza-mas-de-141-8-millones-a-ocho-municipios-33449470",
+    "resumen": "Irapuato, Pénjamo y Abasolo concentran los mayores recursos del programa Tú Puedes Guanajuato, que reporta 3 mil 357 personas beneficiarias y 3 mil 887 empleos respaldados. Ivon Padilla Hernández, directora general de la Financiera y Apoyos Tú Puedes Guanajuato, informó que las mujeres representan el 74 por ciento de quienes recibieron créditos y apoyos"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Peralta, Guanajuato: la ciudad prehispánica con una arquitectura que permitía escuchar la voz a distancia",
     "fecha": "04/12/2026 01:00",
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/peralta-guanajuato-la-ciudad-prehispanica-con-una-arquitectura-que-permitia-escuchar-la-voz-a-distancia-33431169",
     "resumen": "El cronista de Abasolo, Agustín Ceballos Ponce, explicó que esta antigua ciudad del Bajío conserva construcciones relacionadas con la organización social, los ciclos de la naturaleza y la cosmovisión de sus habitantes"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "‘Denuncian’ robo de 22 cabezas de ganado en rancho de Manuel Doblado",
+    "fecha": "04/12/2026 16:37",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/denuncian-robo-de-22-cabezas-de-ganado-en-rancho-de-manuel-doblado/",
+    "resumen": "Manuel Doblado, Guanajuato.- El rancho Hacienda Santa María de Bolaños ubicado en Manuel Doblado denunció públicamente el robo de 22 cabezas de ganado. El propietario pidió la intervención de autoridades estatales y federales: “estamos seguros de que no somos las únicas víctimas de la inseguridad que se vive en el campo guanajuatense y en todo …"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Alcalde de Cuerámaro desconoce inspección de la PAOT al basurero",
+    "fecha": "04/12/2026 16:22",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/alcalde-de-cueramaro-desconoce-inspeccion-de-la-paot-al-basurero/",
+    "resumen": "Por Christopher Rodríguez. Cuerámaro, Guanajuato.- Tras la reciente inspección realizada por la Procuraduría Ambiental y de Ordenamiento Territorial de Guanajuato (PAOT), el presidente municipal de Cuerámaro Humberto Hernández Martínez, aseguró desconocer la inspección que se realizó en el predio donde se deposita la basura. Cuestionado sobre la revisión de la dependencia estatal, el alcalde respondió …"
   },
   {
     "prioridad": 1,
@@ -121,42 +129,34 @@
   },
   {
     "prioridad": 2,
-    "titulo": "Explota ducto de PEMEX cerca de la salida a Salamanca en Irapuato",
-    "fecha": "04/12/2026 14:43",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/explota-ducto-de-pemex-cerca-de-la-salida-a-salamanca-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- El incendio de un ducto de PEMEX en la colonia Cuarta Brigada Segunda Sección en Irapuato, movilizo a personal de la empresa de petróleo, Bomberos del municipio y Guardia Nacional. Autoridades pidieron evitar acercarse a la zona y dar paso a unidades de emergencia. Los primeros reportes señalaron una columna de humo cerca …"
+    "titulo": "Ambulancia de Protección Civil de Silao es embestida por un tráiler en la Carretera Federal 45",
+    "fecha": "04/12/2026 19:29",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/04/ambulancia-de-proteccion-civil-de-silao-es-embestida-por-un-trailer-en-la-carretera-federal-45-173164.html",
+    "resumen": "La ambulancia brindaba primeros auxilios a pacientes de un choque previo en el tramo Silao-Irapuato, cerca de la empresa Condumex"
   },
   {
     "prioridad": 2,
-    "titulo": "Fiscalía reporta avances en investigación por asesinato de tres integrantes de una familia en Irapuato",
-    "fecha": "04/12/2026 13:53",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/fiscalia-reporta-avances-en-investigacion-por-asesinato-de-tres-integrantes-de-una-familia-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato, 4 de diciembre de 2026.– La Fiscalía General del Estado de Guanajuato cuenta con líneas de investigación para esclarecer el ataque armado registrado el 1 de diciembre en…"
+    "titulo": "Protesta en Irapuato: vecinos de Malvas bloquean el parque Apolo en Irapuato para exigir seguridad",
+    "fecha": "04/12/2026 19:22",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/04/protesta-en-irapuato-vecinos-de-malvas-bloquean-el-parque-apolo-en-irapuato-para-exigir-seguridad-173163.html",
+    "resumen": "La protesta en Irapuato fue encabezada por vecinos de Malvas, quienes bloquearon el parque industrial Apolo para exigir seguridad en la zona"
   },
   {
     "prioridad": 2,
-    "titulo": "Más de 180 habitantes de Irapuato serán beneficiados con el programa Mi Colonia a Color",
-    "fecha": "04/12/2026 12:45",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/mas-de-180-habitantes-de-irapuato-seran-beneficiados-con-el-programa-mi-colonia-a-color/",
-    "resumen": "Irapuato, Guanajuato.- Más de 180 habitantes de la colonia 18 de Agosto serán beneficiados con una nueva etapa del programa Mi Colonia a Color, iniciativa que busca mejorar la imagen urbana, recuperar el entorno y fortalecer la convivencia comunitaria. La presidenta municipal, Lorena Alfaro García, encabezó el arranque de estas acciones, realizadas en coordinación con …"
+    "titulo": "Incendio en ducto de Pemex en la colonia Cuarta Brigada de Irapuato moviliza a bomberos",
+    "fecha": "04/12/2026 17:09",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/04/incendio-en-ducto-de-pemex-en-la-colonia-cuarta-brigada-de-irapuato-moviliza-a-bomberos-173154.html",
+    "resumen": "Protección Civil y personal de Pemex atendieron el incendio en el ducto de Pemex, en un terreno de grandes dimensiones sin riesgo para zonas habitacionales"
   },
   {
     "prioridad": 2,
-    "titulo": "Incendio consume carrito de tortas en Irapuato por ‘falla’ de gas",
-    "fecha": "04/12/2026 10:57",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/incendio-consume-carrito-de-tortas-en-irapuato-por-falla-de-gas/",
-    "resumen": "Irapuato, Guanajuato.- Un puesto ambulante de tortas terminó consumido por un incendio a un costado del templo del Sagrado Corazón, en la colonia Tenerías de Irapuato. El percance señalado por los bomberos del municipio como producto de una mala conexión del tanque de gas no dejó personas lesionadas. El hecho ocurrió la mañana de este …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Denuncian “hostigamiento” de vendedores ambulantes del Centro en Irapuato",
-    "fecha": "04/12/2026 10:17",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/denuncian-hostigamiento-de-vendedores-ambulantes-del-centro-en-irapuato/",
-    "resumen": "Por: Christopher Rodríguez. Irapuato, Guanajuato.- Visitantes del Centro Histórico de Irapuato aseguraron que han sufrido “hostigamiento” por parte de vendedores ambulantes. Los “comerciantes” al parecer eran los que anteriormente estaban en la calle Leandro Valle. Visitantes señalan insistencia de vendedores ambulantes De acuerdo con los testimonios, la situación va más allá de comprar, señalaron que, …"
+    "titulo": "La Navidad se convierte en punto de encuentro para las familias de Irapuato",
+    "fecha": "04/12/2026 14:57",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/villa-navidena-fiestas-de-paz-inicia-en-irapuato-con-arbol-monumental-33451695",
+    "resumen": "Con el encendido del árbol monumental y la apertura de la Villa Navideña Fiestas de Paz, decenas de familias se reunieron en el Centro Histórico para disfrutar de la iluminación, tomarse fotografías y compartir el inicio de las celebraciones decembrinas."
   }
 ]
