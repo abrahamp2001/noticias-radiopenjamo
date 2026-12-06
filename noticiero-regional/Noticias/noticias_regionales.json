@@ -16,28 +16,20 @@
     "resumen": "El gobierno municipal plantea generar vínculos con Tú Puedes Guanajuato y otras instituciones para llevar alternativas de financiamiento, capacitación y acompañamiento a pequeños negocios, comercios familiares y personas que buscan iniciar una actividad productiva"
   },
   {
-    "prioridad": 1,
-    "titulo": "Artesanías de Cuerámaro cruza fronteras con figuras de resina fabricadas por manos locales",
-    "fecha": "05/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/artesanias-de-cueramaro-llegan-a-estados-unidos-y-guatemala-33448926",
-    "resumen": "De dos cuartos rentados a un taller con 18 trabajadores y presencia en tres países"
+    "prioridad": 2,
+    "titulo": "Asesinan a dueña de una florería en la Calzada de Guadalupe en Irapuato",
+    "fecha": "05/12/2026 21:31",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/05/asesinan-a-duena-de-una-floreria-en-la-calzada-de-guadalupe-en-irapuato-173241.html",
+    "resumen": "La propietaria de la florería Mary fue asesinada en Irapuato durante un ataque armado perpetrado por un motociclista en la Calzada de Guadalupe"
   },
   {
-    "prioridad": 1,
-    "titulo": "Crisis del campo deja a familias de Manuel Doblado sin alimentos suficientes",
-    "fecha": "04/12/2026 22:34",
+    "prioridad": 2,
+    "titulo": "Zoológico de Irapuato amplía sus horarios para recibir visitantes durante las vacaciones",
+    "fecha": "05/12/2026 21:19",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/04/crisis-del-campo-deja-a-familias-de-manuel-doblado-sin-alimentos-suficientes-173189.html",
-    "resumen": "La crisis del campo en Manuel Doblado ha golpeado la economía de las familias y limitado el acceso a una alimentación adecuada"
-  },
-  {
-    "prioridad": 1,
-    "titulo": "Procuraduría Ambiental señala posible tiradero clandestino en Cuerámaro",
-    "fecha": "04/12/2026 21:54",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/04/procuraduria-ambiental-senala-posible-tiradero-clandestino-en-cueramaro-173182.html",
-    "resumen": "Tras una inspección se encontró un lugar usado para disposición final de residuos; el alcalde Cuerámaro dijo desconocer el caso"
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/05/zoologico-de-irapuato-amplia-sus-horarios-para-recibir-visitantes-durante-las-vacaciones-173239.html",
+    "resumen": "El Zoológico de Irapuato abrirá todos los días del 21 de diciembre al 10 de enero para recibir a visitantes durante las vacaciones decembrinas"
   },
   {
     "prioridad": 2,
@@ -73,10 +65,10 @@
   },
   {
     "prioridad": 2,
-    "titulo": "Ataque armado en florería de Irapuato deja un joven herido y una mujer sin vida",
+    "titulo": "Ataque armado en florería de Irapuato deja un hombre herido y una mujer sin vida",
     "fecha": "05/12/2026 14:09",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/muere-mujer-tras-ataque-armado-en-una-floreria-de-irapuato-joven-queda-herido-33465932",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/muere-mujer-tras-ataque-armado-en-una-floreria-de-irapuato-hombre-queda-herido-33465932",
     "resumen": "La pareja fue atacada a balazos mientras atendía el establecimiento en el bulevar San Roque; ambos fueron trasladados por particulares a un hospital, donde la mujer falleció"
   },
   {
@@ -142,21 +134,5 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/policiaca/accidente-de-trailer-en-libramiento-norte-de-irapuato-provoca-cierre-vial-cerca-del-crit-33458813",
     "resumen": "El accidente provocó el cierre temporal de la circulación mientras una grúa industrial retiraba la unidad. El operador recibió atención médica"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato proyecta ingresos por 2 mil 898 millones para 2027; 40% del presupuesto sería para nómina",
-    "fecha": "05/12/2026 02:59",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-proyecta-ingresos-por-2-mil-898-millones-para-2027-33448263",
-    "resumen": "La estimación representa 250 millones de pesos más respecto al presupuesto inicial de 2026; el gasto en personal incluiría a policías, agentes de Tránsito y trabajadores operativos, además del personal administrativo"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Inteligencia artificial podría anticipar fallas en los servicios públicos de Irapuato",
-    "fecha": "05/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-podria-usar-inteligencia-artificial-para-anticipar-fallas-33448102",
-    "resumen": "La administración de la ciudad podría incorporar sistemas tecnológicos capaces de detectar problemas antes de que sean reportados por la ciudadanía; Juan Antonio Reus Montaño consideró viable avanzar hacia ese modelo, aunque las decisiones deberán mantenerse bajo criterio humano."
   }
 ]
