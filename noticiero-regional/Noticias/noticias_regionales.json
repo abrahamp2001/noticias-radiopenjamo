@@ -1,13 +1,5 @@
 [
   {
-    "prioridad": 0,
-    "titulo": "Bomberos de Abasolo buscan recaudar 200 mil pesos para renovar una de sus ambulancias",
-    "fecha": "04/12/2026 17:39",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/04/bomberos-de-abasolo-buscan-recaudar-200-mil-pesos-para-renovar-una-de-sus-ambulancias-173156.html",
-    "resumen": "Los Bomberos de Abasolo han atendido más de mil 100 emergencias durante este año y buscan recaudar 200 mil pesos con apoyo de la ciudadanía"
-  },
-  {
     "prioridad": 1,
     "titulo": "Hospital de Manuel Doblado busca familia de paciente internado",
     "fecha": "05/12/2026 15:39",
@@ -48,20 +40,12 @@
     "resumen": "Tras una inspección se encontró un lugar usado para disposición final de residuos; el alcalde Cuerámaro dijo desconocer el caso"
   },
   {
-    "prioridad": 1,
-    "titulo": "‘Denuncian’ robo de 22 cabezas de ganado en rancho de Manuel Doblado",
-    "fecha": "04/12/2026 16:37",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/denuncian-robo-de-22-cabezas-de-ganado-en-rancho-de-manuel-doblado/",
-    "resumen": "Manuel Doblado, Guanajuato.- El rancho Hacienda Santa María de Bolaños ubicado en Manuel Doblado denunció públicamente el robo de 22 cabezas de ganado. El propietario pidió la intervención de autoridades estatales y federales: “estamos seguros de que no somos las únicas víctimas de la inseguridad que se vive en el campo guanajuatense y en todo …"
-  },
-  {
-    "prioridad": 1,
-    "titulo": "Alcalde de Cuerámaro desconoce inspección de la PAOT al basurero",
-    "fecha": "04/12/2026 16:22",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/alcalde-de-cueramaro-desconoce-inspeccion-de-la-paot-al-basurero/",
-    "resumen": "Por Christopher Rodríguez. Cuerámaro, Guanajuato.- Tras la reciente inspección realizada por la Procuraduría Ambiental y de Ordenamiento Territorial de Guanajuato (PAOT), el presidente municipal de Cuerámaro Humberto Hernández Martínez, aseguró desconocer la inspección que se realizó en el predio donde se deposita la basura. Cuestionado sobre la revisión de la dependencia estatal, el alcalde respondió …"
+    "prioridad": 2,
+    "titulo": "Finalizan obras de la primera etapa de la Línea Morada de Japami en Irapuato",
+    "fecha": "05/12/2026 19:30",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/05/finalizan-obras-de-la-primera-etapa-de-la-linea-morada-de-japami-en-irapuato-173228.html",
+    "resumen": "El proyecto de infraestructura se diseñó con tuberías especiales para llevar agua residual tratada por Japami a varias zonas de Irapuato"
   },
   {
     "prioridad": 2,
@@ -89,6 +73,14 @@
   },
   {
     "prioridad": 2,
+    "titulo": "Ataque armado en florería de Irapuato deja un joven herido y una mujer sin vida",
+    "fecha": "05/12/2026 14:09",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/muere-mujer-tras-ataque-armado-en-una-floreria-de-irapuato-joven-queda-herido-33465932",
+    "resumen": "La pareja fue atacada a balazos mientras atendía el establecimiento en el bulevar San Roque; ambos fueron trasladados por particulares a un hospital, donde la mujer falleció"
+  },
+  {
+    "prioridad": 2,
     "titulo": "Patrulla de FSPE termina en la cuneta del Libramiento Norte de Irapuato tras accidente",
     "fecha": "05/12/2026 13:28",
     "fuente": "Notus",
@@ -99,7 +91,7 @@
     "prioridad": 2,
     "titulo": "Retiran tractor junto a ducto de Pemex en Irapuato y sofocan incendio",
     "fecha": "05/12/2026 13:13",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/retiran-tractor-junto-a-ducto-de-pemex-en-irapuato-y-sofocan-incendio/",
     "resumen": "Irapuato, Guanajuato.- Tras el retiro de un tractor localizado en las inmediaciones del poliducto Salamanca- León de Pemex, el incendio en Irapuato quedó sofocado. Se logró controlar el percance registrado la tarde del pasado viernes y el fuego fue extinguido en su totalidad. “Con el apoyo de un equipo de carga pesada se realizó el …"
   },
@@ -107,7 +99,7 @@
     "prioridad": 2,
     "titulo": "Motociclista atropella a mujer de la tercera edad en Irapuato",
     "fecha": "05/12/2026 12:10",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/motociclista-atropella-a-mujer-de-la-tercera-edad-en-irapuato/",
     "resumen": "Irapuato, Guanajuato.- Una mujer de 61 años, identificada como Margarita Ramírez Gutiérrez, resultó gravemente lesionada tras ser atropellada por una motocicleta de servicio de envíos la mañana de este sábado 5. De acuerdo con información extraoficial, la víctima cruzó la vialidad de manera imprudente. El accidente ocurrió sobre el bulevar Lázaro Cárdenas, a la altura …"
   },
@@ -115,7 +107,7 @@
     "prioridad": 2,
     "titulo": "Hallan 41 mil litros de huachicol y tomas clandestinas en Salamanca e Irapuato",
     "fecha": "05/12/2026 11:51",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/hallan-41-mil-litros-de-huachicol-y-tomas-clandestinas-en-salamanca-e-irapuato/",
     "resumen": "Salamanca/Irapuato, Guanajuato.- Cerca de 41 mil litros de hidrocarburo fueron asegurados por las Fuerzas de Seguridad Pública del Estado y personal de la Defensa, quienes además localizaron dos tomas clandestinas en Salamanca e Irapuato. En Salamanca, un fuerte olor a combustible alertó a los elementos durante un patrullaje. Al inspeccionar el lugar encontraron contenedores ocultos …"
   },
@@ -158,5 +150,13 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-proyecta-ingresos-por-2-mil-898-millones-para-2027-33448263",
     "resumen": "La estimación representa 250 millones de pesos más respecto al presupuesto inicial de 2026; el gasto en personal incluiría a policías, agentes de Tránsito y trabajadores operativos, además del personal administrativo"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Inteligencia artificial podría anticipar fallas en los servicios públicos de Irapuato",
+    "fecha": "05/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-podria-usar-inteligencia-artificial-para-anticipar-fallas-33448102",
+    "resumen": "La administración de la ciudad podría incorporar sistemas tecnológicos capaces de detectar problemas antes de que sean reportados por la ciudadanía; Juan Antonio Reus Montaño consideró viable avanzar hacia ese modelo, aunque las decisiones deberán mantenerse bajo criterio humano."
   }
 ]
