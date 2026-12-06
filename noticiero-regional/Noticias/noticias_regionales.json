@@ -1,19 +1,155 @@
 [
   {
-    "prioridad": 1,
-    "titulo": "Hospital de Manuel Doblado busca familia de paciente internado",
-    "fecha": "05/12/2026 15:39",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/hospital-de-manuel-doblado-busca-familia-de-paciente-internado/",
-    "resumen": "Manuel Doblado, Guanajuato.- El Hospital Comunitario de Manuel Doblado busca a los familiares del paciente J. Jesús Ramírez Sandoval. El señor de la tercera edad permanece internado en el centro médico. A través de redes sociales, el personal del hospital pidió apoyo de la ciudadanía para localizar a sus seres queridos. Las personas que puedan …"
+    "prioridad": 0,
+    "titulo": "Rescatan con vida a hombre que cayó al río Lerma en Pénjamo ¿qué pasó?",
+    "fecha": "06/12/2026 14:49",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/06/rescatan-con-vida-a-hombre-que-cayo-al-rio-lerma-en-penjamo-que-paso-173269.html",
+    "resumen": "A dos días de la localización de dos jinetes ahogados, en Pénjamo se activó la búsqueda para localizar a un hombre que se resbaló y cayó al río"
   },
   {
-    "prioridad": 1,
-    "titulo": "Cuerámaro busca acercar financiamiento y capacitación a comerciantes y emprendedores",
-    "fecha": "05/12/2026 06:27",
+    "prioridad": 0,
+    "titulo": "Abasolo enciende la magia de la Navidad con su tradicional árbol y la Feria del Tamal",
+    "fecha": "06/12/2026 14:09",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/abasolo-enciende-la-magia-de-la-navidad-con-su-tradicional-arbol-y-la-feria-del-tamal/",
+    "resumen": "Familias abasolenses disfrutaron de un espectáculo navideño y de la preparación de 2 mil tamales, en una jornada de convivencia y tradición."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Cobran vida los nuevos locales del Andador Norte del Mercado Hidalgo en Pénjamo",
+    "fecha": "06/12/2026 14:04",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/cobran-vida-los-nuevos-locales-del-andador-norte-del-mercado-hidalgo-en-penjamo/",
+    "resumen": "Comerciantes ofrecen sus productos en este renovado espacio, fortaleciendo la economía local y preservando una tradición de 116 años."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Pénjamo celebra la ordenación sacerdotal de Ramón Pérez Muñoz",
+    "fecha": "06/12/2026 13:26",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/penjamo-celebra-la-ordenacion-sacerdotal-de-ramon-perez-munoz/",
+    "resumen": "Pénjamo, Guanajuato.- La Parroquia de San Francisco de Asís fue sede de la ordenación sacerdotal del diácono Ramón Pérez Muñoz, en una ceremonia religiosa que reunió a familiares, amigos y habitantes de Pénjamo. Durante la celebración se realizó el rito de ordenación mediante la imposición de manos, en un momento acompañado por oraciones y muestras …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Yozajamby Molina entrega nuevos espacios comerciales y abre otra etapa para el Centro Histórico de Pénjamo",
+    "fecha": "06/12/2026 08:55",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/cueramaro-busca-acercar-financiamiento-y-capacitacion-a-comerciantes-y-emprendedores-33447585",
-    "resumen": "El gobierno municipal plantea generar vínculos con Tú Puedes Guanajuato y otras instituciones para llevar alternativas de financiamiento, capacitación y acompañamiento a pequeños negocios, comercios familiares y personas que buscan iniciar una actividad productiva"
+    "url": "https://oem.com.mx/elsoldeirapuato/local/yozajamby-molina-entrega-nuevos-espacios-comerciales-y-abre-otra-etapa-para-el-centro-historico-de-penjamo-33475475",
+    "resumen": "A 116 años de la inauguración del Mercado Hidalgo, la alcaldesa encabezó la entrega de los locales del Andador Norte, en un proyecto que busca recuperar espacios tradicionales del municipio y mejorar las condiciones de las familias comerciantes"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "La Navidad enciende las plazas de Cuerámaro y Abasolo con sus árboles gigantes",
+    "fecha": "06/12/2026 05:42",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/cueramaro-y-abasolo-encienden-sus-arboles-gigantes-y-dan-la-bienvenida-a-la-navidad-33472357",
+    "resumen": "Familias se reunieron en las plazas para presenciar el encendido, disfrutar de espectáculos, compartir alimentos tradicionales y participar en actividades que acompañan la llegada de la Navidad"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Localizan sin vida a joven irapuatense, estaba desaparecido desde 2025",
+    "fecha": "06/12/2026 16:12",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/localizan-sin-vida-a-joven-irapuatense-estaba-desaparecido-desde-2025/",
+    "resumen": "Irapuato, Guanajuato.- Luego de más de un año de búsqueda, Luis Alfredo Pérez Ramírez, joven irapuatense reportado como desaparecido desde el 4 de noviembre de 2025, fue localizado sin vida, informó su madre a través de redes sociales. La última vez que se le vio fue en Irapuato. Desde entonces, familiares y personas que se …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Asesinan a “El Chicharito” joven de 16 años en ataque armado en Irapuato",
+    "fecha": "06/12/2026 16:05",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/asesinan-a-el-chicharito-joven-de-16-anos-en-ataque-armado-en-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Un adolescente de 16 años fue asesinado y otro fue herido en un ataque armado en la colonia 12 de diciembre La agresión se sucedió el sábado a las 11 de la noche, afuera de un domicilio en la calle “Legaria” en la colonia 12 de diciembre, presuntamente fueron atacados a balazos por …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "“Sobrecupo” y pleitos en concierto del grupo Calle 24 en Irapuato",
+    "fecha": "06/12/2026 14:15",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/sobrecupo-y-pleitos-en-concierto-del-grupo-calle-24-en-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Un concierto del grupo Calle 24 en el Lienzo Charro Ignacio León Ornelas, en Irapuato, terminó con riñas en los accesos y la intervención de autoridades municipales por “sobrecupo”. Algunas personas intentaron derribar una puerta para entrar El recinto habría rebasado su capacidad y al menos 500 personas se quedaron afuera del lugar; …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Asesinan a balazos a un hombre en camino de terracería de El Carrizalito, en Irapuato",
+    "fecha": "06/12/2026 13:18",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/asesinan-a-balazos-a-un-hombre-en-camino-de-terraceria-de-el-carrizalito-en-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Un hombre fue asesinado a balazos durante un ataque armado registrado alrededor de las 2:10 de la madrugada de este domingo, en un camino de terracería de la comunidad de El Carrizalito, en Irapuato. La agresión ocurrió en el acceso por el fraccionamiento Villas de San Cayetano. De acuerdo con los reportes, la …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Que la fiesta de Guadalupe no se quede en cohetes y peregrinaciones, pide obispo de Irapuato",
+    "fecha": "06/12/2026 08:16",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/que-la-fiesta-de-guadalupe-no-se-quede-en-cohetes-y-peregrinaciones-pide-obispo-de-irapuato-33474954",
+    "resumen": "Enrique Díaz Díaz llamó a fortalecer el respeto a los derechos humanos desde los hogares y las comunidades; recordó que las celebraciones decembrinas son especialmente dolorosas para las familias que han perdido a un ser querido por la violencia"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Pide obispo de Irapuato que el INE no favorezca a ningún partido político",
+    "fecha": "06/12/2026 08:04",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/pide-obispo-de-irapuato-que-el-ine-no-favorezca-a-ningun-partido-politico-33474623",
+    "resumen": "Enrique Díaz Díaz expresó su preocupación por la sobrerrepresentación legislativa y señaló que el organismo electoral debe actuar con independencia y respetar las decisiones de la ciudadanía en las urnas"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Desde Irapuato, plantean renovar el Consejo General del INE antes de las elecciones de 2027",
+    "fecha": "06/12/2026 07:52",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/desde-irapuato-plantean-renovar-el-consejo-general-del-ine-antes-de-las-elecciones-de-2027-33474420",
+    "resumen": "Juan Miguel Alcántara Soria cuestionó las reglas aprobadas para asignar diputaciones plurinominales y planteó remover a los consejeros electorales si sus decisiones no garantizan imparcialidad"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Asesinan a un hombre y hieren a otro en la colonia 12 de Diciembre de Irapuato",
+    "fecha": "06/12/2026 07:40",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/asesinan-a-un-hombre-y-hieren-a-otro-en-la-colonia-12-de-diciembre-de-irapuato-33474773",
+    "resumen": "Las víctimas fueron trasladadas a un hospital en un vehículo particular tras ser atacadas a balazos durante la madrugada del domingo; uno de los hombres murió mientras recibía atención médica."
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Asesinan a motociclista en la comunidad El Carrizalito de Irapuato",
+    "fecha": "06/12/2026 07:35",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/asesinan-a-motociclista-en-la-comunidad-el-carrizalito-de-irapuato-33474620",
+    "resumen": "El hombre fue atacado a balazos durante la madrugada del domingo; dos patrullas escoltaron la ambulancia que lo trasladó a un hospital, donde personal médico confirmó su muerte"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Atacan a balazos a un hombre en la colonia 12 de Diciembre de Irapuato",
+    "fecha": "06/12/2026 05:51",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/ataque-armado-en-irapuato-motociclista-dispara-contra-un-hombre-en-la-calle-legaria-33472806",
+    "resumen": "La agresión ocurrió durante la madrugada del domingo en la calle Legaria; la víctima fue trasladada a un hospital en un vehículo particular y la Fiscalía General del Estado aseguró casquillos en el lugar"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¿Por qué se celebran los barrios tradicionales de Irapuato en diciembre?",
+    "fecha": "06/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/por-que-se-celebran-los-barrios-tradicionales-de-irapuato-en-diciembre-33465402",
+    "resumen": "Los nueve barrios tradicionales de Irapuato surgieron entre los siglos XVI y XIX, con raíces indígenas, españolas y africanas; en 1880, las celebraciones en honor a la Virgen de Guadalupe comenzaron a fortalecer la identidad de sus habitantes"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato busca darle una segunda vida al agua: apuesta por reúso para aliviar la presión sobre sus pozos",
+    "fecha": "06/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-busca-darle-una-segunda-vida-al-agua-apuesta-por-reuso-para-aliviar-la-presion-sobre-sus-pozos-33460222",
+    "resumen": "La estrategia municipal contempla una nueva planta de tratamiento, la expansión de la Línea Morada y un sistema de monitoreo digital para detectar fugas y fallas; también incluye la protección de zonas naturales vinculadas con los mantos acuíferos"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "De Guatemala y Honduras a Venezuela: Marta Ponce ha visto cambiar la migración durante 16 años en Irapuato",
+    "fecha": "06/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/de-guatemala-y-honduras-a-venezuela-marta-ponce-ha-visto-cambiar-la-migracion-durante-16-anos-en-irapuato-33459946",
+    "resumen": "La activista irapuatense ha auxiliado a personas de distintas nacionalidades que atraviesan la ciudad rumbo a Estados Unidos; recuerda jornadas en las que, asegura, llegaron a concentrarse más de 3 mil 500 migrantes y denuncia que incluso ella enfrentó agresiones de agentes migratorios mientras intentaba ayudar"
   },
   {
     "prioridad": 2,
@@ -22,117 +158,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/05/asesinan-a-duena-de-una-floreria-en-la-calzada-de-guadalupe-en-irapuato-173241.html",
     "resumen": "La propietaria de la florería Mary fue asesinada en Irapuato durante un ataque armado perpetrado por un motociclista en la Calzada de Guadalupe"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Zoológico de Irapuato amplía sus horarios para recibir visitantes durante las vacaciones",
-    "fecha": "05/12/2026 21:19",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/05/zoologico-de-irapuato-amplia-sus-horarios-para-recibir-visitantes-durante-las-vacaciones-173239.html",
-    "resumen": "El Zoológico de Irapuato abrirá todos los días del 21 de diciembre al 10 de enero para recibir a visitantes durante las vacaciones decembrinas"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Finalizan obras de la primera etapa de la Línea Morada de Japami en Irapuato",
-    "fecha": "05/12/2026 19:30",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/05/finalizan-obras-de-la-primera-etapa-de-la-linea-morada-de-japami-en-irapuato-173228.html",
-    "resumen": "El proyecto de infraestructura se diseñó con tuberías especiales para llevar agua residual tratada por Japami a varias zonas de Irapuato"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "LIFA cancela sus torneos por inseguridad en Irapuato; es la segunda liga amateur suspendida",
-    "fecha": "05/12/2026 15:20",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/05/lifa-cancela-sus-torneos-por-inseguridad-en-irapuato-es-la-segunda-liga-amateur-suspendida-173217.html",
-    "resumen": "La LIFA es la liga de fútbol amateur más grande de la ciudad, tras la reunión con autoridades consideraron insegura la situación en Irapuato"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "¿Sin planes para vacaciones de invierno? Visita ZooIra",
-    "fecha": "05/12/2026 15:00",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/sin-planes-para-vacaciones-de-invierno-visita-zooira/",
-    "resumen": "Irapuato, Guanajuato.- Ya se acercan las vacaciones de fin de año y el Zoológico de Irapuato alista su horario especial, para que puedas visitarlo todos los días. Durante 3 semanas, el parque estará abierto de lunes a domingo, para que los visitantes que vengan de Irapuato o de otras partes del país, puedan  conocerlo y …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Sofocan incendio de ducto de Pemex en Santa Elena, Irapuato",
-    "fecha": "05/12/2026 14:59",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/05/sofocan-incendio-de-ducto-de-pemex-en-santa-elena-irapuato-173215.html",
-    "resumen": "La tarde de este sábado Pemex confirmó que el fuego en la comunidad Santa Elena de Irapuato ya se sofocó en su totalidad"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Ataque armado en florería de Irapuato deja un hombre herido y una mujer sin vida",
-    "fecha": "05/12/2026 14:09",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/muere-mujer-tras-ataque-armado-en-una-floreria-de-irapuato-hombre-queda-herido-33465932",
-    "resumen": "La pareja fue atacada a balazos mientras atendía el establecimiento en el bulevar San Roque; ambos fueron trasladados por particulares a un hospital, donde la mujer falleció"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Patrulla de FSPE termina en la cuneta del Libramiento Norte de Irapuato tras accidente",
-    "fecha": "05/12/2026 13:28",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/patrulla-de-fspe-termina-en-la-cuneta-del-libramiento-norte-de-irapuato-tras-accidente/",
-    "resumen": "Irapuato, Guanajuato.- Una patrulla de las Fuerzas de Seguridad Pública del Estado (FSPE) sufrió un accidente y terminó en la cuneta central del Libramiento Norte, sobre la carretera federal Irapuato-Salamanca. El percance ocurrió alrededor de las 6:50 de la mañana de este sábado. Hasta el momento se desconocen las causas del accidente. De acuerdo con …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Retiran tractor junto a ducto de Pemex en Irapuato y sofocan incendio",
-    "fecha": "05/12/2026 13:13",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/retiran-tractor-junto-a-ducto-de-pemex-en-irapuato-y-sofocan-incendio/",
-    "resumen": "Irapuato, Guanajuato.- Tras el retiro de un tractor localizado en las inmediaciones del poliducto Salamanca- León de Pemex, el incendio en Irapuato quedó sofocado. Se logró controlar el percance registrado la tarde del pasado viernes y el fuego fue extinguido en su totalidad. “Con el apoyo de un equipo de carga pesada se realizó el …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Motociclista atropella a mujer de la tercera edad en Irapuato",
-    "fecha": "05/12/2026 12:10",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/motociclista-atropella-a-mujer-de-la-tercera-edad-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Una mujer de 61 años, identificada como Margarita Ramírez Gutiérrez, resultó gravemente lesionada tras ser atropellada por una motocicleta de servicio de envíos la mañana de este sábado 5. De acuerdo con información extraoficial, la víctima cruzó la vialidad de manera imprudente. El accidente ocurrió sobre el bulevar Lázaro Cárdenas, a la altura …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Hallan 41 mil litros de huachicol y tomas clandestinas en Salamanca e Irapuato",
-    "fecha": "05/12/2026 11:51",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/hallan-41-mil-litros-de-huachicol-y-tomas-clandestinas-en-salamanca-e-irapuato/",
-    "resumen": "Salamanca/Irapuato, Guanajuato.- Cerca de 41 mil litros de hidrocarburo fueron asegurados por las Fuerzas de Seguridad Pública del Estado y personal de la Defensa, quienes además localizaron dos tomas clandestinas en Salamanca e Irapuato. En Salamanca, un fuerte olor a combustible alertó a los elementos durante un patrullaje. Al inspeccionar el lugar encontraron contenedores ocultos …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato activa operativo por bajas temperaturas; Protección Civil busca a personas en situación de calle",
-    "fecha": "05/12/2026 08:28",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-activa-operativo-por-bajas-temperaturas-proteccion-civil-busca-a-personas-en-situacion-de-calle-33460109",
-    "resumen": "Los recorridos abarcan el Centro Histórico, bulevares, puentes y hospitales; autoridades tienen identificadas entre ocho y 11 personas en situación de calle, aunque su ubicación cambia diariamente"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "El Irapuato finalizan vacaciones para el Irapuato el miércoles",
-    "fecha": "05/12/2026 07:47",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/deportes/irapuato-regresa-a-entrenamientos-el-9-de-diciembre-rumbo-a-la-segunda-vuelta-33460143",
-    "resumen": "Van a trabajar en la tierra de las fresas, esperando concretar algunos duelos de preparación"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Diciembre enciende las alertas por contaminación en Irapuato: quemas, polvo y frío agravan la calidad del aire",
-    "fecha": "05/12/2026 07:18",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/diciembre-enciende-las-alertas-por-contaminacion-en-irapuato-quemas-polvo-y-frio-agravan-la-calidad-del-aire-33459753",
-    "resumen": "Los episodios más severos se han registrado en Navidad y Año Nuevo; en 2024, la ciudad llegó a reportar concentraciones de hasta 123 microgramos de PM2.5 y 199 de PM10, mientras Sustentabilidad mantiene una fase preventiva para este invierno"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Tráiler pierde el control y termina fuera del camino cerca del CRIT de Irapuato; hay un herido",
-    "fecha": "05/12/2026 06:15",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/accidente-de-trailer-en-libramiento-norte-de-irapuato-provoca-cierre-vial-cerca-del-crit-33458813",
-    "resumen": "El accidente provocó el cierre temporal de la circulación mientras una grúa industrial retiraba la unidad. El operador recibió atención médica"
   }
 ]
