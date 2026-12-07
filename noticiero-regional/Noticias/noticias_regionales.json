@@ -27,7 +27,7 @@
     "prioridad": 0,
     "titulo": "Pénjamo celebra la ordenación sacerdotal de Ramón Pérez Muñoz",
     "fecha": "06/12/2026 13:26",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/penjamo-celebra-la-ordenacion-sacerdotal-de-ramon-perez-munoz/",
     "resumen": "Pénjamo, Guanajuato.- La Parroquia de San Francisco de Asís fue sede de la ordenación sacerdotal del diácono Ramón Pérez Muñoz, en una ceremonia religiosa que reunió a familiares, amigos y habitantes de Pénjamo. Durante la celebración se realizó el rito de ordenación mediante la imposición de manos, en un momento acompañado por oraciones y muestras …"
   },
@@ -46,6 +46,30 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/cueramaro-y-abasolo-encienden-sus-arboles-gigantes-y-dan-la-bienvenida-a-la-navidad-33472357",
     "resumen": "Familias se reunieron en las plazas para presenciar el encendido, disfrutar de espectáculos, compartir alimentos tradicionales y participar en actividades que acompañan la llegada de la Navidad"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Hombre muere tras ataque armado en la comunidad Carrizalito de Irapuato",
+    "fecha": "06/12/2026 18:40",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/06/hombre-muere-tras-ataque-armado-en-la-comunidad-carrizalito-de-irapuato-173283.html",
+    "resumen": "La agresión ocurrió en el cruce de Miguel Hidalgo y Tulipanes de Irapuato, donde la víctima fue hallada junto a una motocicleta"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Confirman muerte de mujer atacada en florería sobre bulevar San Roque",
+    "fecha": "06/12/2026 17:09",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/confirman-muerte-de-mujer-atacada-en-floreria-sobre-bulevar-san-roque/",
+    "resumen": "Irapuato, Guanajuato.- La mujer que resultó gravemente herida durante un ataque armado registrado la tarde del sábado en un establecimiento comercial falleció horas después en el hospital, su muerte fue confirmada este domingo por la fiscalía General del Estado. El atentado se dio en los locales del Mercado Guadalupe, sobre el bulevar San Roque casi …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato prepara su regreso a los entrenamientos",
+    "fecha": "06/12/2026 17:03",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/irapuato-prepara-su-regreso-a-los-entrenamientos/",
+    "resumen": "Por Christopher Rodríguez. Irapuato, Guanajuato.- El club Irapuato terminará su periodo vacacional el próximo miércoles 9 de diciembre, cuando los jugadores regresen a los entrenamientos en el estadio Sergio León Chávez, para su preparación rumbo a la segunda vuelta de la liga Premier. Después de concluir su participación en el torneo internacional Premier y cerrar …"
   },
   {
     "prioridad": 2,
@@ -75,7 +99,7 @@
     "prioridad": 2,
     "titulo": "Asesinan a balazos a un hombre en camino de terracería de El Carrizalito, en Irapuato",
     "fecha": "06/12/2026 13:18",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/asesinan-a-balazos-a-un-hombre-en-camino-de-terraceria-de-el-carrizalito-en-irapuato/",
     "resumen": "Irapuato, Guanajuato.- Un hombre fue asesinado a balazos durante un ataque armado registrado alrededor de las 2:10 de la madrugada de este domingo, en un camino de terracería de la comunidad de El Carrizalito, en Irapuato. La agresión ocurrió en el acceso por el fraccionamiento Villas de San Cayetano. De acuerdo con los reportes, la …"
   },
@@ -134,29 +158,5 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/por-que-se-celebran-los-barrios-tradicionales-de-irapuato-en-diciembre-33465402",
     "resumen": "Los nueve barrios tradicionales de Irapuato surgieron entre los siglos XVI y XIX, con raíces indígenas, españolas y africanas; en 1880, las celebraciones en honor a la Virgen de Guadalupe comenzaron a fortalecer la identidad de sus habitantes"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato busca darle una segunda vida al agua: apuesta por reúso para aliviar la presión sobre sus pozos",
-    "fecha": "06/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-busca-darle-una-segunda-vida-al-agua-apuesta-por-reuso-para-aliviar-la-presion-sobre-sus-pozos-33460222",
-    "resumen": "La estrategia municipal contempla una nueva planta de tratamiento, la expansión de la Línea Morada y un sistema de monitoreo digital para detectar fugas y fallas; también incluye la protección de zonas naturales vinculadas con los mantos acuíferos"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "De Guatemala y Honduras a Venezuela: Marta Ponce ha visto cambiar la migración durante 16 años en Irapuato",
-    "fecha": "06/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/de-guatemala-y-honduras-a-venezuela-marta-ponce-ha-visto-cambiar-la-migracion-durante-16-anos-en-irapuato-33459946",
-    "resumen": "La activista irapuatense ha auxiliado a personas de distintas nacionalidades que atraviesan la ciudad rumbo a Estados Unidos; recuerda jornadas en las que, asegura, llegaron a concentrarse más de 3 mil 500 migrantes y denuncia que incluso ella enfrentó agresiones de agentes migratorios mientras intentaba ayudar"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Asesinan a dueña de una florería en la Calzada de Guadalupe en Irapuato",
-    "fecha": "05/12/2026 21:31",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/05/asesinan-a-duena-de-una-floreria-en-la-calzada-de-guadalupe-en-irapuato-173241.html",
-    "resumen": "La propietaria de la florería Mary fue asesinada en Irapuato durante un ataque armado perpetrado por un motociclista en la Calzada de Guadalupe"
   }
 ]
