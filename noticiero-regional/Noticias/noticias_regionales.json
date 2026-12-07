@@ -40,12 +40,44 @@
     "resumen": "Pénjamo, Guanajuato.- La Parroquia de San Francisco de Asís fue sede de la ordenación sacerdotal del diácono Ramón Pérez Muñoz, en una ceremonia religiosa que reunió a familiares, amigos y habitantes de Pénjamo. Durante la celebración se realizó el rito de ordenación mediante la imposición de manos, en un momento acompañado por oraciones y muestras …"
   },
   {
-    "prioridad": 0,
-    "titulo": "Yozajamby Molina entrega nuevos espacios comerciales y abre otra etapa para el Centro Histórico de Pénjamo",
-    "fecha": "06/12/2026 08:55",
+    "prioridad": 1,
+    "titulo": "Huanímaro reporta obras por más de 90 millones de pesos durante sesión del COPLADEM",
+    "fecha": "07/12/2026 10:44",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/huanimaro-reporta-obras-por-mas-de-90-millones-de-pesos-durante-sesion-del-copladem/",
+    "resumen": "Huanímaro, Guanajuato.- La alcaldesa de Huanímaro, Laura Villalpando Arroyo, encabezó la Segunda Sesión Ordinaria del Comité de Planeación para el Desarrollo Municipal (COPLADEM), en la que se presentaron las obras y proyectos ejecutados durante la actual administración, así como las próximas acciones contempladas para impulsar el desarrollo del municipio. Durante el encuentro, el titular de …"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Manuel Doblado enciende su Árbol de Navidad y da inicio a las fiestas decembrinas",
+    "fecha": "07/12/2026 10:38",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/manuel-doblado-enciende-su-arbol-de-navidad-y-da-inicio-a-las-fiestas-decembrinas/",
+    "resumen": "Manuel Doblado, Guanajuato.- El encendido del Árbol de Navidad en Manuel Doblado marcó el inicio de los festejos navideños y de Fin de Año en el municipio. La noche del sábado, familias dobladenses se reunieron en la Plaza Principal para disfrutar del espectáculo, en una celebración encabezada por el presidente municipal, Gustavo Adolfo Alfaro Reyes. …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Carambola provoca caos vial en Libramiento Norte de Irapuato",
+    "fecha": "07/12/2026 11:03",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/carambola-provoca-caos-vial-en-libramiento-norte-de-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- El Libramiento Norte de Irapuato registró un fuerte congestionamiento luego de una carambola entre tres vehículos. El accidente ocurrió a la altura de la gasolinera Conoco, con dirección a Silao. Al parecer, el hecho dejó daños materiales considerables, aunque al momento se desconoce si hubo personas afectadas. Elementos de Guardia Nacional acudieron a …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Entre cámaras y amistad, la Cofradía Fotográfica de Irapuato festeja a Jesús Landín y Gerardo García",
+    "fecha": "07/12/2026 05:07",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/yozajamby-molina-entrega-nuevos-espacios-comerciales-y-abre-otra-etapa-para-el-centro-historico-de-penjamo-33475475",
-    "resumen": "A 116 años de la inauguración del Mercado Hidalgo, la alcaldesa encabezó la entrega de los locales del Andador Norte, en un proyecto que busca recuperar espacios tradicionales del municipio y mejorar las condiciones de las familias comerciantes"
+    "url": "https://oem.com.mx/elsoldeirapuato/gossip/entre-camaras-y-amistad-la-cofradia-fotografica-de-irapuato-festeja-a-jesus-landin-y-gerardo-garcia-33416174",
+    "resumen": "Estos buenos amigos disfrutaron de una agradable convivencia que se convirtió en la ocasión perfecta para felicitar y homenajear a estos dos importantes pilares del colectivo"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Lunes de tráfico en Irapuato: dos choques complican la circulación en la federal 45",
+    "fecha": "07/12/2026 04:37",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/lunes-de-trafico-en-irapuato-dos-choques-complican-la-circulacion-en-la-federal-45-33486641",
+    "resumen": "Cinco vehículos estuvieron involucrados en accidentes registrados a la altura de las gasolineras Las Gemelas y frente al ITESI; este último percance provocó afectaciones viales durante más de una hora"
   },
   {
     "prioridad": 2,
@@ -57,19 +89,19 @@
   },
   {
     "prioridad": 2,
-    "titulo": "Diputada Maribel Aguilar critica falta de coordinación entre Irapuato y gobierno federal",
-    "fecha": "07/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/diputada-maribel-aguilar-critica-falta-de-coordinacion-entre-irapuato-y-gobierno-federal-33476803",
-    "resumen": "La legisladora de Morena aseguró que las diferencias políticas entre las autoridades municipales y la Federación han limitado oportunidades de desarrollo para Irapuato"
-  },
-  {
-    "prioridad": 2,
     "titulo": "Un museo de talla mundial para Irapuato: la propuesta que impulsan los arquitectos",
     "fecha": "07/12/2026 01:00",
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/un-museo-de-talla-mundial-para-irapuato-la-propuesta-que-impulsan-los-arquitectos-33475568",
     "resumen": "El Colegio de Arquitectos propone crear un recinto con auditorio y salas de exposiciones; para desarrollar la iniciativa ha establecido contacto con Enrique Norten, arquitecto mexicano que diseñó las instalaciones del Langebio en Irapuato"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Diputada Maribel Aguilar critica falta de coordinación entre Irapuato y gobierno federal",
+    "fecha": "07/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/diputada-maribel-aguilar-critica-falta-de-coordinacion-entre-irapuato-y-gobierno-federal-33476803",
+    "resumen": "La legisladora de Morena aseguró que las diferencias políticas entre las autoridades municipales y la Federación han limitado oportunidades de desarrollo para Irapuato"
   },
   {
     "prioridad": 2,
@@ -126,37 +158,5 @@
     "fuente": "Notus",
     "url": "https://notus.com.mx/asesinan-a-el-chicharito-joven-de-16-anos-en-ataque-armado-en-irapuato/",
     "resumen": "Irapuato, Guanajuato.- Un adolescente de 16 años fue asesinado y otro fue herido en un ataque armado en la colonia 12 de diciembre La agresión se sucedió el sábado a las 11 de la noche, afuera de un domicilio en la calle “Legaria” en la colonia 12 de diciembre, presuntamente fueron atacados a balazos por …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "La magia de Santa llena el Teatro de la Ciudad; reconocen a quienes han hecho posible esta tradición",
-    "fecha": "06/12/2026 15:23",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/la-magia-de-santa-llena-el-teatro-de-la-ciudad-reconocen-a-quienes-han-hecho-posible-esta-tradicion-33481775",
-    "resumen": "La Magia de Santa presentó su quinto aniversario en Irapuato, con un Teatro de la Ciudad lleno y un desfile previsto para el 20 de diciembre"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "“Sobrecupo” y pleitos en concierto del grupo Calle 24 en Irapuato",
-    "fecha": "06/12/2026 14:15",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/sobrecupo-y-pleitos-en-concierto-del-grupo-calle-24-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Un concierto del grupo Calle 24 en el Lienzo Charro Ignacio León Ornelas, en Irapuato, terminó con riñas en los accesos y la intervención de autoridades municipales por “sobrecupo”. Algunas personas intentaron derribar una puerta para entrar El recinto habría rebasado su capacidad y al menos 500 personas se quedaron afuera del lugar; …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Asesinan a balazos a un hombre en camino de terracería de El Carrizalito, en Irapuato",
-    "fecha": "06/12/2026 13:18",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/asesinan-a-balazos-a-un-hombre-en-camino-de-terraceria-de-el-carrizalito-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Un hombre fue asesinado a balazos durante un ataque armado registrado alrededor de las 2:10 de la madrugada de este domingo, en un camino de terracería de la comunidad de El Carrizalito, en Irapuato. La agresión ocurrió en el acceso por el fraccionamiento Villas de San Cayetano. De acuerdo con los reportes, la …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Que la fiesta de Guadalupe no se quede en cohetes y peregrinaciones, pide obispo de Irapuato",
-    "fecha": "06/12/2026 08:16",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/que-la-fiesta-de-guadalupe-no-se-quede-en-cohetes-y-peregrinaciones-pide-obispo-de-irapuato-33474954",
-    "resumen": "Enrique Díaz Díaz llamó a fortalecer el respeto a los derechos humanos desde los hogares y las comunidades; recordó que las celebraciones decembrinas son especialmente dolorosas para las familias que han perdido a un ser querido por la violencia"
   }
 ]
