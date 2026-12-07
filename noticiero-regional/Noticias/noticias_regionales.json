@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Automovilista muere tras caer de un puente en Pénjamo; también falleció un caballo",
+    "fecha": "06/12/2026 22:15",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/06/automovilista-muere-tras-caer-de-un-puente-en-penjamo-tambien-fallecio-un-caballo-173300.html",
+    "resumen": "El conductor perdió el control sobre el camino que comunica Pénjamo y Yurécuaro, cerca de Quesera de Cortés en Pénjamo"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Rescatan con vida a hombre que cayó al río Lerma en Pénjamo ¿qué pasó?",
     "fecha": "06/12/2026 14:49",
     "fuente": "Periódico Correo",
@@ -40,12 +48,36 @@
     "resumen": "A 116 años de la inauguración del Mercado Hidalgo, la alcaldesa encabezó la entrega de los locales del Andador Norte, en un proyecto que busca recuperar espacios tradicionales del municipio y mejorar las condiciones de las familias comerciantes"
   },
   {
-    "prioridad": 0,
-    "titulo": "La Navidad enciende las plazas de Cuerámaro y Abasolo con sus árboles gigantes",
-    "fecha": "06/12/2026 05:42",
+    "prioridad": 2,
+    "titulo": "Bardas deterioradas y canchas que se inundan: señalan fallas en obras escolares de Irapuato",
+    "fecha": "07/12/2026 01:48",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/cueramaro-y-abasolo-encienden-sus-arboles-gigantes-y-dan-la-bienvenida-a-la-navidad-33472357",
-    "resumen": "Familias se reunieron en las plazas para presenciar el encendido, disfrutar de espectáculos, compartir alimentos tradicionales y participar en actividades que acompañan la llegada de la Navidad"
+    "url": "https://oem.com.mx/elsoldeirapuato/local/bardas-deterioradas-y-canchas-que-se-inundan-senalan-fallas-en-obras-escolares-de-irapuato-33475623",
+    "resumen": "Karen Guerra, síndica del Ayuntamiento de Irapuato, cuestionó la supervisión de trabajos realizados con recursos federales y advirtió que corregir las deficiencias podría obligar a destinar nuevamente dinero público"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Diputada Maribel Aguilar critica falta de coordinación entre Irapuato y gobierno federal",
+    "fecha": "07/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/diputada-maribel-aguilar-critica-falta-de-coordinacion-entre-irapuato-y-gobierno-federal-33476803",
+    "resumen": "La legisladora de Morena aseguró que las diferencias políticas entre las autoridades municipales y la Federación han limitado oportunidades de desarrollo para Irapuato"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Un museo de talla mundial para Irapuato: la propuesta que impulsan los arquitectos",
+    "fecha": "07/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/un-museo-de-talla-mundial-para-irapuato-la-propuesta-que-impulsan-los-arquitectos-33475568",
+    "resumen": "El Colegio de Arquitectos propone crear un recinto con auditorio y salas de exposiciones; para desarrollar la iniciativa ha establecido contacto con Enrique Norten, arquitecto mexicano que diseñó las instalaciones del Langebio en Irapuato"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Alertan en Irapuato por páginas falsas con descuentos de hasta 80% durante la temporada de aguinaldos",
+    "fecha": "06/12/2026 20:36",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/06/alertan-en-irapuato-por-paginas-falsas-con-descuentos-de-hasta-80-durante-la-temporada-de-aguinaldos-173293.html",
+    "resumen": "Anuncios patrocinados en redes sociales suplantan a tiendas como Innova Sport para robar datos bancarios; recomiendan verificar promociones en canales oficiales antes de comprar"
   },
   {
     "prioridad": 2,
@@ -73,6 +105,14 @@
   },
   {
     "prioridad": 2,
+    "titulo": "Familia Puga Juárez debuta como anfitriona en los Tradicionales Barrios",
+    "fecha": "06/12/2026 16:51",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/familia-puga-juarez-debuta-como-anfitriona-en-los-tradicionales-barrios-33482519",
+    "resumen": "La familia Puga Juárez debutó como anfitriona de los Tradicionales Barrios en Irapuato, con tostadas, ponche y cerca de 50 invitados"
+  },
+  {
+    "prioridad": 2,
     "titulo": "Localizan sin vida a joven irapuatense, estaba desaparecido desde 2025",
     "fecha": "06/12/2026 16:12",
     "fuente": "Notus",
@@ -86,6 +126,14 @@
     "fuente": "Notus",
     "url": "https://notus.com.mx/asesinan-a-el-chicharito-joven-de-16-anos-en-ataque-armado-en-irapuato/",
     "resumen": "Irapuato, Guanajuato.- Un adolescente de 16 años fue asesinado y otro fue herido en un ataque armado en la colonia 12 de diciembre La agresión se sucedió el sábado a las 11 de la noche, afuera de un domicilio en la calle “Legaria” en la colonia 12 de diciembre, presuntamente fueron atacados a balazos por …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "La magia de Santa llena el Teatro de la Ciudad; reconocen a quienes han hecho posible esta tradición",
+    "fecha": "06/12/2026 15:23",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/la-magia-de-santa-llena-el-teatro-de-la-ciudad-reconocen-a-quienes-han-hecho-posible-esta-tradicion-33481775",
+    "resumen": "La Magia de Santa presentó su quinto aniversario en Irapuato, con un Teatro de la Ciudad lleno y un desfile previsto para el 20 de diciembre"
   },
   {
     "prioridad": 2,
@@ -110,53 +158,5 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/que-la-fiesta-de-guadalupe-no-se-quede-en-cohetes-y-peregrinaciones-pide-obispo-de-irapuato-33474954",
     "resumen": "Enrique Díaz Díaz llamó a fortalecer el respeto a los derechos humanos desde los hogares y las comunidades; recordó que las celebraciones decembrinas son especialmente dolorosas para las familias que han perdido a un ser querido por la violencia"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Pide obispo de Irapuato que el INE no favorezca a ningún partido político",
-    "fecha": "06/12/2026 08:04",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/pide-obispo-de-irapuato-que-el-ine-no-favorezca-a-ningun-partido-politico-33474623",
-    "resumen": "Enrique Díaz Díaz expresó su preocupación por la sobrerrepresentación legislativa y señaló que el organismo electoral debe actuar con independencia y respetar las decisiones de la ciudadanía en las urnas"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Desde Irapuato, plantean renovar el Consejo General del INE antes de las elecciones de 2027",
-    "fecha": "06/12/2026 07:52",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/desde-irapuato-plantean-renovar-el-consejo-general-del-ine-antes-de-las-elecciones-de-2027-33474420",
-    "resumen": "Juan Miguel Alcántara Soria cuestionó las reglas aprobadas para asignar diputaciones plurinominales y planteó remover a los consejeros electorales si sus decisiones no garantizan imparcialidad"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Asesinan a un hombre y hieren a otro en la colonia 12 de Diciembre de Irapuato",
-    "fecha": "06/12/2026 07:40",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/asesinan-a-un-hombre-y-hieren-a-otro-en-la-colonia-12-de-diciembre-de-irapuato-33474773",
-    "resumen": "Las víctimas fueron trasladadas a un hospital en un vehículo particular tras ser atacadas a balazos durante la madrugada del domingo; uno de los hombres murió mientras recibía atención médica."
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Asesinan a motociclista en la comunidad El Carrizalito de Irapuato",
-    "fecha": "06/12/2026 07:35",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/asesinan-a-motociclista-en-la-comunidad-el-carrizalito-de-irapuato-33474620",
-    "resumen": "El hombre fue atacado a balazos durante la madrugada del domingo; dos patrullas escoltaron la ambulancia que lo trasladó a un hospital, donde personal médico confirmó su muerte"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Atacan a balazos a un hombre en la colonia 12 de Diciembre de Irapuato",
-    "fecha": "06/12/2026 05:51",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/ataque-armado-en-irapuato-motociclista-dispara-contra-un-hombre-en-la-calle-legaria-33472806",
-    "resumen": "La agresión ocurrió durante la madrugada del domingo en la calle Legaria; la víctima fue trasladada a un hospital en un vehículo particular y la Fiscalía General del Estado aseguró casquillos en el lugar"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "¿Por qué se celebran los barrios tradicionales de Irapuato en diciembre?",
-    "fecha": "06/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/por-que-se-celebran-los-barrios-tradicionales-de-irapuato-en-diciembre-33465402",
-    "resumen": "Los nueve barrios tradicionales de Irapuato surgieron entre los siglos XVI y XIX, con raíces indígenas, españolas y africanas; en 1880, las celebraciones en honor a la Virgen de Guadalupe comenzaron a fortalecer la identidad de sus habitantes"
   }
 ]
