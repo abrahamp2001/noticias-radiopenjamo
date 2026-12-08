@@ -1,27 +1,11 @@
 [
   {
     "prioridad": 0,
-    "titulo": "Laberinto y El Gerry se presentan en el Poliforum Abasolo",
-    "fecha": "07/12/2026 18:32",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/laberinto-el-gerry-poliforum-abasolo/",
-    "resumen": "El Gobierno Municipal informó que el concierto reunió a un numeroso público como parte de las actividades de entretenimiento en Abasolo."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "DIF Pénjamo fortalece la convivencia comunitaria con posada navideña en Mesa de Méndez",
-    "fecha": "07/12/2026 17:47",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/dif-penjamo-fortalece-la-convivencia-comunitaria-con-posada-navidena-en-mesa-de-mendez/",
-    "resumen": "A través de Red Móvil Salud y Bienestar Comunitario, se promueve la integración familiar y la preservación de las tradiciones."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Abasolo firma convenio con Infonavit para acercar opciones de vivienda",
-    "fecha": "07/12/2026 16:13",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/abasolo-infonavit-convenio-vivienda-2026/",
-    "resumen": "El municipio informó que el acuerdo busca orientar a las familias sobre programas y opciones de financiamiento."
+    "titulo": "Hallan el cuerpo sin vida de una persona sobre las vías en Pénjamo",
+    "fecha": "07/12/2026 22:47",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/07/hallan-el-cuerpo-sin-vida-de-una-persona-sobre-las-vias-en-penjamo-173397.html",
+    "resumen": "Vecinos reportaron el hallazgo al sistema de emergencias de Pénjamo; el cuerpo presentaba varias lesiones, por lo que se presume un hecho violento"
   },
   {
     "prioridad": 0,
@@ -49,35 +33,11 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Pénjamo se ilumina con el encendido de sus árboles navideños",
-    "fecha": "07/12/2026 13:18",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/penjamo-se-ilumina-con-el-encendido-de-sus-arboles-navidenos/",
-    "resumen": "Familias penjamenses disfrutaron de música en vivo, espectáculos y atracciones gratuitas en el Jardín Ana María Gallaga y Utopía."
-  },
-  {
-    "prioridad": 0,
     "titulo": "Pénjamo se ilumina de Navidad: luces, música y sonrisas acompañan el encendido de dos árboles monumentales",
     "fecha": "07/12/2026 08:18",
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/penjamo-se-ilumina-de-navidad-luces-musica-y-sonrisas-acompanan-el-encendido-de-dos-arboles-monumentales-33488993",
     "resumen": "La celebración continuó en la Utopía, donde otro árbol gigante, un carrusel y una pista de hielo forman parte de los atractivos que permanecerán hasta el 6 de enero"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Automovilista muere tras caer de un puente en Pénjamo; también falleció un caballo",
-    "fecha": "06/12/2026 22:15",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/06/automovilista-muere-tras-caer-de-un-puente-en-penjamo-tambien-fallecio-un-caballo-173300.html",
-    "resumen": "El conductor perdió el control sobre el camino que comunica Pénjamo y Yurécuaro, cerca de Quesera de Cortés en Pénjamo"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Arranca la temporada 2026–2027 de la Liga Abasolense de Fútbol Amateur",
-    "fecha": "07/12/2026 16:13",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/liga-abasolense-futbol-2026-2027/",
-    "resumen": "Jugadores y familias acompañaron la inauguración del nuevo ciclo de competencias en Abasolo."
   },
   {
     "prioridad": 0,
@@ -158,5 +118,45 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/07/retiran-30-cajones-de-boleros-y-casetas-abandonadas-en-banquetas-de-irapuato-173379.html",
     "resumen": "El Gobierno de Irapuato retiró alrededor de 30 cajones de boleros, casetas y estructuras abandonadas para liberar banquetas y espacios públicos"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Explosión en ducto de Pemex en Irapuato sí estuvo relacionada con huachicol; detectan dos o más casos por día",
+    "fecha": "07/12/2026 20:20",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/07/explosion-en-ducto-de-pemex-en-irapuato-si-estuvo-relacionada-con-huachicol-detectan-dos-o-mas-casos-por-dia-173376.html",
+    "resumen": "El secretario de Gobierno de Guanajuato reconoció que el caso de la explosión del ducto de Pemex en los límites de Irapuato fue por una toma clandestina"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Van 64 detenidos en Los Barrios de Irapuato",
+    "fecha": "07/12/2026 17:38",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/van-64-detenidos-en-los-barrios-de-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- La Secretaría de Seguridad Ciudadana (SSC) de Irapuato dio a conocer que ha detenido a 64 personas lo que va de Los Barrios. En los operativos, aseguraron tres armas de fuego, 60 dosis de presunta droga, y han recuperado 19 vehículos. De los detenidos, 21 fueron por su presunta participación en delitos y …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¿Qué impuestos subirán en León, Guanajuato, Silao o Irapuato? Así avanzan los análisis en el Congreso",
+    "fecha": "07/12/2026 16:34",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/07/que-impuestos-subiran-en-leon-guanajuato-silao-o-irapuato-asi-avanzan-los-analisis-en-el-congreso-173351.html",
+    "resumen": "Las comisiones del Congreso aprobaron las leyes de ingresos municipales para 2027, que mantienen aumentos en tarifas de agua y cobros veterinarios"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¡Que no te la suspendan! Registra tu línea antes de esta fecha",
+    "fecha": "07/12/2026 16:25",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/que-no-te-la-suspendan-registra-tu-linea-antes-de-esta-fecha/",
+    "resumen": "Por Christopher Rodríguez. Irapuato, Guanajuato.- Los usuarios de telefonía celular cuyos números terminan en 8 y 9 tienen durante diciembre sus últimas fechas para completar el registro obligatorio de sus líneas y evitar la suspensión del servicio. De acuerdo con el calendario de vinculación, los números con terminación en 8 tienen como fecha límite el …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "De Ingeniero Industrial a repartidor",
+    "fecha": "07/12/2026 16:22",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/de-ingeniero-industrial-a-repartidor/",
+    "resumen": "Por Christopher Rodríguez. Irapuato, Guanajuato.- Con un título de ingeniero industrial y un sueño, Diego se topó con una realidad distinta, tras ir en búsqueda de una oferta laboral. Diego es un ingeniero industrial quien, al terminar sus estudios, comenzó a buscar oportunidades, sin embargo, uno de los trabajos que encontró le ofrecía una oferta …"
   }
 ]
