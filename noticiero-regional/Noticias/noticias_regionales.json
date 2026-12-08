@@ -1,6 +1,70 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Laberinto y El Gerry se presentan en el Poliforum Abasolo",
+    "fecha": "07/12/2026 18:32",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/laberinto-el-gerry-poliforum-abasolo/",
+    "resumen": "El Gobierno Municipal informó que el concierto reunió a un numeroso público como parte de las actividades de entretenimiento en Abasolo."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "DIF Pénjamo fortalece la convivencia comunitaria con posada navideña en Mesa de Méndez",
+    "fecha": "07/12/2026 17:47",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/dif-penjamo-fortalece-la-convivencia-comunitaria-con-posada-navidena-en-mesa-de-mendez/",
+    "resumen": "A través de Red Móvil Salud y Bienestar Comunitario, se promueve la integración familiar y la preservación de las tradiciones."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Abasolo firma convenio con Infonavit para acercar opciones de vivienda",
+    "fecha": "07/12/2026 16:13",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/abasolo-infonavit-convenio-vivienda-2026/",
+    "resumen": "El municipio informó que el acuerdo busca orientar a las familias sobre programas y opciones de financiamiento."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Gobierno de Abasolo e INFONAVIT firman convenio para facilitar acceso a vivienda",
+    "fecha": "07/12/2026 15:55",
+    "fuente": "Notus página 2",
+    "url": "https://notus.com.mx/gobierno-de-abasolo-e-infonavit-firman-convenio-para-facilitar-acceso-a-vivienda/",
+    "resumen": "Abasolo, Guanajuato.- El Gobierno Municipal de Abasolo estableció un convenio de colaboración con el Instituto del Fondo Nacional de la Vivienda para los Trabajadores (INFONAVIT), con el objetivo de acercar alternativas de financiamiento que faciliten a las familias el acceso a una vivienda y la posibilidad de construir un patrimonio propio. El acuerdo busca fortalecer …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Laberinto y El Gerry reúnen a numeroso público en el Poliforum Abasolo",
+    "fecha": "07/12/2026 15:45",
+    "fuente": "Notus página 2",
+    "url": "https://notus.com.mx/laberinto-y-el-gerry-reunen-a-numeroso-publico-en-el-poliforum-abasolo/",
+    "resumen": "Abasolo, Guanajuato.- Las presentaciones de Laberinto y El Gerry en el Poliforum Abasolo reunieron a un numeroso público durante una noche de música y entretenimiento, en la que las personas asistentes disfrutaron de las interpretaciones de ambos artistas. El espectáculo formó parte de las actividades organizadas en el municipio para ofrecer opciones de diversión y …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Encienden Árbol Navideño en Abasolo y realizan Feria del Tamal",
+    "fecha": "07/12/2026 15:35",
+    "fuente": "Notus página 2",
+    "url": "https://notus.com.mx/encienden-arbol-navideno-en-abasolo-y-realizan-feria-del-tamal/",
+    "resumen": "Abasolo, Guanajuato.- El encendido del Árbol Navideño en Abasolo reunió a cientos de familias que participaron en una celebración con música, actividades culturales y la tradicional Feria del Tamal, donde se ofrecieron alrededor de 2 mil piezas. El evento se convirtió en un espacio de convivencia para las y los habitantes del municipio, como parte …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Pénjamo se ilumina con el encendido de sus árboles navideños",
+    "fecha": "07/12/2026 13:18",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/penjamo-se-ilumina-con-el-encendido-de-sus-arboles-navidenos/",
+    "resumen": "Familias penjamenses disfrutaron de música en vivo, espectáculos y atracciones gratuitas en el Jardín Ana María Gallaga y Utopía."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Pénjamo se ilumina de Navidad: luces, música y sonrisas acompañan el encendido de dos árboles monumentales",
+    "fecha": "07/12/2026 08:18",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/penjamo-se-ilumina-de-navidad-luces-musica-y-sonrisas-acompanan-el-encendido-de-dos-arboles-monumentales-33488993",
+    "resumen": "La celebración continuó en la Utopía, donde otro árbol gigante, un carrusel y una pista de hielo forman parte de los atractivos que permanecerán hasta el 6 de enero"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Automovilista muere tras caer de un puente en Pénjamo; también falleció un caballo",
     "fecha": "06/12/2026 22:15",
     "fuente": "Periódico Correo",
@@ -9,41 +73,49 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Rescatan con vida a hombre que cayó al río Lerma en Pénjamo ¿qué pasó?",
-    "fecha": "06/12/2026 14:49",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/06/rescatan-con-vida-a-hombre-que-cayo-al-rio-lerma-en-penjamo-que-paso-173269.html",
-    "resumen": "A dos días de la localización de dos jinetes ahogados, en Pénjamo se activó la búsqueda para localizar a un hombre que se resbaló y cayó al río"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Abasolo enciende la magia de la Navidad con su tradicional árbol y la Feria del Tamal",
-    "fecha": "06/12/2026 14:09",
+    "titulo": "Arranca la temporada 2026–2027 de la Liga Abasolense de Fútbol Amateur",
+    "fecha": "07/12/2026 16:13",
     "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/abasolo-enciende-la-magia-de-la-navidad-con-su-tradicional-arbol-y-la-feria-del-tamal/",
-    "resumen": "Familias abasolenses disfrutaron de un espectáculo navideño y de la preparación de 2 mil tamales, en una jornada de convivencia y tradición."
+    "url": "https://www.penjamotv.com/liga-abasolense-futbol-2026-2027/",
+    "resumen": "Jugadores y familias acompañaron la inauguración del nuevo ciclo de competencias en Abasolo."
   },
   {
     "prioridad": 0,
-    "titulo": "Cobran vida los nuevos locales del Andador Norte del Mercado Hidalgo en Pénjamo",
-    "fecha": "06/12/2026 14:04",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/cobran-vida-los-nuevos-locales-del-andador-norte-del-mercado-hidalgo-en-penjamo/",
-    "resumen": "Comerciantes ofrecen sus productos en este renovado espacio, fortaleciendo la economía local y preservando una tradición de 116 años."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Pénjamo celebra la ordenación sacerdotal de Ramón Pérez Muñoz",
-    "fecha": "06/12/2026 13:26",
+    "titulo": "Inauguran temporada 2026-2027 de la Liga Abasolense de Fútbol Amateur",
+    "fecha": "07/12/2026 15:49",
     "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/penjamo-celebra-la-ordenacion-sacerdotal-de-ramon-perez-munoz/",
-    "resumen": "Pénjamo, Guanajuato.- La Parroquia de San Francisco de Asís fue sede de la ordenación sacerdotal del diácono Ramón Pérez Muñoz, en una ceremonia religiosa que reunió a familiares, amigos y habitantes de Pénjamo. Durante la celebración se realizó el rito de ordenación mediante la imposición de manos, en un momento acompañado por oraciones y muestras …"
+    "url": "https://notus.com.mx/inauguran-temporada-2026-2027-de-la-liga-abasolense-de-futbol-amateur/",
+    "resumen": "Abasolo, Guanajuato.- La Liga Abasolense de Fútbol Amateur (LAFA) inauguró su temporada 2026-2027 con la participación de jugadores, familias y representantes del ámbito deportivo, dando inicio a un nuevo ciclo de competencia para los equipos del municipio de Abasolo. Durante esta temporada, niñas, niños y jóvenes tendrán la oportunidad de participar en encuentros deportivos y …"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Manuel Doblado entrega 550 calentadores solares y estufas ecológicas a familias de 31 comunidades",
+    "fecha": "07/12/2026 16:59",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/manuel-doblado-entrega-550-calentadores-solares-y-estufas-ecologicas-a-familias-de-31-comunidades/",
+    "resumen": "Manuel Doblado, Guanajuato.- Familias de 31 comunidades de Manuel Doblado recibirán 550 equipos entre calentadores solares y estufas ecológicas, como parte de un programa de apoyo social que representa una inversión de 3 millones 806 mil 85 pesos, financiada en partes iguales por los gobiernos municipal y estatal. El presidente municipal, Gustavo Adolfo Alfaro Reyes, acudió …"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Alcalde de Cuerámaro descarta adquirir deuda, ni adelantos",
+    "fecha": "07/12/2026 16:18",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/alcalde-de-cueramaro-descarta-adquirir-deuda-ni-adelantos/",
+    "resumen": "Por Christopher Rodríguez. Cuerámaro, Guanajuato.- Cuerámaro busca cumplir sus compromisos y avanzar en proyectos con recursos propios y apoyos estatales, sin recurrir a más endeudamiento, señala alcalde Humberto Hernández “Profe Beto”. El presidente municipal de Cuerámaro, Humberto Hernández Martínez, señaló que la intención económica en el municipio es atender las necesidades sin recurrir a créditos, …"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Huanímaro inicia Campaña Invernal 2026 con entrega de 400 cobijas",
+    "fecha": "07/12/2026 15:53",
+    "fuente": "Notus página 2",
+    "url": "https://notus.com.mx/huanimaro-inicia-campana-invernal-2026-con-entrega-de-400-cobijas/",
+    "resumen": "Huanímaro, Guanajuato.- La Campaña Invernal 2026 “Cobijo que Abraza” inició en Huanímaro con la entrega de 400 cobijas a familias de distintas localidades, como parte de las acciones del Sistema Municipal para el Desarrollo Integral de la Familia (DIF) para atender a personas en situación vulnerable durante la temporada de frío. La administración municipal informó …"
   },
   {
     "prioridad": 1,
     "titulo": "Huanímaro reporta obras por más de 90 millones de pesos durante sesión del COPLADEM",
     "fecha": "07/12/2026 10:44",
-    "fuente": "Notus",
+    "fuente": "Notus página 3",
     "url": "https://notus.com.mx/huanimaro-reporta-obras-por-mas-de-90-millones-de-pesos-durante-sesion-del-copladem/",
     "resumen": "Huanímaro, Guanajuato.- La alcaldesa de Huanímaro, Laura Villalpando Arroyo, encabezó la Segunda Sesión Ordinaria del Comité de Planeación para el Desarrollo Municipal (COPLADEM), en la que se presentaron las obras y proyectos ejecutados durante la actual administración, así como las próximas acciones contempladas para impulsar el desarrollo del municipio. Durante el encuentro, el titular de …"
   },
@@ -51,112 +123,40 @@
     "prioridad": 1,
     "titulo": "Manuel Doblado enciende su Árbol de Navidad y da inicio a las fiestas decembrinas",
     "fecha": "07/12/2026 10:38",
-    "fuente": "Notus",
+    "fuente": "Notus página 3",
     "url": "https://notus.com.mx/manuel-doblado-enciende-su-arbol-de-navidad-y-da-inicio-a-las-fiestas-decembrinas/",
     "resumen": "Manuel Doblado, Guanajuato.- El encendido del Árbol de Navidad en Manuel Doblado marcó el inicio de los festejos navideños y de Fin de Año en el municipio. La noche del sábado, familias dobladenses se reunieron en la Plaza Principal para disfrutar del espectáculo, en una celebración encabezada por el presidente municipal, Gustavo Adolfo Alfaro Reyes. …"
   },
   {
-    "prioridad": 2,
-    "titulo": "Carambola provoca caos vial en Libramiento Norte de Irapuato",
-    "fecha": "07/12/2026 11:03",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/carambola-provoca-caos-vial-en-libramiento-norte-de-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- El Libramiento Norte de Irapuato registró un fuerte congestionamiento luego de una carambola entre tres vehículos. El accidente ocurrió a la altura de la gasolinera Conoco, con dirección a Silao. Al parecer, el hecho dejó daños materiales considerables, aunque al momento se desconoce si hubo personas afectadas. Elementos de Guardia Nacional acudieron a …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Entre cámaras y amistad, la Cofradía Fotográfica de Irapuato festeja a Jesús Landín y Gerardo García",
-    "fecha": "07/12/2026 05:07",
+    "prioridad": 1,
+    "titulo": "Entregan cobijas en Huanímaro; alcaldesa defiende los programas de apoyo social",
+    "fecha": "07/12/2026 09:08",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/gossip/entre-camaras-y-amistad-la-cofradia-fotografica-de-irapuato-festeja-a-jesus-landin-y-gerardo-garcia-33416174",
-    "resumen": "Estos buenos amigos disfrutaron de una agradable convivencia que se convirtió en la ocasión perfecta para felicitar y homenajear a estos dos importantes pilares del colectivo"
+    "url": "https://oem.com.mx/elsoldeirapuato/local/entregan-cobijas-en-huanimaro-alcaldesa-defiende-los-programas-de-apoyo-social-33489685",
+    "resumen": "La distribución de cobijas a habitantes de Huanímaro puso nuevamente sobre la mesa la discusión sobre el destino de los recursos públicos: mientras en redes sociales se cuestiona la entrega de apoyos y se pide priorizar las obras"
   },
   {
     "prioridad": 2,
-    "titulo": "Lunes de tráfico en Irapuato: dos choques complican la circulación en la federal 45",
-    "fecha": "07/12/2026 04:37",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/lunes-de-trafico-en-irapuato-dos-choques-complican-la-circulacion-en-la-federal-45-33486641",
-    "resumen": "Cinco vehículos estuvieron involucrados en accidentes registrados a la altura de las gasolineras Las Gemelas y frente al ITESI; este último percance provocó afectaciones viales durante más de una hora"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Bardas deterioradas y canchas que se inundan: señalan fallas en obras escolares de Irapuato",
-    "fecha": "07/12/2026 01:48",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/bardas-deterioradas-y-canchas-que-se-inundan-senalan-fallas-en-obras-escolares-de-irapuato-33475623",
-    "resumen": "Karen Guerra, síndica del Ayuntamiento de Irapuato, cuestionó la supervisión de trabajos realizados con recursos federales y advirtió que corregir las deficiencias podría obligar a destinar nuevamente dinero público"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Un museo de talla mundial para Irapuato: la propuesta que impulsan los arquitectos",
-    "fecha": "07/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/un-museo-de-talla-mundial-para-irapuato-la-propuesta-que-impulsan-los-arquitectos-33475568",
-    "resumen": "El Colegio de Arquitectos propone crear un recinto con auditorio y salas de exposiciones; para desarrollar la iniciativa ha establecido contacto con Enrique Norten, arquitecto mexicano que diseñó las instalaciones del Langebio en Irapuato"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Diputada Maribel Aguilar critica falta de coordinación entre Irapuato y gobierno federal",
-    "fecha": "07/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/diputada-maribel-aguilar-critica-falta-de-coordinacion-entre-irapuato-y-gobierno-federal-33476803",
-    "resumen": "La legisladora de Morena aseguró que las diferencias políticas entre las autoridades municipales y la Federación han limitado oportunidades de desarrollo para Irapuato"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Alertan en Irapuato por páginas falsas con descuentos de hasta 80% durante la temporada de aguinaldos",
-    "fecha": "06/12/2026 20:36",
+    "titulo": "Morena exige destitución de la secretaria de Seguridad de Irapuato por violencia",
+    "fecha": "07/12/2026 21:16",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/06/alertan-en-irapuato-por-paginas-falsas-con-descuentos-de-hasta-80-durante-la-temporada-de-aguinaldos-173293.html",
-    "resumen": "Anuncios patrocinados en redes sociales suplantan a tiendas como Innova Sport para robar datos bancarios; recomiendan verificar promociones en canales oficiales antes de comprar"
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/07/morena-exige-destitucion-de-la-secretaria-de-seguridad-de-irapuato-por-violencia-173387.html",
+    "resumen": "La diputada de Morena, Maribel Aguilar, exigió cambios en la Seguridad de Irapuato y pidió a la alcaldesa Lorena Alfaro destituir a Consuelo Cruz Galindo"
   },
   {
     "prioridad": 2,
-    "titulo": "Hombre muere tras ataque armado en la comunidad Carrizalito de Irapuato",
-    "fecha": "06/12/2026 18:40",
+    "titulo": "Llaman a aprovechar asesorías gratuitas de la Defensoría Pública Federal en Guanajuato",
+    "fecha": "07/12/2026 20:45",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/06/hombre-muere-tras-ataque-armado-en-la-comunidad-carrizalito-de-irapuato-173283.html",
-    "resumen": "La agresión ocurrió en el cruce de Miguel Hidalgo y Tulipanes de Irapuato, donde la víctima fue hallada junto a una motocicleta"
+    "url": "https://periodicocorreo.com.mx/celaya/2026/dec/07/llaman-a-aprovechar-asesorias-gratuitas-de-la-defensoria-publica-federal-en-guanajuato-173382.html",
+    "resumen": "La institución cuenta con oficinas en Guanajuato, Celaya, León e Irapuato, además de canales telefónicos y digitales para atender a otros municipios"
   },
   {
     "prioridad": 2,
-    "titulo": "Confirman muerte de mujer atacada en florería sobre bulevar San Roque",
-    "fecha": "06/12/2026 17:09",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/confirman-muerte-de-mujer-atacada-en-floreria-sobre-bulevar-san-roque/",
-    "resumen": "Irapuato, Guanajuato.- La mujer que resultó gravemente herida durante un ataque armado registrado la tarde del sábado en un establecimiento comercial falleció horas después en el hospital, su muerte fue confirmada este domingo por la fiscalía General del Estado. El atentado se dio en los locales del Mercado Guadalupe, sobre el bulevar San Roque casi …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato prepara su regreso a los entrenamientos",
-    "fecha": "06/12/2026 17:03",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/irapuato-prepara-su-regreso-a-los-entrenamientos/",
-    "resumen": "Por Christopher Rodríguez. Irapuato, Guanajuato.- El club Irapuato terminará su periodo vacacional el próximo miércoles 9 de diciembre, cuando los jugadores regresen a los entrenamientos en el estadio Sergio León Chávez, para su preparación rumbo a la segunda vuelta de la liga Premier. Después de concluir su participación en el torneo internacional Premier y cerrar …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Familia Puga Juárez debuta como anfitriona en los Tradicionales Barrios",
-    "fecha": "06/12/2026 16:51",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/familia-puga-juarez-debuta-como-anfitriona-en-los-tradicionales-barrios-33482519",
-    "resumen": "La familia Puga Juárez debutó como anfitriona de los Tradicionales Barrios en Irapuato, con tostadas, ponche y cerca de 50 invitados"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Localizan sin vida a joven irapuatense, estaba desaparecido desde 2025",
-    "fecha": "06/12/2026 16:12",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/localizan-sin-vida-a-joven-irapuatense-estaba-desaparecido-desde-2025/",
-    "resumen": "Irapuato, Guanajuato.- Luego de más de un año de búsqueda, Luis Alfredo Pérez Ramírez, joven irapuatense reportado como desaparecido desde el 4 de noviembre de 2025, fue localizado sin vida, informó su madre a través de redes sociales. La última vez que se le vio fue en Irapuato. Desde entonces, familiares y personas que se …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Asesinan a “El Chicharito” joven de 16 años en ataque armado en Irapuato",
-    "fecha": "06/12/2026 16:05",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/asesinan-a-el-chicharito-joven-de-16-anos-en-ataque-armado-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Un adolescente de 16 años fue asesinado y otro fue herido en un ataque armado en la colonia 12 de diciembre La agresión se sucedió el sábado a las 11 de la noche, afuera de un domicilio en la calle “Legaria” en la colonia 12 de diciembre, presuntamente fueron atacados a balazos por …"
+    "titulo": "Retiran 30 cajones de boleros y casetas abandonadas en banquetas de Irapuato",
+    "fecha": "07/12/2026 20:35",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/07/retiran-30-cajones-de-boleros-y-casetas-abandonadas-en-banquetas-de-irapuato-173379.html",
+    "resumen": "El Gobierno de Irapuato retiró alrededor de 30 cajones de boleros, casetas y estructuras abandonadas para liberar banquetas y espacios públicos"
   }
 ]
