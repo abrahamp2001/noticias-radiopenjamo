@@ -81,14 +81,6 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Pénjamo se ilumina de Navidad: luces, música y sonrisas acompañan el encendido de dos árboles monumentales",
-    "fecha": "07/12/2026 08:18",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/penjamo-se-ilumina-de-navidad-luces-musica-y-sonrisas-acompanan-el-encendido-de-dos-arboles-monumentales-33488993",
-    "resumen": "La celebración continuó en la Utopía, donde otro árbol gigante, un carrusel y una pista de hielo forman parte de los atractivos que permanecerán hasta el 6 de enero"
-  },
-  {
-    "prioridad": 0,
     "titulo": "Arranca la temporada 2026–2027 de la Liga Abasolense de Fútbol Amateur",
     "fecha": "07/12/2026 16:13",
     "fuente": "Pénjamo TV",
@@ -144,12 +136,20 @@
     "resumen": "Manuel Doblado, Guanajuato.- El encendido del Árbol de Navidad en Manuel Doblado marcó el inicio de los festejos navideños y de Fin de Año en el municipio. La noche del sábado, familias dobladenses se reunieron en la Plaza Principal para disfrutar del espectáculo, en una celebración encabezada por el presidente municipal, Gustavo Adolfo Alfaro Reyes. …"
   },
   {
-    "prioridad": 1,
-    "titulo": "Entregan cobijas en Huanímaro; alcaldesa defiende los programas de apoyo social",
-    "fecha": "07/12/2026 09:08",
+    "prioridad": 2,
+    "titulo": "Choque entre tráiler, camioneta y patrulla de Irapuato deja dos policías heridos en el Libramiento Norte",
+    "fecha": "08/12/2026 04:46",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/entregan-cobijas-en-huanimaro-alcaldesa-defiende-los-programas-de-apoyo-social-33489685",
-    "resumen": "La distribución de cobijas a habitantes de Huanímaro puso nuevamente sobre la mesa la discusión sobre el destino de los recursos públicos: mientras en redes sociales se cuestiona la entrega de apoyos y se pide priorizar las obras"
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/choque-entre-trailer-camioneta-y-patrulla-de-irapuato-deja-dos-policias-heridos-en-el-libramiento-norte-33500796",
+    "resumen": "La patrulla volcó después de ser impactada por una camioneta Ford Lobo cerca de la comunidad El Carrizalito; ambos policías fueron trasladados a un hospital"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato y Dolores Hidalgo brillan en el cierre del 5° Encuentro “México a través de la Danza Folklórica”",
+    "fecha": "08/12/2026 03:56",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/gossip/irapuato-y-dolores-hidalgo-brillan-en-el-cierre-del-5-encuentro-mexico-a-traves-de-la-danza-folklorica-33321064",
+    "resumen": "El Grupo de Danza Magisterial Zihua Temachtiani y el Ballet Folklórico Fiesta Mexicana presentaron a los irapuatenses un recorrido por los estilos y ritmos que forman parte del folklor nacional"
   },
   {
     "prioridad": 2,
