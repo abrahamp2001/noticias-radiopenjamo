@@ -1,6 +1,62 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Hombre es atacado a balazos a la puerta de su domicilio en Pénjamo",
+    "fecha": "08/12/2026 17:22",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/08/hombre-es-atacado-a-balazos-a-la-puerta-de-su-domicilio-en-penjamo-173445.html",
+    "resumen": "Sujetos armados llegaron a su vivienda en la calle Argentina, Pénjamo, y dispararon contra él; vecinos alertaron a las autoridades"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "CECyTE de Abasolo celebra su posada navideña",
+    "fecha": "08/12/2026 17:15",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/cecyte-abasolo-posada-navidena-2026/",
+    "resumen": "La comunidad estudiantil del CECyTE de Abasolo se reunió para celebrar su tradicional posada navideña, informó el Gobierno Municipal en un boletín del 8 de diciembre de 2026. Entre las…"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "AMRAY ampliará sus operaciones en Pénjamo y proyecta generar 400 nuevos empleos",
+    "fecha": "08/12/2026 15:36",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/amray-ampliara-sus-operaciones-en-penjamo-y-proyecta-generar-400-nuevos-empleos/",
+    "resumen": "Pénjamo, Guanajuato.- La empresa textil AMRAY anunció la ampliación de sus operaciones en Pénjamo, Guanajuato, con una inversión de varios millones de dólares y la proyección de generar al menos 400 nuevos empleos directos. El proyecto forma parte de su estrategia para duplicar su capacidad de producción en México y fortalecer su presencia industrial en …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Caja de tráiler vuelca tras desprenderse en la carretera Pénjamo-La Piedad",
+    "fecha": "08/12/2026 15:00",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/08/caja-de-trailer-vuelca-tras-desprenderse-en-la-carretera-penjamo-la-piedad-173426.html",
+    "resumen": "Autoridades acudieron al la carretera en Pénjamo para evitar más accidentes, donde se reportó al conductor del tráiler sin lesiones"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Remolque se desprende de tráiler frente a central camionera de Pénjamo",
+    "fecha": "08/12/2026 12:25",
+    "fuente": "Notus página 3",
+    "url": "https://notus.com.mx/remolque-se-desprende-de-trailer-frente-a-central-camionera-de-penjamo/",
+    "resumen": "Pénjamo, Guanajuato.- Luego de desprenderse de un tráiler, un remolque se volcó en la carretera Pénjamo-Abasolo frente a la central de autobuses de Pénjamo. Tras el accidente, el sentido hacia Abasolo quedó completamente bloqueado. El percance fue atendido por una ambulancia de bomberos y elementos de seguridad. La Policía Municipal realizó el abanderamiento para desviar …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Se desprende y vuelca remolque de tráiler en la carretera 1110 de Pénjamo",
+    "fecha": "08/12/2026 11:41",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/se-desprende-y-vuelca-remolque-de-trailer-en-la-carretera-1110-de-penjamo/",
+    "resumen": "El incidente ocurrió frente a la Central Camionera y dejó daños materiales y afectaciones a la circulación, sin personas lesionadas."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Accidente en carretera La Piedad-Pénjamo deja tráiler volcado y daños materiales",
+    "fecha": "08/12/2026 08:15",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/accidente-en-carretera-la-piedad-penjamo-deja-trailer-volcado-y-danos-materiales-33503285",
+    "resumen": "Aparatosa volcadura en la carretera La Piedad-Pénjamo: un tráiler perdió el control, el remolque se desprendió y la cabina terminó volcada. La Guardia Nacional atendió el accidente"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Abasolo busca acercar opciones de vivienda a trabajadores mediante convenio con Infonavit",
     "fecha": "08/12/2026 01:00",
     "fuente": "El Sol de Irapuato",
@@ -25,138 +81,82 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Laberinto y El Gerry se presentan en el Poliforum Abasolo",
-    "fecha": "07/12/2026 18:32",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/laberinto-el-gerry-poliforum-abasolo/",
-    "resumen": "El Gobierno Municipal informó que el concierto reunió a un numeroso público como parte de las actividades de entretenimiento en Abasolo."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "DIF Pénjamo fortalece la convivencia comunitaria con posada navideña en Mesa de Méndez",
-    "fecha": "07/12/2026 17:47",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/dif-penjamo-fortalece-la-convivencia-comunitaria-con-posada-navidena-en-mesa-de-mendez/",
-    "resumen": "A través de Red Móvil Salud y Bienestar Comunitario, se promueve la integración familiar y la preservación de las tradiciones."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Abasolo firma convenio con Infonavit para acercar opciones de vivienda",
-    "fecha": "07/12/2026 16:13",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/abasolo-infonavit-convenio-vivienda-2026/",
-    "resumen": "El municipio informó que el acuerdo busca orientar a las familias sobre programas y opciones de financiamiento."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Gobierno de Abasolo e INFONAVIT firman convenio para facilitar acceso a vivienda",
-    "fecha": "07/12/2026 15:55",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/gobierno-de-abasolo-e-infonavit-firman-convenio-para-facilitar-acceso-a-vivienda/",
-    "resumen": "Abasolo, Guanajuato.- El Gobierno Municipal de Abasolo estableció un convenio de colaboración con el Instituto del Fondo Nacional de la Vivienda para los Trabajadores (INFONAVIT), con el objetivo de acercar alternativas de financiamiento que faciliten a las familias el acceso a una vivienda y la posibilidad de construir un patrimonio propio. El acuerdo busca fortalecer …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Laberinto y El Gerry reúnen a numeroso público en el Poliforum Abasolo",
-    "fecha": "07/12/2026 15:45",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/laberinto-y-el-gerry-reunen-a-numeroso-publico-en-el-poliforum-abasolo/",
-    "resumen": "Abasolo, Guanajuato.- Las presentaciones de Laberinto y El Gerry en el Poliforum Abasolo reunieron a un numeroso público durante una noche de música y entretenimiento, en la que las personas asistentes disfrutaron de las interpretaciones de ambos artistas. El espectáculo formó parte de las actividades organizadas en el municipio para ofrecer opciones de diversión y …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Encienden Árbol Navideño en Abasolo y realizan Feria del Tamal",
-    "fecha": "07/12/2026 15:35",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/encienden-arbol-navideno-en-abasolo-y-realizan-feria-del-tamal/",
-    "resumen": "Abasolo, Guanajuato.- El encendido del Árbol Navideño en Abasolo reunió a cientos de familias que participaron en una celebración con música, actividades culturales y la tradicional Feria del Tamal, donde se ofrecieron alrededor de 2 mil piezas. El evento se convirtió en un espacio de convivencia para las y los habitantes del municipio, como parte …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Pénjamo se ilumina con el encendido de sus árboles navideños",
-    "fecha": "07/12/2026 13:18",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/penjamo-se-ilumina-con-el-encendido-de-sus-arboles-navidenos/",
-    "resumen": "Familias penjamenses disfrutaron de música en vivo, espectáculos y atracciones gratuitas en el Jardín Ana María Gallaga y Utopía."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Arranca la temporada 2026–2027 de la Liga Abasolense de Fútbol Amateur",
-    "fecha": "07/12/2026 16:13",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/liga-abasolense-futbol-2026-2027/",
-    "resumen": "Jugadores y familias acompañaron la inauguración del nuevo ciclo de competencias en Abasolo."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Inauguran temporada 2026-2027 de la Liga Abasolense de Fútbol Amateur",
-    "fecha": "07/12/2026 15:49",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/inauguran-temporada-2026-2027-de-la-liga-abasolense-de-futbol-amateur/",
-    "resumen": "Abasolo, Guanajuato.- La Liga Abasolense de Fútbol Amateur (LAFA) inauguró su temporada 2026-2027 con la participación de jugadores, familias y representantes del ámbito deportivo, dando inicio a un nuevo ciclo de competencia para los equipos del municipio de Abasolo. Durante esta temporada, niñas, niños y jóvenes tendrán la oportunidad de participar en encuentros deportivos y …"
-  },
-  {
-    "prioridad": 1,
-    "titulo": "Manuel Doblado entrega 550 calentadores solares y estufas ecológicas a familias de 31 comunidades",
-    "fecha": "07/12/2026 16:59",
+    "titulo": "CECyTE celebra posada navideña con rifas y convivencia estudiantil",
+    "fecha": "08/12/2026 16:14",
     "fuente": "Notus",
-    "url": "https://notus.com.mx/manuel-doblado-entrega-550-calentadores-solares-y-estufas-ecologicas-a-familias-de-31-comunidades/",
-    "resumen": "Manuel Doblado, Guanajuato.- Familias de 31 comunidades de Manuel Doblado recibirán 550 equipos entre calentadores solares y estufas ecológicas, como parte de un programa de apoyo social que representa una inversión de 3 millones 806 mil 85 pesos, financiada en partes iguales por los gobiernos municipal y estatal. El presidente municipal, Gustavo Adolfo Alfaro Reyes, acudió …"
+    "url": "https://notus.com.mx/cecyte-celebra-posada-navidena-con-rifas-y-convivencia-estudiantil/",
+    "resumen": "Abasolo, Guanajuato.- La comunidad estudiantil del CECyTE celebró su tradicional posada navideña en un ambiente de alegría y convivencia, con rifas, premios y actividades para compartir el espíritu de las fiestas decembrinas. El presidente municipal, Job Gallardo, asistió como invitado especial y acompañó a las y los jóvenes durante la celebración. Estudiantes del CECyTE disfrutan …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Cris, la abasolense que conquista TikTok junto a su esposo estadounidense Trey",
+    "fecha": "08/12/2026 12:45",
+    "fuente": "Notus página 3",
+    "url": "https://notus.com.mx/cris-la-abasolense-que-conquista-tiktok-junto-a-su-esposo-estadounidense-trey/",
+    "resumen": "Abasolo, Guanajuato.- La abasolense Cris ha logrado abrirse paso en las redes sociales junto a su esposo estadounidense Trey, con quien conforma la pareja de creadores de contenido conocida como CRISandTREY. Originaria de la comunidad de Nombre de Dios, en el municipio de Abasolo, Guanajuato, comparte videos que combinan humor, vida en pareja y las …"
   },
   {
     "prioridad": 1,
-    "titulo": "Alcalde de Cuerámaro descarta adquirir deuda, ni adelantos",
-    "fecha": "07/12/2026 16:18",
+    "titulo": "Manuel Doblado arranca obras en tres comunidades con inversión de más de 18.8 millones de pesos",
+    "fecha": "08/12/2026 16:23",
     "fuente": "Notus",
-    "url": "https://notus.com.mx/alcalde-de-cueramaro-descarta-adquirir-deuda-ni-adelantos/",
-    "resumen": "Por Christopher Rodríguez. Cuerámaro, Guanajuato.- Cuerámaro busca cumplir sus compromisos y avanzar en proyectos con recursos propios y apoyos estatales, sin recurrir a más endeudamiento, señala alcalde Humberto Hernández “Profe Beto”. El presidente municipal de Cuerámaro, Humberto Hernández Martínez, señaló que la intención económica en el municipio es atender las necesidades sin recurrir a créditos, …"
+    "url": "https://notus.com.mx/manuel-doblado-arranca-obras-en-tres-comunidades-con-inversion-de-mas-de-18-8-millones-de-pesos/",
+    "resumen": "Manuel Doblado, Guanajuato.- El municipio de Manuel Doblado inició la rehabilitación de caminos rurales en las comunidades de Santa Cruz de Maravillas, La Gloria y Sitio de Maravillas, con una inversión conjunta de 18 millones 853 mil 801.08 pesos. El alcalde Gustavo Adolfo Alfaro encabezó los arranques de obra, que contemplan pavimentación, señalética y pintura, …"
   },
   {
     "prioridad": 1,
-    "titulo": "Huanímaro inicia Campaña Invernal 2026 con entrega de 400 cobijas",
-    "fecha": "07/12/2026 15:53",
+    "titulo": "Entre pasos, sonrisas y esfuerzo, niños del CAM protagonizan carrera de inclusión en Huanímaro",
+    "fecha": "08/12/2026 07:24",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/carrera-de-inclusion-en-huanimaro-reune-a-ninos-del-cam-por-el-dia-de-la-discapacidad-33502509",
+    "resumen": "Con motivo del Día Internacional de las Personas con Discapacidad, niñas y niños del Centro de Atención Múltiple (CAM) participaron en una carrera atlética en la que cada recorrido representó una oportunidad para convivir, participar y mostrar que el deporte también es un espacio para todas las personas"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato refuerza coordinación para fortalecer operativos de seguridad",
+    "fecha": "08/12/2026 19:00",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/08/irapuato-refuerza-coordinacion-para-fortalecer-operativos-de-seguridad-173455.html",
+    "resumen": "Las autoridades municipales, estatales y federales acordaron reforzar los operativos y mejorar la coordinación entre corporaciones"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "El turismo obligó a cambiar ruta de tren Querétaro-SLP en su paso por Guanajuato",
+    "fecha": "08/12/2026 16:18",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/el-turismo-obligo-a-cambiar-ruta-de-tren-queretaro-slp-en-su-paso-por-guanajuato/",
+    "resumen": "Guanajuato, Guanajuato.- En 2024, Claudia Sheinbaum, cuando era presidenta electa, dio a conocer formalmente el proyecto para construir más de 3,000 kilómetros de rutas de trenes de pasajeros, incluía dos rutas que cruzaban el estado de Guanajuato a partir de Querétaro: una por Irapuato y de ahí a Guadalajara y la otra a San Luis …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Villa Navideña de Irapuato recibe a mil 840 estudiantes de 46 escuelas",
+    "fecha": "08/12/2026 15:59",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/villa-navidena-de-irapuato-recibe-a-mil-840-estudiantes-de-46-escuelas/",
+    "resumen": "Irapuato, Guanajuato.- Alrededor de mil 840 estudiantes, docentes, madres y padres de familia de 46 instituciones educativas participan en recorridos gratuitos por la Villa Navideña, Fiestas de Paz, instalada en el Centro Histórico de Irapuato. La iniciativa del Gobierno Municipal busca acercar las actividades decembrinas a las comunidades escolares, incluidas las de zonas rurales, durante …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Empresas de paquetería se vuelven Reyes Magos en Irapuato y arman su colecta de juguetes",
+    "fecha": "08/12/2026 15:34",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/08/empresas-de-paqueteria-se-vuelven-reyes-magos-en-irapuato-y-arman-su-colecta-de-juguetes-173430.html",
+    "resumen": "Las paqueterías han convocado a participar en la colecta de juguetes para llevarles un regalo a los niños que no reciben en hospitales y zonas vulnerables"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato inaugura el IAgua: tecnología permitirá detectar fallas hidráulicas en solo dos horas",
+    "fecha": "08/12/2026 15:30",
     "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/huanimaro-inicia-campana-invernal-2026-con-entrega-de-400-cobijas/",
-    "resumen": "Huanímaro, Guanajuato.- La Campaña Invernal 2026 “Cobijo que Abraza” inició en Huanímaro con la entrega de 400 cobijas a familias de distintas localidades, como parte de las acciones del Sistema Municipal para el Desarrollo Integral de la Familia (DIF) para atender a personas en situación vulnerable durante la temporada de frío. La administración municipal informó …"
-  },
-  {
-    "prioridad": 1,
-    "titulo": "Huanímaro reporta obras por más de 90 millones de pesos durante sesión del COPLADEM",
-    "fecha": "07/12/2026 10:44",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/huanimaro-reporta-obras-por-mas-de-90-millones-de-pesos-durante-sesion-del-copladem/",
-    "resumen": "Huanímaro, Guanajuato.- La alcaldesa de Huanímaro, Laura Villalpando Arroyo, encabezó la Segunda Sesión Ordinaria del Comité de Planeación para el Desarrollo Municipal (COPLADEM), en la que se presentaron las obras y proyectos ejecutados durante la actual administración, así como las próximas acciones contempladas para impulsar el desarrollo del municipio. Durante el encuentro, el titular de …"
-  },
-  {
-    "prioridad": 1,
-    "titulo": "Manuel Doblado enciende su Árbol de Navidad y da inicio a las fiestas decembrinas",
-    "fecha": "07/12/2026 10:38",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/manuel-doblado-enciende-su-arbol-de-navidad-y-da-inicio-a-las-fiestas-decembrinas/",
-    "resumen": "Manuel Doblado, Guanajuato.- El encendido del Árbol de Navidad en Manuel Doblado marcó el inicio de los festejos navideños y de Fin de Año en el municipio. La noche del sábado, familias dobladenses se reunieron en la Plaza Principal para disfrutar del espectáculo, en una celebración encabezada por el presidente municipal, Gustavo Adolfo Alfaro Reyes. …"
+    "url": "https://notus.com.mx/irapuato-inaugura-el-iagua-tecnologia-permitira-detectar-fallas-hidraulicas-en-solo-dos-horas/",
+    "resumen": "Irapuato, Guanajuato.- El IAgua en Irapuato fue inaugurado este 8 de diciembre como un centro de innovación tecnológica que busca mejorar la gestión del agua mediante sistemas de monitoreo inteligente y predictivo. Con esta herramienta, la Junta de Agua Potable, Alcantarillado y Saneamiento de Irapuato (Japami) redujo de 24 a dos horas el tiempo de …"
   },
   {
     "prioridad": 2,
-    "titulo": "Choque entre tráiler, camioneta y patrulla de Irapuato deja dos policías heridos en el Libramiento Norte",
-    "fecha": "08/12/2026 04:46",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/choque-entre-trailer-camioneta-y-patrulla-de-irapuato-deja-dos-policias-heridos-en-el-libramiento-norte-33500796",
-    "resumen": "La patrulla volcó después de ser impactada por una camioneta Ford Lobo cerca de la comunidad El Carrizalito; ambos policías fueron trasladados a un hospital"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato y Dolores Hidalgo brillan en el cierre del 5° Encuentro “México a través de la Danza Folklórica”",
-    "fecha": "08/12/2026 03:56",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/gossip/irapuato-y-dolores-hidalgo-brillan-en-el-cierre-del-5-encuentro-mexico-a-traves-de-la-danza-folklorica-33321064",
-    "resumen": "El Grupo de Danza Magisterial Zihua Temachtiani y el Ballet Folklórico Fiesta Mexicana presentaron a los irapuatenses un recorrido por los estilos y ritmos que forman parte del folklor nacional"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "De la actividad empresarial a la política: Andrés Villanueva contempla participar en el proceso electoral de 2027",
-    "fecha": "08/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/de-la-actividad-empresarial-a-la-politica-andres-villanueva-contempla-participar-en-el-proceso-electoral-de-2027-33491491",
-    "resumen": "El empresario y exregidor del PAN en Irapuato manifestó su interés por regresar a la política electoral y llama a Acción Nacional a recuperar el trabajo en colonias y comunidades irapuatenses"
+    "titulo": "Precio del jitomate se “duplica” en diciembre; irapuatenses resienten golpe a la economía",
+    "fecha": "08/12/2026 15:21",
+    "fuente": "Notus página 2",
+    "url": "https://notus.com.mx/precio-del-jitomate-se-duplica-en-diciembre-irapuatenses-resienten-golpe-a-la-economia/",
+    "resumen": "Irapuato, Guanajuato.- En la central de abastos el precio del jitomate ronda los 65 pesos mientras que en mercaditos y tiendas oscila entre los 72 y 90 pesos, frente a los 20 a 25 pesos que se ofrecía en semanas pasadas. El aumento de más del 100% en el precio del jitomate al parecer a …"
   }
 ]
