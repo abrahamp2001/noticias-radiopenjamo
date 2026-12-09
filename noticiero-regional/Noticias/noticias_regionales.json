@@ -1,6 +1,22 @@
 [
   {
     "prioridad": 0,
+    "titulo": "ISSSTE inaugura nueva farmacia en Abasolo y anuncia más recursos para mejorar la clínica",
+    "fecha": "08/12/2026 20:18",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/08/issste-inaugura-nueva-farmacia-en-abasolo-y-anuncia-mas-recursos-para-mejorar-la-clinica-173468.html",
+    "resumen": "El ISSSTE en Abasolo inauguró una nueva farmacia construida por el comité ciudadano de La Clínica es Nuestra. Además, el próximo año recibirá 370 mil pesos"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "AMRAY anuncia una ampliación en Pénjamo y proyecta al menos 400 empleos",
+    "fecha": "08/12/2026 19:14",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/amray-ampliacion-penjamo-diciembre-2026/",
+    "resumen": "La empresa textil AMRAY anunció una nueva etapa de ampliación de sus operaciones en Pénjamo con la que proyecta generar al menos 400 empleos directos, informó el Gobierno Municipal. Según…"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Hombre es atacado a balazos a la puerta de su domicilio en Pénjamo",
     "fecha": "08/12/2026 17:22",
     "fuente": "Periódico Correo",
@@ -73,14 +89,6 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Hallan el cuerpo sin vida de una persona sobre las vías en Pénjamo",
-    "fecha": "07/12/2026 22:47",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/07/hallan-el-cuerpo-sin-vida-de-una-persona-sobre-las-vias-en-penjamo-173397.html",
-    "resumen": "Vecinos reportaron el hallazgo al sistema de emergencias de Pénjamo; el cuerpo presentaba varias lesiones, por lo que se presume un hecho violento"
-  },
-  {
-    "prioridad": 0,
     "titulo": "CECyTE celebra posada navideña con rifas y convivencia estudiantil",
     "fecha": "08/12/2026 16:14",
     "fuente": "Notus",
@@ -113,6 +121,14 @@
   },
   {
     "prioridad": 2,
+    "titulo": "Buscan destrabar oposición al tren Irapuato-Guadalajara en Purísima",
+    "fecha": "08/12/2026 20:04",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/08/buscan-destrabar-oposicion-al-tren-irapuato-guadalajara-en-purisima-173464.html",
+    "resumen": "La gobernadora anunció una reunión con la Agencia Reguladora de Transporte Ferroviario y ejidatarios que exigen modificar la ruta por afectaciones al campo"
+  },
+  {
+    "prioridad": 2,
     "titulo": "Irapuato refuerza coordinación para fortalecer operativos de seguridad",
     "fecha": "08/12/2026 19:00",
     "fuente": "Periódico Correo",
@@ -142,21 +158,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/08/empresas-de-paqueteria-se-vuelven-reyes-magos-en-irapuato-y-arman-su-colecta-de-juguetes-173430.html",
     "resumen": "Las paqueterías han convocado a participar en la colecta de juguetes para llevarles un regalo a los niños que no reciben en hospitales y zonas vulnerables"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato inaugura el IAgua: tecnología permitirá detectar fallas hidráulicas en solo dos horas",
-    "fecha": "08/12/2026 15:30",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/irapuato-inaugura-el-iagua-tecnologia-permitira-detectar-fallas-hidraulicas-en-solo-dos-horas/",
-    "resumen": "Irapuato, Guanajuato.- El IAgua en Irapuato fue inaugurado este 8 de diciembre como un centro de innovación tecnológica que busca mejorar la gestión del agua mediante sistemas de monitoreo inteligente y predictivo. Con esta herramienta, la Junta de Agua Potable, Alcantarillado y Saneamiento de Irapuato (Japami) redujo de 24 a dos horas el tiempo de …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Precio del jitomate se “duplica” en diciembre; irapuatenses resienten golpe a la economía",
-    "fecha": "08/12/2026 15:21",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/precio-del-jitomate-se-duplica-en-diciembre-irapuatenses-resienten-golpe-a-la-economia/",
-    "resumen": "Irapuato, Guanajuato.- En la central de abastos el precio del jitomate ronda los 65 pesos mientras que en mercaditos y tiendas oscila entre los 72 y 90 pesos, frente a los 20 a 25 pesos que se ofrecía en semanas pasadas. El aumento de más del 100% en el precio del jitomate al parecer a …"
   }
 ]
