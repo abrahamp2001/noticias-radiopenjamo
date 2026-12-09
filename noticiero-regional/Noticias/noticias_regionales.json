@@ -65,30 +65,6 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Accidente en carretera La Piedad-Pénjamo deja tráiler volcado y daños materiales",
-    "fecha": "08/12/2026 08:15",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/accidente-en-carretera-la-piedad-penjamo-deja-trailer-volcado-y-danos-materiales-33503285",
-    "resumen": "Aparatosa volcadura en la carretera La Piedad-Pénjamo: un tráiler perdió el control, el remolque se desprendió y la cabina terminó volcada. La Guardia Nacional atendió el accidente"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Abasolo busca acercar opciones de vivienda a trabajadores mediante convenio con Infonavit",
-    "fecha": "08/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/abasolo-busca-acercar-opciones-de-vivienda-a-trabajadores-mediante-convenio-con-infonavit-33492233",
-    "resumen": "El gobierno municipal de Abasolo y el Instituto del Fondo Nacional de la Vivienda para los Trabajadores firmaron un acuerdo de colaboración para acercar a la población los programas, servicios y alternativas de financiamiento disponibles para adquirir una casa"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "65 años de tradición navideña: las figuras de barro que mantienen viva una historia en Pénjamo",
-    "fecha": "08/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/65-anos-de-tradicion-navidena-las-figuras-de-barro-que-mantienen-viva-una-historia-en-penjamo-33490766",
-    "resumen": "La tradición comenzó con María Guadalupe Almanza y Miguel Lara Moreno, y actualmente continúa bajo el cuidado de Óscar Alvarado y Claudia Guevara, quienes conservan los productos y la relación con los proveedores que dieron origen a este negocio familiar"
-  },
-  {
-    "prioridad": 0,
     "titulo": "CECyTE celebra posada navideña con rifas y convivencia estudiantil",
     "fecha": "08/12/2026 16:14",
     "fuente": "Notus",
@@ -112,12 +88,36 @@
     "resumen": "Manuel Doblado, Guanajuato.- El municipio de Manuel Doblado inició la rehabilitación de caminos rurales en las comunidades de Santa Cruz de Maravillas, La Gloria y Sitio de Maravillas, con una inversión conjunta de 18 millones 853 mil 801.08 pesos. El alcalde Gustavo Adolfo Alfaro encabezó los arranques de obra, que contemplan pavimentación, señalética y pintura, …"
   },
   {
-    "prioridad": 1,
-    "titulo": "Entre pasos, sonrisas y esfuerzo, niños del CAM protagonizan carrera de inclusión en Huanímaro",
-    "fecha": "08/12/2026 07:24",
+    "prioridad": 2,
+    "titulo": "Tras reclamos por inseguridad, anuncia gobernadora reunión de su gabinete con empresarios de Irapuato",
+    "fecha": "09/12/2026 01:00",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/carrera-de-inclusion-en-huanimaro-reune-a-ninos-del-cam-por-el-dia-de-la-discapacidad-33502509",
-    "resumen": "Con motivo del Día Internacional de las Personas con Discapacidad, niñas y niños del Centro de Atención Múltiple (CAM) participaron en una carrera atlética en la que cada recorrido representó una oportunidad para convivir, participar y mostrar que el deporte también es un espacio para todas las personas"
+    "url": "https://oem.com.mx/elsoldeirapuato/local/tras-reclamos-por-inseguridad-anuncia-gobernadora-reunion-de-su-gabinete-con-empresarios-de-irapuato-33505835",
+    "resumen": "Los secretarios de Gobierno y de Seguridad y Paz, así como representantes de las fiscalías y fuerzas federales, participarán en el encuentro con organizaciones que han solicitado una estrategia contra los homicidios, la extorsión y el cobro de piso"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "COPAT celebra su 29 aniversario con Encuentro Abierto de Taekwondo en Irapuato",
+    "fecha": "09/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/deportes/copat-celebra-su-29-aniversario-con-encuentro-abierto-de-taekwondo-en-irapuato-33505066",
+    "resumen": "La Escuela León MA triunfó con los clubes anfitriones y de los foráneos, la Academia Vergara"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Diez accidentes en poco más de un mes: así están los libramientos de Irapuato",
+    "fecha": "09/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/diez-accidentes-en-poco-mas-de-un-mes-asi-estan-los-libramientos-de-irapuato-33507620",
+    "resumen": "Dos personas han fallecido y 14 han resultado lesionadas desde noviembre; en un recorrido, El Sol de Irapuato constató la falta de señalización en retornos, desniveles en el pavimento y trabajos de rehabilitación inconclusos"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Ataque armado deja un herido en la colonia Ucopi de Irapuato",
+    "fecha": "08/12/2026 23:32",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/08/ataque-armado-deja-un-herido-en-la-colonia-ucopi-de-irapuato-173497.html",
+    "resumen": "La agresión ocurrió en la calle Democracia, al sur de la ciudad; la víctima fue trasladada en un vehículo particular a un hospital"
   },
   {
     "prioridad": 2,
