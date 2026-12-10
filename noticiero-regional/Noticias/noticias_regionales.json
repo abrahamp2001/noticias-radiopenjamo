@@ -1,9 +1,65 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Abasolo recibió 45 millones de pesos ‘adicionales’ para obra pública",
+    "fecha": "10/12/2026 15:32",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/abasolo-recibio-45-millones-de-pesos-adicionales-para-obra-publica/",
+    "resumen": "Por Christopher Rodríguez. Abasolo, Guanajuato.- El municipio de Abasolo recibió 45 millones de pesos adicionales para ampliar su programa de obra pública por parte de la Secretaría del Nuevo Comienzo. Sin el recurso ‘extra’, varios proyectos habrían tenido que ser realizados hasta 2027, señaló el alcalde Job Gallardo. Los recursos gestionados por el Gobierno del …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Inauguran nueva farmacia en la Clínica del ISSSTE de Abasolo",
+    "fecha": "10/12/2026 14:16",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/10/inauguran-nueva-farmacia-en-la-clinica-del-issste-de-abasolo-173632.html",
+    "resumen": "Para hacer realidad la farmacia en la Clínica del ISSSTE de Abasolo, se contó con una inversión de 370 mil pesos por parte del Gobierno Federal"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Arranca pavimentación de la calle Prolongación Abasolo en la comunidad de La Mina",
+    "fecha": "10/12/2026 13:55",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/arranca-pavimentacion-de-la-calle-prolongacion-abasolo-en-la-comunidad-de-la-mina/",
+    "resumen": "Abasolo, Guanajuato.- El Gobierno Municipal de Abasolo dio inicio a los trabajos de pavimentación de la calle Prolongación Abasolo, en la comunidad de La Mina, con una inversión de 6 millones 86 mil 496 pesos y una intervención de más de 345 metros de longitud. El proyecto contempla pavimento con empedrado y huellas de concreto, …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Arranca pavimentación de la calle Prolongación Abasolo en La Mina",
+    "fecha": "10/12/2026 13:29",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/arranca-pavimentacion-prolongacion-abasolo-la-mina/",
+    "resumen": "La obra contempla aproximadamente 345 metros de pavimentación e infraestructura hidráulica y sanitaria, con una inversión superior a seis millones de pesos."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Infonavit invertirá 500 millones de pesos para la construcción de 800 casas en Abasolo",
+    "fecha": "10/12/2026 13:09",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/10/infonavit-invertira-500-millones-de-pesos-para-la-construccion-de-800-casas-en-abasolo-173623.html",
+    "resumen": "El alcalde de Abasolo señaló que el municipio firmó los últimos convenios para concretar la construcción de 800 viviendas a cargo de Infonavit"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Nueva farmacia abre sus puertas en el ISSSTE de Abasolo tras inversión conjunta",
+    "fecha": "10/12/2026 08:49",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/nueva-farmacia-abre-sus-puertas-en-el-issste-de-abasolo-tras-inversion-conjunta-33535608",
+    "resumen": "La Clínica del ISSSTE de Abasolo inauguró una farmacia UMF, cuya construcción y adecuación se financiaron con recursos federales y municipales. El alcalde Job Gallardo anunció, además, una aportación anual de 200 mil pesos para futuras mejoras en la unidad médica"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Con disciplina y vocación de servicio, reconocen a policías y agentes de Tránsito de Pénjamo",
+    "fecha": "10/12/2026 08:19",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/con-disciplina-y-vocacion-de-servicio-reconocen-a-policias-y-agentes-de-transito-de-penjamo-33534749",
+    "resumen": "Elementos de Seguridad Pública y agentes de Tránsito Municipal concluyeron cursos de formación y actualización, se entregaron reconocimientos por méritos profesionales, deportivos y de conducta, además de dos unidades vehiculares para las coordinaciones de Protección Civil y Fiscalización"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Invierten más de 6 millones en pavimentación de calle en La Mina, Abasolo",
     "fecha": "09/12/2026 21:14",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/invierten-mas-de-6-millones-en-pavimentacion-de-calle-en-la-mina-abasolo/",
     "resumen": "Por: Christopher Rodríguez Abasolo, Guanajuato Con una inversión superior a los 6 millones de pesos, inició la construcción de la calle Prolongación Abasolo, ubicada en la comunidad de La Mina, en el municipio de Abasolo. De acuerdo con el director de Obra Pública, Emmanuel Herrera Ruiz la obra contempla una extensión de 345 metros lineales …"
   },
@@ -27,25 +83,9 @@
     "prioridad": 0,
     "titulo": "Inauguran nueva farmacia del ISSSTE en Abasolo; anuncian más recursos para la clínica",
     "fecha": "09/12/2026 16:30",
-    "fuente": "Notus",
+    "fuente": "Notus página 3",
     "url": "https://notus.com.mx/inauguran-nueva-farmacia-del-issste-en-abasolo-anuncian-mas-recursos-para-la-clinica/",
     "resumen": "Abasolo, Guanajuato.- La nueva farmacia del ISSSTE en Abasolo fue inaugurada con una inversión conjunta de 455 mil pesos entre el Gobierno Federal y el Gobierno Municipal, con el objetivo de fortalecer los servicios de salud y mejorar la atención a los derechohabientes de esta unidad médica. Invierten 455 mil pesos en nueva farmacia del …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Entre Pénjamo, Irapuato y Abasolo “hay 150 pozos de agua ilegales",
-    "fecha": "09/12/2026 15:46",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/entre-penjamo-irapuato-y-abasolo-hay-150-pozos-de-agua-ilegales/",
-    "resumen": "Guanajuato, Guanajuato.- En Guanajuato el robo de agua tiene número y podría decirse que es muy alto: 1 mil 113 pozos sin título de concesión. La Comisión Nacional del Agua ha detectado que existen pozos “ilegales” entre 2012 y 2025; tan sólo en este año 2026 ya van 85 pozos detectados. León encabeza la lista …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Noche sangrienta en Pénjamo deja dos muertos y varios heridos en distintos hechos",
-    "fecha": "09/12/2026 15:13",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/09/noche-sangrienta-en-penjamo-deja-dos-muertos-y-varios-heridos-en-distintos-hechos-173528.html",
-    "resumen": "Dos hechos de sangre ocurrieron en Pénjamo con un saldo fue de dos personas sin vida y tres heridas en diferentes zonas del municipio"
   },
   {
     "prioridad": 0,
@@ -56,12 +96,20 @@
     "resumen": "La jornada está anunciada hasta el viernes 11 de diciembre. Las beneficiarias pueden consultar el cupo y agendar una cita antes de acudir. Pénjamo, Guanajuato, 10 de diciembre de 2026.…"
   },
   {
-    "prioridad": 0,
-    "titulo": "PAN Guanajuato suma 31 procesos de expulsión en 2026",
-    "fecha": "09/12/2026 15:41",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/pan-guanajuato-suma-31-procesos-de-expulsion-en-2026/",
-    "resumen": "Guanajuato, Guanajuato. En lo que va de este año 2026, la Comisión Auxiliar de Orden y Disciplina del PAN en Guanajuato registró 31 casos de militantes que estarían en proceso de expulsión. De León, Silao y San Miguel de Allende están la mayor cantidad de casos, aunque Pénjamo e Irapuato, también tendrían panistas expulsados. En …"
+    "prioridad": 1,
+    "titulo": "Huanímaro solicita adelanto de participaciones por 5.1 millones de pesos",
+    "fecha": "10/12/2026 15:37",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/huanimaro-solicita-adelanto-de-participaciones-por-5-1-millones-de-pesos/",
+    "resumen": "Por Christopher Rodríguez. Huanímaro, Guanajuato.- Huanímaro tendrá que recurrir a un adelanto de participaciones por 5 millones 100 mil pesos para cubrir gastos básicos de su administración municipal. El anticipo se destinará a combustible, papelería y otros insumos necesarios para mantener en funcionamiento las dependencias del Ayuntamiento. La presidenta municipal, Laura Villalpando Arroyo, confirmó que …"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Llega Festival Huanimarense con música, gastronomía y tradiciones",
+    "fecha": "10/12/2026 14:25",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/llega-festival-huanimarense-con-musica-gastronomia-y-tradiciones/",
+    "resumen": "Por Christopher Rodríguez. Huanímaro, Guanajuato.- El Festival de Identidad Huanimarense, llega este 11 de diciembre como parte de los festejos por su aniversario 149. La jornada incluye un desfile tradicional la presencia de tequileras, comida y música. La alcaldesa Laura Villalpando Arroyo informó que la celebración se realizará el próximo 11 de diciembre, el encuentro …"
   },
   {
     "prioridad": 1,
@@ -75,88 +123,40 @@
     "prioridad": 1,
     "titulo": "Entregan cobijas, lentes y juguetes en Huanímaro",
     "fecha": "09/12/2026 21:10",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/entregan-cobijas-lentes-y-juguetes-en-huanimaro/",
     "resumen": "Por: Christopher Rodríguez Huanímaro, Guanajuato El municipio de Huanímaro realizó “La Campaña Invernal” en coordinación con el Gobierno del Estado, mediante la cual se entregaron cobijas, lentes y juguetes para apoyar a las familias de la localidad. Como parte de esta jornada se distribuyeron mil cobijas, de las cuales 500 fueron aportadas por el Estado …"
   },
   {
     "prioridad": 2,
-    "titulo": "Invitan a disfrutar de la tradicional pastorela mexicana en Irapuato",
-    "fecha": "10/12/2026 05:53",
+    "titulo": "Irapuatenses resienten alza del del jitomate; precio se mantiene entre los 80 y 90 pesos",
+    "fecha": "10/12/2026 14:06",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/10/irapuatenses-resienten-alza-del-del-jitomate-precio-se-mantiene-entre-los-80-y-90-pesos-173630.html",
+    "resumen": "El aumento en el precio del jitomate ha ocasionado que familias de Irapuato ajusten su presupuesto, al ser un alimento básico en la canasta alimentaria"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Estrenan red de agua tratada para el riego club de Golf en Irapuato",
+    "fecha": "10/12/2026 14:02",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/estrenan-red-de-agua-tratada-para-el-riego-club-de-golf-en-irapuato/",
+    "resumen": "Por Christopher Rodríguez. Irapuato, Guanajuato.- La primera etapa de la red de tuberías que transporta agua residual tratada para ser reutilizada, “Línea Morada” fue puesta en marcha con la conexión de la Planta de Tratamiento de Aguas Residuales 1 de mayo con el Club de Golf Santa Margarita. De acuerdo con Ricardo Holguín Santana Director …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato llevará la Tradicional Pastorela Mexicana a dos sedes durante diciembre",
+    "fecha": "10/12/2026 13:17",
+    "fuente": "Notus página 2",
+    "url": "https://notus.com.mx/irapuato-llevara-la-tradicional-pastorela-mexicana-a-dos-sedes-durante-diciembre/",
+    "resumen": "Irapuato, Guanajuato.- La Tradicional Pastorela Mexicana en Irapuato llegará a dos sedes de la ciudad durante diciembre con funciones gratuitas a cargo de la Compañía de Teatro Xochipilli, como parte de las actividades impulsadas por el Instituto de Cultura y Turismo (ICULTUR) para preservar las tradiciones navideñas y fomentar la convivencia familiar. Pastorela mexicana tendrá …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Nicky G pone a Irapuato en el mapa musical con su nuevo sencillo “Nunca fuimos a Madrid”",
+    "fecha": "10/12/2026 09:52",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/invitan-a-disfrutar-de-la-tradicional-pastorela-mexicana-en-irapuato-33532637",
-    "resumen": "La Compañía de Teatro Xochipilli ofrecerá funciones gratuitas en la Casa de la Cultura y Rancho La Cumbre; las presentaciones buscan preservar las tradiciones navideñas y reunir a las familias durante diciembre"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Entre identidad e historia, Escuela Leyes de Reforma de Irapuato realiza Feria Cultural “México, herencia viva”",
-    "fecha": "10/12/2026 04:35",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/gossip/entre-identidad-e-historia-escuela-leyes-de-reforma-de-irapuato-realiza-feria-cultural-mexico-herencia-viva-33429978",
-    "resumen": "Este interesante proyecto abrió un espacio para que los alumnos investigaran, compartieran conocimientos y reconocieran la diversidad cultural que integra la importante historia de nuestro país"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Credencial de guanajuatense aparece en búsqueda de restos humanos en Sonora",
-    "fecha": "10/12/2026 01:13",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/10/credencial-de-guanajuatense-aparece-en-busqueda-de-restos-humanos-en-sonora-173607.html",
-    "resumen": "La identificación pertenece a un hombre de Rancho Nuevo del Llanito, Irapuato; la Fiscalía deberá determinar si existe relación con los restos encontrados"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Cerrará Irapuato 2026 sin pedir adelanto de participaciones; Lorena Alfaro asegura que hay dinero para aguinaldos",
-    "fecha": "10/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/cerrara-irapuato-2026-sin-pedir-adelanto-de-participaciones-lorena-alfaro-asegura-que-hay-dinero-para-aguinaldos-33522004",
-    "resumen": "La alcaldesa descartó recurrir a recursos anticipados para cubrir los compromisos de fin de año y afirmó que el municipio tiene previsiones para pagar salarios, prestaciones y mantener la operación de sus dependencias"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Villa Navideña atrae a 12 mil visitantes en su primer fin de semana en Irapuato",
-    "fecha": "10/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/villa-navidena-atrae-a-12-mil-visitantes-en-su-primer-fin-de-semana-en-irapuato-33521645",
-    "resumen": "Destacaron la afluencia en el Centro Histórico y confiaron en que más familias acudan a disfrutar de las actividades preparadas para la temporada decembrina"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Hombre es asesinado a balazos en la colonia Emiliano Zapata 2 de Irapuato",
-    "fecha": "09/12/2026 22:53",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/09/hombre-es-asesinado-a-balazos-en-la-colonia-emiliano-zapata-2-de-irapuato-173599.html",
-    "resumen": "La agresión ocurrió en la calle Juan de la Barrera, cerca de la zona militar de Irapuato; sujetos armados en motocicleta dispararon contra la víctima y huyeron"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "¡Hasta las nubes! Preparar ponche navideño en Irapuato cuesta más de 600 pesos",
-    "fecha": "09/12/2026 21:44",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/09/hasta-las-nubes-preparar-ponche-navideno-en-irapuato-cuesta-mas-de-600-pesos-173586.html",
-    "resumen": "El ponche navideño en Irapuato puede costar entre 663 y 673 pesos, de acuerdo con los precios de frutas, especias y otros ingredientes"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Diputados del PAN y Morena debaten seguridad en Celaya e Irapuato y el alcance de la estrategia Confía",
-    "fecha": "09/12/2026 21:27",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/09/diputados-del-pan-y-morena-debaten-seguridad-en-celaya-e-irapuato-y-el-alcance-de-la-estrategia-confia-173582.html",
-    "resumen": "Rolando Alcántar pidió auxilio estatal y federal ante policías rebasadas, mientras Carlos Abraham Ramos Sotomayor admitió \"hartazgo social\" en Irapuato y exigió resultados concretos de Confía"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Oxxo no registra solicitudes de apoyo por violencia en sus Puntos Violeta de Irapuato",
-    "fecha": "09/12/2026 20:12",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/09/oxxo-no-registra-solicitudes-de-apoyo-por-violencia-en-sus-puntos-violeta-de-irapuato-173572.html",
-    "resumen": "Los puntos violeta de Irapuato suman 446 espacios para brindar resguardo a mujeres en riesgo; sin embargo, las tiendas Oxxo no han registrado solicitudes"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato pide mantener presupuesto de 81 millones para la Feria de las Fresas 2027",
-    "fecha": "09/12/2026 19:48",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/09/irapuato-pide-mantener-presupuesto-de-81-millones-para-la-feria-de-las-fresas-2027-173565.html",
-    "resumen": "La alcaldesa de Irapuato, Lorena Alfaro, solicitó mantener los 81 millones de pesos de presupuesto estatal para la Feria de las Fresas 2027"
+    "url": "https://oem.com.mx/elsoldeirapuato/gossip/nicky-g-pone-a-irapuato-en-el-mapa-musical-con-su-nuevo-sencillo-nunca-fuimos-a-madrid-33536525",
+    "resumen": "El tema de la cantante y compositora captura la nostalgia de un amor no correspondido y a su vez es la continuación de “Bailando en Madrid”, considerada la contestación"
   }
 ]
