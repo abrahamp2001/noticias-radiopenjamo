@@ -89,6 +89,14 @@
   },
   {
     "prioridad": 2,
+    "titulo": "Credencial de guanajuatense aparece en búsqueda de restos humanos en Sonora",
+    "fecha": "10/12/2026 01:13",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/10/credencial-de-guanajuatense-aparece-en-busqueda-de-restos-humanos-en-sonora-173607.html",
+    "resumen": "La identificación pertenece a un hombre de Rancho Nuevo del Llanito, Irapuato; la Fiscalía deberá determinar si existe relación con los restos encontrados"
+  },
+  {
+    "prioridad": 2,
     "titulo": "Hombre es asesinado a balazos en la colonia Emiliano Zapata 2 de Irapuato",
     "fecha": "09/12/2026 22:53",
     "fuente": "Periódico Correo",
@@ -150,13 +158,5 @@
     "fuente": "Notus página 3",
     "url": "https://notus.com.mx/ataque-armado-deja-dos-heridos-en-la-colonia-ucopi-de-irapuato/",
     "resumen": "Irapuato, Guanajuato.- Un ataque armado en la colonia UCOPI de Irapuato dejó como saldo a dos personas heridas. Los hechos ocurrieron en la colonia UCOPI, en el cruce de las calles Democracia y Francisco Villa, donde un grupo de jóvenes se encontraba platicando cuando hombres armados llegaron y abrieron fuego en su contra. De acuerdo …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato arranca operativo Guadalupe-Reyes con más de 210 unidades de seguridad",
-    "fecha": "09/12/2026 12:30",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/irapuato-arranca-operativo-guadalupe-reyes-con-mas-de-210-unidades-de-seguridad/",
-    "resumen": "Irapuato, Guanajuato.- Con más de 210 unidades y la participación coordinada de corporaciones de los tres órdenes de gobierno, Irapuato puso en marcha el operativo Guadalupe-Reyes 2026-2027, con el objetivo de reforzar la prevención y vigilancia durante las celebraciones decembrinas y proteger a las familias, paisanos y visitantes. La presidenta municipal, Lorena Alfaro García, encabezó …"
   }
 ]
