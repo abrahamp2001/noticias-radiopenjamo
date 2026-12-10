@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Invierten más de 6 millones en pavimentación de calle en La Mina, Abasolo",
+    "fecha": "09/12/2026 21:14",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/invierten-mas-de-6-millones-en-pavimentacion-de-calle-en-la-mina-abasolo/",
+    "resumen": "Por: Christopher Rodríguez Abasolo, Guanajuato Con una inversión superior a los 6 millones de pesos, inició la construcción de la calle Prolongación Abasolo, ubicada en la comunidad de La Mina, en el municipio de Abasolo. De acuerdo con el director de Obra Pública, Emmanuel Herrera Ruiz la obra contempla una extensión de 345 metros lineales …"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Pénjamo recibió más de 18 millones de pesos en créditos y apoyos para negocios, reporta financiera estatal",
     "fecha": "09/12/2026 20:33",
     "fuente": "Pénjamo TV",
@@ -51,9 +59,25 @@
     "prioridad": 0,
     "titulo": "PAN Guanajuato suma 31 procesos de expulsión en 2026",
     "fecha": "09/12/2026 15:41",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/pan-guanajuato-suma-31-procesos-de-expulsion-en-2026/",
     "resumen": "Guanajuato, Guanajuato. En lo que va de este año 2026, la Comisión Auxiliar de Orden y Disciplina del PAN en Guanajuato registró 31 casos de militantes que estarían en proceso de expulsión. De León, Silao y San Miguel de Allende están la mayor cantidad de casos, aunque Pénjamo e Irapuato, también tendrían panistas expulsados. En …"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Una adolescente de 16 años y un hombre resultan gravemente heridos tras ataque armado en el centro de Valle de Santiago",
+    "fecha": "09/12/2026 22:16",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/09/una-adolescente-de-16-anos-y-un-hombre-resultan-gravemente-heridos-tras-ataque-armado-en-el-centro-de-valle-de-santiago-173596.html",
+    "resumen": "La agresión ocurrió frente a un bar en la calle Victoria, casi esquina con Manuel Doblado de Valle de Santiago; Fiscalía levantó indicios"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Entregan cobijas, lentes y juguetes en Huanímaro",
+    "fecha": "09/12/2026 21:10",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/entregan-cobijas-lentes-y-juguetes-en-huanimaro/",
+    "resumen": "Por: Christopher Rodríguez Huanímaro, Guanajuato El municipio de Huanímaro realizó “La Campaña Invernal” en coordinación con el Gobierno del Estado, mediante la cual se entregaron cobijas, lentes y juguetes para apoyar a las familias de la localidad. Como parte de esta jornada se distribuyeron mil cobijas, de las cuales 500 fueron aportadas por el Estado …"
   },
   {
     "prioridad": 1,
@@ -62,6 +86,22 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/destinan-mas-de-1-5-millones-de-pesos-para-ampliar-la-red-de-drenaje-en-rancho-de-guadalupe-33516857",
     "resumen": "El municipio de Huanímaro inició los trabajos para ampliar la cobertura de drenaje sanitario en esta comunidad. El proyecto contempla la instalación de 550 metros de tubería, la construcción de 11 pozos de visita y 35 registros sanitarios"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Hombre es asesinado a balazos en la colonia Emiliano Zapata 2 de Irapuato",
+    "fecha": "09/12/2026 22:53",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/09/hombre-es-asesinado-a-balazos-en-la-colonia-emiliano-zapata-2-de-irapuato-173599.html",
+    "resumen": "La agresión ocurrió en la calle Juan de la Barrera, cerca de la zona militar de Irapuato; sujetos armados en motocicleta dispararon contra la víctima y huyeron"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Diputados del PAN y Morena debaten seguridad en Celaya e Irapuato y el alcance de la estrategia Confía",
+    "fecha": "09/12/2026 21:27",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/09/diputados-del-pan-y-morena-debaten-seguridad-en-celaya-e-irapuato-y-el-alcance-de-la-estrategia-confia-173582.html",
+    "resumen": "Rolando Alcántar pidió auxilio estatal y federal ante policías rebasadas, mientras Carlos Abraham Ramos Sotomayor admitió \"hartazgo social\" en Irapuato y exigió resultados concretos de Confía"
   },
   {
     "prioridad": 2,
@@ -107,7 +147,7 @@
     "prioridad": 2,
     "titulo": "Ataque armado deja dos heridos en la colonia UCOPI de Irapuato",
     "fecha": "09/12/2026 12:46",
-    "fuente": "Notus página 2",
+    "fuente": "Notus página 3",
     "url": "https://notus.com.mx/ataque-armado-deja-dos-heridos-en-la-colonia-ucopi-de-irapuato/",
     "resumen": "Irapuato, Guanajuato.- Un ataque armado en la colonia UCOPI de Irapuato dejó como saldo a dos personas heridas. Los hechos ocurrieron en la colonia UCOPI, en el cruce de las calles Democracia y Francisco Villa, donde un grupo de jóvenes se encontraba platicando cuando hombres armados llegaron y abrieron fuego en su contra. De acuerdo …"
   },
@@ -118,45 +158,5 @@
     "fuente": "Notus página 3",
     "url": "https://notus.com.mx/irapuato-arranca-operativo-guadalupe-reyes-con-mas-de-210-unidades-de-seguridad/",
     "resumen": "Irapuato, Guanajuato.- Con más de 210 unidades y la participación coordinada de corporaciones de los tres órdenes de gobierno, Irapuato puso en marcha el operativo Guadalupe-Reyes 2026-2027, con el objetivo de reforzar la prevención y vigilancia durante las celebraciones decembrinas y proteger a las familias, paisanos y visitantes. La presidenta municipal, Lorena Alfaro García, encabezó …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato no quiere bajar la fiesta: Lorena va por recursos para sostener el nivel de la Feria de las Fresas 2027",
-    "fecha": "09/12/2026 12:28",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-no-quiere-bajar-la-fiesta-lorena-va-por-recursos-para-sostener-el-nivel-de-la-feria-de-las-fresas-2027-33522445",
-    "resumen": "El municipio gestiona actualmente los recursos para conservar el nivel alto de la feria y mantener una cartelera de espectáculos, Palenque y atractivos familiares gratuitos."
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Cerrarán vialidades por peregrinaciones guadalupanas en Irapuato",
-    "fecha": "09/12/2026 12:00",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/cerraran-vialidades-por-peregrinaciones-guadalupanas-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Con motivo de las peregrinaciones y celebraciones religiosas en honor a la Virgen de Guadalupe, el Gobierno de Irapuato implementará cierres viales a partir de las 6:00 horas del viernes 11 y hasta las 23:59 horas del sábado 12 de diciembre. Como parte del operativo, se restringirá la circulación vehicular en los siguientes …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Villa Navideña de Irapuato recibe cerca de 12 mil visitantes en sus primeros días",
-    "fecha": "09/12/2026 11:51",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/villa-navidena-de-irapuato-recibe-cerca-de-12-mil-visitantes-en-sus-primeros-dias/",
-    "resumen": "Irapuato, Guanajuato.- La Villa Navideña de Irapuato ha recibido cerca de 12 mil visitantes desde su apertura el pasado 4 de diciembre, consolidándose como uno de los principales atractivos de la temporada decembrina en el Centro Histórico. Con juegos mecánicos, fuentes danzarinas y actividades solidarias, el espacio se ha convertido en un punto de encuentro …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Festejos guadalupanos en Irapuato: estas son las calles que estarán cerradas el 11 y 12 de diciembre",
-    "fecha": "09/12/2026 10:44",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/festejos-guadalupanos-en-irapuato-estas-son-las-calles-que-estaran-cerradas-el-11-y-12-de-diciembre-33522113",
-    "resumen": "Las restricciones comenzarán a las seis de la mañana del viernes y concluirán a las 11:59 de la noche del sábado"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Anuncian cierres viales en Irapuato por celebración de la Virgen de Guadalupe",
-    "fecha": "09/12/2026 10:43",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/09/anuncian-cierres-viales-en-irapuato-por-celebracion-de-la-virgen-de-guadalupe-173506.html",
-    "resumen": "Las restricciones a la circulación en Irapuato comenzarán a partir de las 6 am del viernes y se mantendrán hasta las 23:59 del sábado"
   }
 ]
