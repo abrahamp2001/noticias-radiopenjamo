@@ -49,11 +49,11 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Investigan muerte de 2 personas y 3 heridos en Pénjamo",
-    "fecha": "09/12/2026 11:31",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/investigan-muerte-de-2-personas-y-3-heridos-en-penjamo/",
-    "resumen": "Pénjamo, Guanajuato.- Las autoridades investigan la muerte de 2 personas y 3 lesionadas tras dos hechos ocurridos en la colonia Lázaro Cárdenas y Santa Ana Pacueco, de Pénjamo. Todas las víctimas presentaban heridas de bala. El primer evento se reportó entre la avenida Norte y la calle Joaquín Pardavé de la colonia Lázaro Cárdenas, cuando …"
+    "titulo": "Caravana de Tarjeta Rosa ofrece atención médica y dental en Los Sabinos",
+    "fecha": "10/12/2026 07:53",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/caravana-tarjeta-rosa-los-sabinos-penjamo-diciembre-2026/",
+    "resumen": "La jornada está anunciada hasta el viernes 11 de diciembre. Las beneficiarias pueden consultar el cupo y agendar una cita antes de acudir. Pénjamo, Guanajuato, 10 de diciembre de 2026.…"
   },
   {
     "prioridad": 0,
@@ -80,12 +80,20 @@
     "resumen": "Por: Christopher Rodríguez Huanímaro, Guanajuato El municipio de Huanímaro realizó “La Campaña Invernal” en coordinación con el Gobierno del Estado, mediante la cual se entregaron cobijas, lentes y juguetes para apoyar a las familias de la localidad. Como parte de esta jornada se distribuyeron mil cobijas, de las cuales 500 fueron aportadas por el Estado …"
   },
   {
-    "prioridad": 1,
-    "titulo": "Destinan más de 1.5 millones de pesos para ampliar la red de drenaje en Rancho de Guadalupe",
-    "fecha": "09/12/2026 05:34",
+    "prioridad": 2,
+    "titulo": "Invitan a disfrutar de la tradicional pastorela mexicana en Irapuato",
+    "fecha": "10/12/2026 05:53",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/destinan-mas-de-1-5-millones-de-pesos-para-ampliar-la-red-de-drenaje-en-rancho-de-guadalupe-33516857",
-    "resumen": "El municipio de Huanímaro inició los trabajos para ampliar la cobertura de drenaje sanitario en esta comunidad. El proyecto contempla la instalación de 550 metros de tubería, la construcción de 11 pozos de visita y 35 registros sanitarios"
+    "url": "https://oem.com.mx/elsoldeirapuato/local/invitan-a-disfrutar-de-la-tradicional-pastorela-mexicana-en-irapuato-33532637",
+    "resumen": "La Compañía de Teatro Xochipilli ofrecerá funciones gratuitas en la Casa de la Cultura y Rancho La Cumbre; las presentaciones buscan preservar las tradiciones navideñas y reunir a las familias durante diciembre"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Entre identidad e historia, Escuela Leyes de Reforma de Irapuato realiza Feria Cultural “México, herencia viva”",
+    "fecha": "10/12/2026 04:35",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/gossip/entre-identidad-e-historia-escuela-leyes-de-reforma-de-irapuato-realiza-feria-cultural-mexico-herencia-viva-33429978",
+    "resumen": "Este interesante proyecto abrió un espacio para que los alumnos investigaran, compartieran conocimientos y reconocieran la diversidad cultural que integra la importante historia de nuestro país"
   },
   {
     "prioridad": 2,
@@ -97,11 +105,35 @@
   },
   {
     "prioridad": 2,
+    "titulo": "Cerrará Irapuato 2026 sin pedir adelanto de participaciones; Lorena Alfaro asegura que hay dinero para aguinaldos",
+    "fecha": "10/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/cerrara-irapuato-2026-sin-pedir-adelanto-de-participaciones-lorena-alfaro-asegura-que-hay-dinero-para-aguinaldos-33522004",
+    "resumen": "La alcaldesa descartó recurrir a recursos anticipados para cubrir los compromisos de fin de año y afirmó que el municipio tiene previsiones para pagar salarios, prestaciones y mantener la operación de sus dependencias"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Villa Navideña atrae a 12 mil visitantes en su primer fin de semana en Irapuato",
+    "fecha": "10/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/villa-navidena-atrae-a-12-mil-visitantes-en-su-primer-fin-de-semana-en-irapuato-33521645",
+    "resumen": "Destacaron la afluencia en el Centro Histórico y confiaron en que más familias acudan a disfrutar de las actividades preparadas para la temporada decembrina"
+  },
+  {
+    "prioridad": 2,
     "titulo": "Hombre es asesinado a balazos en la colonia Emiliano Zapata 2 de Irapuato",
     "fecha": "09/12/2026 22:53",
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/09/hombre-es-asesinado-a-balazos-en-la-colonia-emiliano-zapata-2-de-irapuato-173599.html",
     "resumen": "La agresión ocurrió en la calle Juan de la Barrera, cerca de la zona militar de Irapuato; sujetos armados en motocicleta dispararon contra la víctima y huyeron"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¡Hasta las nubes! Preparar ponche navideño en Irapuato cuesta más de 600 pesos",
+    "fecha": "09/12/2026 21:44",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/09/hasta-las-nubes-preparar-ponche-navideno-en-irapuato-cuesta-mas-de-600-pesos-173586.html",
+    "resumen": "El ponche navideño en Irapuato puede costar entre 663 y 673 pesos, de acuerdo con los precios de frutas, especias y otros ingredientes"
   },
   {
     "prioridad": 2,
@@ -126,37 +158,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/09/irapuato-pide-mantener-presupuesto-de-81-millones-para-la-feria-de-las-fresas-2027-173565.html",
     "resumen": "La alcaldesa de Irapuato, Lorena Alfaro, solicitó mantener los 81 millones de pesos de presupuesto estatal para la Feria de las Fresas 2027"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato entrega más de 90 tinacos subsidiados a familias de San Nicolás de Temascatío",
-    "fecha": "09/12/2026 15:31",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/irapuato-entrega-mas-de-90-tinacos-subsidiados-a-familias-de-san-nicolas-de-temascatio/",
-    "resumen": "Irapuato, Guanajuato.- Más de 90 familias de la comunidad de San Nicolás de Temascatío recibieron tinacos subsidiados en Irapuato, como parte del Programa de Almacenamiento de Agua Limpia, una iniciativa municipal que superó la meta inicial de 50 unidades y representa un ahorro de más de 3 mil pesos por depósito para cada hogar beneficiado. …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Buscadoras encuentran credencial de irapuatense en pozo de Sonora",
-    "fecha": "09/12/2026 14:51",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/buscadoras-encuentran-credencial-de-irapuatense-en-pozo-de-sonora/",
-    "resumen": "Sonora.- El colectivo Guerreras Buscadoras de Cajeme en Sonora localizó una credencial de Irapuato, Guanajuato, como parte de los restos humanos dentro de un pozo en el municipio. En la identificación se distingue el nombre Luis Antonio Galván con domicilio en Rancho Nuevo del Llanito. Luego del hallazgo de restos en el pozo del campo …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Villa Navideña de Irapuato cierra primer fin de semana con 12 mil visitantes",
-    "fecha": "09/12/2026 12:50",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/09/villa-navidena-de-irapuato-cierra-primer-fin-de-semana-con-12-mil-visitantes-173513.html",
-    "resumen": "Niñas, niños, jóvenes y personas adultas disfruta de la Villa Navideña de Irapuato que llena de luz, color y espíritu navideño el centro"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Ataque armado deja dos heridos en la colonia UCOPI de Irapuato",
-    "fecha": "09/12/2026 12:46",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/ataque-armado-deja-dos-heridos-en-la-colonia-ucopi-de-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Un ataque armado en la colonia UCOPI de Irapuato dejó como saldo a dos personas heridas. Los hechos ocurrieron en la colonia UCOPI, en el cruce de las calles Democracia y Francisco Villa, donde un grupo de jóvenes se encontraba platicando cuando hombres armados llegaron y abrieron fuego en su contra. De acuerdo …"
   }
 ]
