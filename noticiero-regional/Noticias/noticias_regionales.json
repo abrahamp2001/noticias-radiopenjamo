@@ -129,6 +129,14 @@
   },
   {
     "prioridad": 2,
+    "titulo": "Asesinan a hombre a balazos en la colonia Los Álamos de Irapuato",
+    "fecha": "10/12/2026 23:09",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/10/asesinan-a-hombre-a-balazos-en-la-colonia-los-alamos-de-irapuato-173687.html",
+    "resumen": "La víctima caminaba por la calle Sabino cuando fue atacada por dos hombres armados que escaparon en una motocicleta hacia la zona sur"
+  },
+  {
+    "prioridad": 2,
     "titulo": "Irapuato estrena Línea Morada para reducir consumo de agua potable",
     "fecha": "10/12/2026 20:18",
     "fuente": "Periódico Correo",
@@ -150,13 +158,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/10/demoleran-la-casa-de-la-cultura-chinacos-en-irapuato-por-danos-estructurales-173651.html",
     "resumen": "La Casa de la Cultura Chinacos será demolida en Irapuato debido a los daños estructurales y al alto riesgo; los talleres y actividades artísticas continuarán"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Motociclista de 14 años choca en Calzada de Guadalupe de Irapuato; su vida ahora corre riesgo",
-    "fecha": "10/12/2026 17:02",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/10/motociclista-de-14-anos-choca-en-calzada-de-guadalupe-de-irapuato-su-vida-ahora-corre-riesgo-173646.html",
-    "resumen": "El choque entre el motociclista de apenas 14 años chocó en la Calzada de Guadalupe de Irapuato contra un Hyundai negro cuando intentaba rebasar"
   }
 ]
