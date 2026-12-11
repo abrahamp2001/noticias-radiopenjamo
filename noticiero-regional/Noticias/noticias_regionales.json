@@ -129,6 +129,14 @@
   },
   {
     "prioridad": 2,
+    "titulo": "Sofocan 36 incendios diarios en las cuatro ciudades más grandes de Guanajuato",
+    "fecha": "11/12/2026 00:05",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/11/sofocan-36-incendios-diarios-en-las-cuatro-ciudades-mas-grandes-de-guanajuato-173693.html",
+    "resumen": "León, Irapuato, Celaya y Salamanca concentraron 13 mil 274 siniestros durante 2025; León encabezó los registros con casi la mitad de los casos"
+  },
+  {
+    "prioridad": 2,
     "titulo": "Asesinan a hombre a balazos en la colonia Los Álamos de Irapuato",
     "fecha": "10/12/2026 23:09",
     "fuente": "Periódico Correo",
@@ -150,13 +158,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/10/operativo-barrios-en-irapuato-reporta-un-lesionado-por-arma-de-fuego-en-evento-no-registrado-en-temascatio-173664.html",
     "resumen": "La secretaria de Seguridad Ciudadana de Irapuato informó del incidente del 8 de diciembre y pidió a los organizadores registrar sus actividades"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Demolerán la Casa de la Cultura Chinacos en Irapuato por daños estructurales",
-    "fecha": "10/12/2026 18:00",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/10/demoleran-la-casa-de-la-cultura-chinacos-en-irapuato-por-danos-estructurales-173651.html",
-    "resumen": "La Casa de la Cultura Chinacos será demolida en Irapuato debido a los daños estructurales y al alto riesgo; los talleres y actividades artísticas continuarán"
   }
 ]
