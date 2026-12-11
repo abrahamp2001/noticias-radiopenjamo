@@ -1,9 +1,41 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Por riesgo de accidentes, habitantes de Pénjamo piden puentes para cruzar la carretera 1110",
+    "fecha": "10/12/2026 20:10",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/10/por-riesgo-de-accidentes-habitantes-de-penjamo-piden-puentes-para-cruzar-la-carretera-1110-173668.html",
+    "resumen": "Habitantes de Laguna Larga de Cortés, en Pénjamo, solicitaron puentes vehicular y peatonal en la carretera 1110 para reducir el riesgo de accidentes"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Arranca pavimentació de la calle prolongación Abasolo en la Comunidad de la Mina",
+    "fecha": "10/12/2026 19:14",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/10/arranca-pavimentacio-de-la-calle-prolongacion-abasolo-en-la-comunidad-de-la-mina-173660.html",
+    "resumen": "Abasolo inició la pavimentación de Prolongación Abasolo, en La Mina, con una inversión de más de 6 millones de pesos en infraestructura vial y servicios básicos"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Reconoce Pénjamo la labor de sus corporaciones y fortalece su equipamiento con nuevas unidades",
+    "fecha": "10/12/2026 17:35",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/reconoce-penjamo-la-labor-de-sus-corporaciones-y-fortalece-su-equipamiento-con-nuevas-unidades/",
+    "resumen": "La administración municipal entregó reconocimientos por profesionalización, mérito y trayectoria, además de unidades móviles para fortalecer la capacidad operativa de distintas áreas."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Pénjamo reconoce a policías y agentes de Tránsito; entrega nuevas unidades a dependencias municipales",
+    "fecha": "10/12/2026 16:52",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/penjamo-reconoce-a-policias-y-agentes-de-transito-entrega-nuevas-unidades-a-dependencias-municipales/",
+    "resumen": "Pénjamo, Guanajuato.- Elementos de la Policía Municipal y de Tránsito de Pénjamo recibieron reconocimientos por su preparación, capacitación y años de servicio, durante una ceremonia encabezada por la presidenta municipal, Yozajamby Molina, en la que también se entregaron nuevas unidades para distintas dependencias del Ayuntamiento. Durante el evento se otorgaron constancias por formación inicial, certificaciones, …"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Abasolo recibió 45 millones de pesos ‘adicionales’ para obra pública",
     "fecha": "10/12/2026 15:32",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/abasolo-recibio-45-millones-de-pesos-adicionales-para-obra-publica/",
     "resumen": "Por Christopher Rodríguez. Abasolo, Guanajuato.- El municipio de Abasolo recibió 45 millones de pesos adicionales para ampliar su programa de obra pública por parte de la Secretaría del Nuevo Comienzo. Sin el recurso ‘extra’, varios proyectos habrían tenido que ser realizados hasta 2027, señaló el alcalde Job Gallardo. Los recursos gestionados por el Gobierno del …"
   },
@@ -19,7 +51,7 @@
     "prioridad": 0,
     "titulo": "Arranca pavimentación de la calle Prolongación Abasolo en la comunidad de La Mina",
     "fecha": "10/12/2026 13:55",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/arranca-pavimentacion-de-la-calle-prolongacion-abasolo-en-la-comunidad-de-la-mina/",
     "resumen": "Abasolo, Guanajuato.- El Gobierno Municipal de Abasolo dio inicio a los trabajos de pavimentación de la calle Prolongación Abasolo, en la comunidad de La Mina, con una inversión de 6 millones 86 mil 496 pesos y una intervención de más de 345 metros de longitud. El proyecto contempla pavimento con empedrado y huellas de concreto, …"
   },
@@ -57,38 +89,6 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Invierten más de 6 millones en pavimentación de calle en La Mina, Abasolo",
-    "fecha": "09/12/2026 21:14",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/invierten-mas-de-6-millones-en-pavimentacion-de-calle-en-la-mina-abasolo/",
-    "resumen": "Por: Christopher Rodríguez Abasolo, Guanajuato Con una inversión superior a los 6 millones de pesos, inició la construcción de la calle Prolongación Abasolo, ubicada en la comunidad de La Mina, en el municipio de Abasolo. De acuerdo con el director de Obra Pública, Emmanuel Herrera Ruiz la obra contempla una extensión de 345 metros lineales …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Pénjamo recibió más de 18 millones de pesos en créditos y apoyos para negocios, reporta financiera estatal",
-    "fecha": "09/12/2026 20:33",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/penjamo-creditos-apoyos-tu-puedes-guanajuato-diciembre-2026/",
-    "resumen": "La Financiera Tú Puedes Guanajuato reportó 259 financiamientos y 206 apoyos para Pénjamo en un encuentro regional en Cuerámaro."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Inauguran nueva farmacia en la clínica del ISSSTE de Abasolo",
-    "fecha": "09/12/2026 20:32",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/inauguran-farmacia-issste-abasolo-diciembre-2026/",
-    "resumen": "El nuevo espacio en la Unidad de Medicina Familiar busca mejorar la atención a las personas derechohabientes."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Inauguran nueva farmacia del ISSSTE en Abasolo; anuncian más recursos para la clínica",
-    "fecha": "09/12/2026 16:30",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/inauguran-nueva-farmacia-del-issste-en-abasolo-anuncian-mas-recursos-para-la-clinica/",
-    "resumen": "Abasolo, Guanajuato.- La nueva farmacia del ISSSTE en Abasolo fue inaugurada con una inversión conjunta de 455 mil pesos entre el Gobierno Federal y el Gobierno Municipal, con el objetivo de fortalecer los servicios de salud y mejorar la atención a los derechohabientes de esta unidad médica. Invierten 455 mil pesos en nueva farmacia del …"
-  },
-  {
-    "prioridad": 0,
     "titulo": "Caravana de Tarjeta Rosa ofrece atención médica y dental en Los Sabinos",
     "fecha": "10/12/2026 07:53",
     "fuente": "Pénjamo TV",
@@ -97,9 +97,25 @@
   },
   {
     "prioridad": 1,
+    "titulo": "Huanímaro recibe nueva unidad para trasladar a personas con apoyo del Gobierno del Estado",
+    "fecha": "10/12/2026 15:59",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/huanimaro-recibe-nueva-unidad-para-trasladar-a-personas-con-apoyo-del-gobierno-del-estado/",
+    "resumen": "Huanímaro, Guanajuato.- El Sistema DIF Municipal de Huanímaro recibió una nueva unidad para el traslado de personas, mediante el programa «Movilidad Familiar 2026», con una inversión superior a los 800 mil pesos, resultado de la colaboración entre el Gobierno del Estado y el municipio. La adquisición fue posible gracias a las gestiones realizadas por la …"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Manuel Doblado invierte más de 2 millones de pesos en obras para San José del Paso",
+    "fecha": "10/12/2026 15:52",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/manuel-doblado-invierte-mas-de-2-millones-de-pesos-en-obras-para-san-jose-del-paso/",
+    "resumen": "Manuel Doblado, Guanajuato.- Habitantes de San José del Paso, en Manuel Doblado, serán beneficiados con dos obras de infraestructura: la rehabilitación del camino ramal y la cuarta etapa del sistema de drenaje sanitario. Los trabajos representan una inversión conjunta superior a 2 millones de pesos, informó el presidente municipal, Gustavo Adolfo Alfaro Reyes, durante el …"
+  },
+  {
+    "prioridad": 1,
     "titulo": "Huanímaro solicita adelanto de participaciones por 5.1 millones de pesos",
     "fecha": "10/12/2026 15:37",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/huanimaro-solicita-adelanto-de-participaciones-por-5-1-millones-de-pesos/",
     "resumen": "Por Christopher Rodríguez. Huanímaro, Guanajuato.- Huanímaro tendrá que recurrir a un adelanto de participaciones por 5 millones 100 mil pesos para cubrir gastos básicos de su administración municipal. El anticipo se destinará a combustible, papelería y otros insumos necesarios para mantener en funcionamiento las dependencias del Ayuntamiento. La presidenta municipal, Laura Villalpando Arroyo, confirmó que …"
   },
@@ -107,56 +123,40 @@
     "prioridad": 1,
     "titulo": "Llega Festival Huanimarense con música, gastronomía y tradiciones",
     "fecha": "10/12/2026 14:25",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/llega-festival-huanimarense-con-musica-gastronomia-y-tradiciones/",
     "resumen": "Por Christopher Rodríguez. Huanímaro, Guanajuato.- El Festival de Identidad Huanimarense, llega este 11 de diciembre como parte de los festejos por su aniversario 149. La jornada incluye un desfile tradicional la presencia de tequileras, comida y música. La alcaldesa Laura Villalpando Arroyo informó que la celebración se realizará el próximo 11 de diciembre, el encuentro …"
   },
   {
-    "prioridad": 1,
-    "titulo": "Una adolescente de 16 años y un hombre resultan gravemente heridos tras ataque armado en el centro de Valle de Santiago",
-    "fecha": "09/12/2026 22:16",
+    "prioridad": 2,
+    "titulo": "Irapuato estrena Línea Morada para reducir consumo de agua potable",
+    "fecha": "10/12/2026 20:18",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/09/una-adolescente-de-16-anos-y-un-hombre-resultan-gravemente-heridos-tras-ataque-armado-en-el-centro-de-valle-de-santiago-173596.html",
-    "resumen": "La agresión ocurrió frente a un bar en la calle Victoria, casi esquina con Manuel Doblado de Valle de Santiago; Fiscalía levantó indicios"
-  },
-  {
-    "prioridad": 1,
-    "titulo": "Entregan cobijas, lentes y juguetes en Huanímaro",
-    "fecha": "09/12/2026 21:10",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/entregan-cobijas-lentes-y-juguetes-en-huanimaro/",
-    "resumen": "Por: Christopher Rodríguez Huanímaro, Guanajuato El municipio de Huanímaro realizó “La Campaña Invernal” en coordinación con el Gobierno del Estado, mediante la cual se entregaron cobijas, lentes y juguetes para apoyar a las familias de la localidad. Como parte de esta jornada se distribuyeron mil cobijas, de las cuales 500 fueron aportadas por el Estado …"
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/10/irapuato-estrena-linea-morada-para-reducir-consumo-de-agua-potable-173669.html",
+    "resumen": "La primera etapa permitirá utilizar agua tratada para regar áreas verdes e instalaciones deportivas y disminuir la presión sobre los mantos acuíferos"
   },
   {
     "prioridad": 2,
-    "titulo": "Irapuatenses resienten alza del del jitomate; precio se mantiene entre los 80 y 90 pesos",
-    "fecha": "10/12/2026 14:06",
+    "titulo": "Operativo Barrios en Irapuato reporta un lesionado por arma de fuego en evento no registrado en Temascatio",
+    "fecha": "10/12/2026 19:36",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/10/irapuatenses-resienten-alza-del-del-jitomate-precio-se-mantiene-entre-los-80-y-90-pesos-173630.html",
-    "resumen": "El aumento en el precio del jitomate ha ocasionado que familias de Irapuato ajusten su presupuesto, al ser un alimento básico en la canasta alimentaria"
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/10/operativo-barrios-en-irapuato-reporta-un-lesionado-por-arma-de-fuego-en-evento-no-registrado-en-temascatio-173664.html",
+    "resumen": "La secretaria de Seguridad Ciudadana de Irapuato informó del incidente del 8 de diciembre y pidió a los organizadores registrar sus actividades"
   },
   {
     "prioridad": 2,
-    "titulo": "Estrenan red de agua tratada para el riego club de Golf en Irapuato",
-    "fecha": "10/12/2026 14:02",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/estrenan-red-de-agua-tratada-para-el-riego-club-de-golf-en-irapuato/",
-    "resumen": "Por Christopher Rodríguez. Irapuato, Guanajuato.- La primera etapa de la red de tuberías que transporta agua residual tratada para ser reutilizada, “Línea Morada” fue puesta en marcha con la conexión de la Planta de Tratamiento de Aguas Residuales 1 de mayo con el Club de Golf Santa Margarita. De acuerdo con Ricardo Holguín Santana Director …"
+    "titulo": "Demolerán la Casa de la Cultura Chinacos en Irapuato por daños estructurales",
+    "fecha": "10/12/2026 18:00",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/10/demoleran-la-casa-de-la-cultura-chinacos-en-irapuato-por-danos-estructurales-173651.html",
+    "resumen": "La Casa de la Cultura Chinacos será demolida en Irapuato debido a los daños estructurales y al alto riesgo; los talleres y actividades artísticas continuarán"
   },
   {
     "prioridad": 2,
-    "titulo": "Irapuato llevará la Tradicional Pastorela Mexicana a dos sedes durante diciembre",
-    "fecha": "10/12/2026 13:17",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/irapuato-llevara-la-tradicional-pastorela-mexicana-a-dos-sedes-durante-diciembre/",
-    "resumen": "Irapuato, Guanajuato.- La Tradicional Pastorela Mexicana en Irapuato llegará a dos sedes de la ciudad durante diciembre con funciones gratuitas a cargo de la Compañía de Teatro Xochipilli, como parte de las actividades impulsadas por el Instituto de Cultura y Turismo (ICULTUR) para preservar las tradiciones navideñas y fomentar la convivencia familiar. Pastorela mexicana tendrá …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Nicky G pone a Irapuato en el mapa musical con su nuevo sencillo “Nunca fuimos a Madrid”",
-    "fecha": "10/12/2026 09:52",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/gossip/nicky-g-pone-a-irapuato-en-el-mapa-musical-con-su-nuevo-sencillo-nunca-fuimos-a-madrid-33536525",
-    "resumen": "El tema de la cantante y compositora captura la nostalgia de un amor no correspondido y a su vez es la continuación de “Bailando en Madrid”, considerada la contestación"
+    "titulo": "Motociclista de 14 años choca en Calzada de Guadalupe de Irapuato; su vida ahora corre riesgo",
+    "fecha": "10/12/2026 17:02",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/10/motociclista-de-14-anos-choca-en-calzada-de-guadalupe-de-irapuato-su-vida-ahora-corre-riesgo-173646.html",
+    "resumen": "El choque entre el motociclista de apenas 14 años chocó en la Calzada de Guadalupe de Irapuato contra un Hyundai negro cuando intentaba rebasar"
   }
 ]
