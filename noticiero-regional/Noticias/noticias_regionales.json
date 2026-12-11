@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Arranca pavimentación de la calle Prolongación Abasolo en La Mina",
+    "fecha": "11/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/arranca-pavimentacion-de-la-calle-prolongacion-abasolo-en-la-mina-33537913",
+    "resumen": "La obra contempla 345 metros lineales de empedrado con huellas de concreto, además de guarniciones, banquetas y servicios de agua potable y drenaje. La inversión supera los seis millones de pesos, mediante un convenio entre el Gobierno Municipal de Abasolo y el Gobierno del Estado"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Por riesgo de accidentes, habitantes de Pénjamo piden puentes para cruzar la carretera 1110",
     "fecha": "10/12/2026 20:10",
     "fuente": "Periódico Correo",
@@ -14,14 +22,6 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/10/arranca-pavimentacio-de-la-calle-prolongacion-abasolo-en-la-comunidad-de-la-mina-173660.html",
     "resumen": "Abasolo inició la pavimentación de Prolongación Abasolo, en La Mina, con una inversión de más de 6 millones de pesos en infraestructura vial y servicios básicos"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Reconoce Pénjamo la labor de sus corporaciones y fortalece su equipamiento con nuevas unidades",
-    "fecha": "10/12/2026 17:35",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/reconoce-penjamo-la-labor-de-sus-corporaciones-y-fortalece-su-equipamiento-con-nuevas-unidades/",
-    "resumen": "La administración municipal entregó reconocimientos por profesionalización, mérito y trayectoria, además de unidades móviles para fortalecer la capacidad operativa de distintas áreas."
   },
   {
     "prioridad": 0,
@@ -51,17 +51,9 @@
     "prioridad": 0,
     "titulo": "Arranca pavimentación de la calle Prolongación Abasolo en la comunidad de La Mina",
     "fecha": "10/12/2026 13:55",
-    "fuente": "Notus página 2",
+    "fuente": "Notus página 3",
     "url": "https://notus.com.mx/arranca-pavimentacion-de-la-calle-prolongacion-abasolo-en-la-comunidad-de-la-mina/",
     "resumen": "Abasolo, Guanajuato.- El Gobierno Municipal de Abasolo dio inicio a los trabajos de pavimentación de la calle Prolongación Abasolo, en la comunidad de La Mina, con una inversión de 6 millones 86 mil 496 pesos y una intervención de más de 345 metros de longitud. El proyecto contempla pavimento con empedrado y huellas de concreto, …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Arranca pavimentación de la calle Prolongación Abasolo en La Mina",
-    "fecha": "10/12/2026 13:29",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/arranca-pavimentacion-prolongacion-abasolo-la-mina/",
-    "resumen": "La obra contempla aproximadamente 345 metros de pavimentación e infraestructura hidráulica y sanitaria, con una inversión superior a seis millones de pesos."
   },
   {
     "prioridad": 0,
@@ -72,34 +64,42 @@
     "resumen": "El alcalde de Abasolo señaló que el municipio firmó los últimos convenios para concretar la construcción de 800 viviendas a cargo de Infonavit"
   },
   {
-    "prioridad": 0,
-    "titulo": "Nueva farmacia abre sus puertas en el ISSSTE de Abasolo tras inversión conjunta",
-    "fecha": "10/12/2026 08:49",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/nueva-farmacia-abre-sus-puertas-en-el-issste-de-abasolo-tras-inversion-conjunta-33535608",
-    "resumen": "La Clínica del ISSSTE de Abasolo inauguró una farmacia UMF, cuya construcción y adecuación se financiaron con recursos federales y municipales. El alcalde Job Gallardo anunció, además, una aportación anual de 200 mil pesos para futuras mejoras en la unidad médica"
+    "prioridad": 1,
+    "titulo": "Cuerámaro sigue sin saber cuanto debe por demandas laborales",
+    "fecha": "11/12/2026 11:49",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/cueramaro-sigue-sin-saber-cuanto-debe-por-demandas-laborales/",
+    "resumen": "Por Christopher Rodríguez. Cuerámaro, Guanajuato.- El Gobierno Municipal de Cuerámaro todavía desconoce cuánto dinero deberá pagar por las demandas laborales heredadas de administraciones anteriores, reconoció el alcalde, quien señaló que el monto dependerá de las sentencias que emitan los jueces. Al ser cuestionado sobre cuánto debe actualmente el municipio, a quiénes y cuánto se ha …"
   },
   {
-    "prioridad": 0,
-    "titulo": "Con disciplina y vocación de servicio, reconocen a policías y agentes de Tránsito de Pénjamo",
-    "fecha": "10/12/2026 08:19",
+    "prioridad": 1,
+    "titulo": "Huanímaro alista una Navidad que reunirá la fe y las tradiciones de sus familias",
+    "fecha": "11/12/2026 06:58",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/con-disciplina-y-vocacion-de-servicio-reconocen-a-policias-y-agentes-de-transito-de-penjamo-33534749",
-    "resumen": "Elementos de Seguridad Pública y agentes de Tránsito Municipal concluyeron cursos de formación y actualización, se entregaron reconocimientos por méritos profesionales, deportivos y de conducta, además de dos unidades vehiculares para las coordinaciones de Protección Civil y Fiscalización"
+    "url": "https://oem.com.mx/elsoldeirapuato/local/huanimaro-alista-una-navidad-que-reunira-la-fe-y-las-tradiciones-de-sus-familias-33549513",
+    "resumen": "La Navidad en Huanímaro incluye el encendido del árbol y la iluminación del nacimiento, junto con mensajes de unión, fe y reconciliación"
   },
   {
-    "prioridad": 0,
-    "titulo": "Caravana de Tarjeta Rosa ofrece atención médica y dental en Los Sabinos",
-    "fecha": "10/12/2026 07:53",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/caravana-tarjeta-rosa-los-sabinos-penjamo-diciembre-2026/",
-    "resumen": "La jornada está anunciada hasta el viernes 11 de diciembre. Las beneficiarias pueden consultar el cupo y agendar una cita antes de acudir. Pénjamo, Guanajuato, 10 de diciembre de 2026.…"
+    "prioridad": 1,
+    "titulo": "Los nacimientos vuelven a ocupar un lugar en los hogares de Huanímaro con la llegada de la Navidad",
+    "fecha": "11/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/los-nacimientos-vuelven-a-ocupar-un-lugar-en-los-hogares-de-huanimaro-con-la-llegada-de-la-navidad-33536159",
+    "resumen": "Comerciantes de Huanímaro comenzaron la venta de imágenes del Niño Jesús, figuras para nacimiento y artículos navideños, en una temporada en la que las familias mantienen la tradición de colocar el nacimiento en sus hogares"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Cae llegada de migrantes y resiente el comercio de Cuerámaro",
+    "fecha": "10/12/2026 21:41",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/10/cae-llegada-de-migrantes-y-resiente-el-comercio-de-cueramaro-173681.html",
+    "resumen": "La economía local se ve afectada por la falta de clientes migrantes que tradicionalmente visitan el municipio a fin de año"
   },
   {
     "prioridad": 1,
     "titulo": "Huanímaro recibe nueva unidad para trasladar a personas con apoyo del Gobierno del Estado",
     "fecha": "10/12/2026 15:59",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/huanimaro-recibe-nueva-unidad-para-trasladar-a-personas-con-apoyo-del-gobierno-del-estado/",
     "resumen": "Huanímaro, Guanajuato.- El Sistema DIF Municipal de Huanímaro recibió una nueva unidad para el traslado de personas, mediante el programa «Movilidad Familiar 2026», con una inversión superior a los 800 mil pesos, resultado de la colaboración entre el Gobierno del Estado y el municipio. La adquisición fue posible gracias a las gestiones realizadas por la …"
   },
@@ -107,7 +107,7 @@
     "prioridad": 1,
     "titulo": "Manuel Doblado invierte más de 2 millones de pesos en obras para San José del Paso",
     "fecha": "10/12/2026 15:52",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/manuel-doblado-invierte-mas-de-2-millones-de-pesos-en-obras-para-san-jose-del-paso/",
     "resumen": "Manuel Doblado, Guanajuato.- Habitantes de San José del Paso, en Manuel Doblado, serán beneficiados con dos obras de infraestructura: la rehabilitación del camino ramal y la cuarta etapa del sistema de drenaje sanitario. Los trabajos representan una inversión conjunta superior a 2 millones de pesos, informó el presidente municipal, Gustavo Adolfo Alfaro Reyes, durante el …"
   },
@@ -123,40 +123,40 @@
     "prioridad": 1,
     "titulo": "Llega Festival Huanimarense con música, gastronomía y tradiciones",
     "fecha": "10/12/2026 14:25",
-    "fuente": "Notus página 2",
+    "fuente": "Notus página 3",
     "url": "https://notus.com.mx/llega-festival-huanimarense-con-musica-gastronomia-y-tradiciones/",
     "resumen": "Por Christopher Rodríguez. Huanímaro, Guanajuato.- El Festival de Identidad Huanimarense, llega este 11 de diciembre como parte de los festejos por su aniversario 149. La jornada incluye un desfile tradicional la presencia de tequileras, comida y música. La alcaldesa Laura Villalpando Arroyo informó que la celebración se realizará el próximo 11 de diciembre, el encuentro …"
   },
   {
     "prioridad": 2,
-    "titulo": "Sofocan 36 incendios diarios en las cuatro ciudades más grandes de Guanajuato",
-    "fecha": "11/12/2026 00:05",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/11/sofocan-36-incendios-diarios-en-las-cuatro-ciudades-mas-grandes-de-guanajuato-173693.html",
-    "resumen": "León, Irapuato, Celaya y Salamanca concentraron 13 mil 274 siniestros durante 2025; León encabezó los registros con casi la mitad de los casos"
+    "titulo": "Irapuato lleva tinacos subsidiados a comunidad Las Adjuntas",
+    "fecha": "11/12/2026 11:34",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/irapuato-lleva-tinacos-subsidiados-a-comunidad-las-adjuntas/",
+    "resumen": "Irapuato,   Guanajuato.- Un total de 59 familias de la comunidad Las Adjuntas, fueron beneficiadas con la entrega de tinacos subsidiados, como parte de las acciones que impulsa el Gobierno de Irapuato, encabezado por la presidenta municipal, Lorena Alfaro García, para mejorar las condiciones de vida en la zona rural. Mediante un esquema de subsidio tripartito, …"
   },
   {
     "prioridad": 2,
-    "titulo": "Asesinan a hombre a balazos en la colonia Los Álamos de Irapuato",
-    "fecha": "10/12/2026 23:09",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/10/asesinan-a-hombre-a-balazos-en-la-colonia-los-alamos-de-irapuato-173687.html",
-    "resumen": "La víctima caminaba por la calle Sabino cuando fue atacada por dos hombres armados que escaparon en una motocicleta hacia la zona sur"
+    "titulo": "‘Hackean’ perfil de Facebook de alcaldesa de Irapuato",
+    "fecha": "11/12/2026 10:50",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/hackean-perfil-de-facebook-de-alcaldesa-de-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- El gobierno de Irapuato informó que la cuenta de Facebook de la presidenta Lorena Alfaro fue hackeada este viernes, pese a inversiones en ciberseguridad destacadas en 2025. Las autoridades pidieron a los ciudadanos estar alerta y hacer caso omiso de publicaciones o mensajes directos hasta que el perfil sea recuperado. Luego de su …"
   },
   {
     "prioridad": 2,
-    "titulo": "Irapuato estrena Línea Morada para reducir consumo de agua potable",
-    "fecha": "10/12/2026 20:18",
+    "titulo": "Organizaciones civiles y colonias de Irapuato exigen combate a extorsiones y homicidios",
+    "fecha": "11/12/2026 10:49",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/10/irapuato-estrena-linea-morada-para-reducir-consumo-de-agua-potable-173669.html",
-    "resumen": "La primera etapa permitirá utilizar agua tratada para regar áreas verdes e instalaciones deportivas y disminuir la presión sobre los mantos acuíferos"
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/11/organizaciones-civiles-y-colonias-de-irapuato-exigen-combate-a-extorsiones-y-homicidios-173701.html",
+    "resumen": "En la reunión de seguridad se pidió especial atención a dos delitos que preocupan en Irapuato: la extorsión y los homicidios dolosos"
   },
   {
     "prioridad": 2,
-    "titulo": "Operativo Barrios en Irapuato reporta un lesionado por arma de fuego en evento no registrado en Temascatio",
-    "fecha": "10/12/2026 19:36",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/10/operativo-barrios-en-irapuato-reporta-un-lesionado-por-arma-de-fuego-en-evento-no-registrado-en-temascatio-173664.html",
-    "resumen": "La secretaria de Seguridad Ciudadana de Irapuato informó del incidente del 8 de diciembre y pidió a los organizadores registrar sus actividades"
+    "titulo": "Pablo, el pequeño mono araña que nació en el ZooIra para alegrar el lugar",
+    "fecha": "11/12/2026 10:38",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/pablo-el-pequeno-mono-arana-que-nacio-en-el-zooira-para-alegrar-el-lugar/",
+    "resumen": "Irapuato, Guanajuato.- La llegada de Pablo, un pequeño mono araña, marca un nuevo capítulo para ZooIra. Su nacimiento representa no solo la incorporación de un nuevo habitante, sino también el resultado del cuidado, la paciencia y la dedicación de quienes trabajan en la conservación de las especies. El zoológico compartió la noticia de su nacimiento …"
   }
 ]
