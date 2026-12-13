@@ -11,7 +11,7 @@
     "prioridad": 0,
     "titulo": "Violencia en Pénjamo deja un hombre sin vida y otro lesionado tras ataque",
     "fecha": "12/12/2026 12:33",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/violencia-en-penjamo-deja-un-hombre-sin-vida-y-otro-lesionado-tras-ataque/",
     "resumen": "Pénjamo, Guanajuato.- Un ataque armado registrado sobre la prolongación de la calle 20 de Noviembre, en la salida hacia Tierras Negras, dejó como saldo una persona sin vida y otra más lesionada. De acuerdo con el reporte de atención a personas lesionadas por proyectil de arma, elementos de emergencia acudieron al lugar, donde localizaron a …"
   },
@@ -35,9 +35,65 @@
     "prioridad": 0,
     "titulo": "“Penjamense” de 19 años iba por oferta laboral; lo quería reclutar el narco",
     "fecha": "12/12/2026 13:35",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/penjamense-de-19-anos-iba-por-oferta-laboral-lo-queria-reclutar-el-narco/",
     "resumen": "Irapuato, Guanajuato.- Un joven “originario de Pénjamo” de 19 años que fue reportado como desaparecido, tras viajar a Querétaro por una oferta de trabajo, fue localizado, según el reporte del colectivo Hasta Encontrarte. El muchacho al parecer iba recibir 4 mil pesos semanales de pago, pero era un reclutamiento del Crimen Organizado. El joven del …"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Huanímaro celebra 149 años de municipalización con desfile y Festival de la Identidad",
+    "fecha": "13/12/2026 05:55",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/huanimaro-celebra-149-anos-de-municipalizacion-con-desfile-y-festival-de-la-identidad-33578887",
+    "resumen": "Más de 2 mil 500 participantes recorrieron las calles de la cabecera municipal como parte de la conmemoración del 12 de diciembre de 1877; la jornada incluyó música, gastronomía tradicional y la participación de instituciones educativas, comerciantes y representantes de otros municipios"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Muere motociclista tras derrapar en La Ganadera, Irapuato",
+    "fecha": "13/12/2026 10:55",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/13/muere-motociclista-tras-derrapar-en-la-ganadera-irapuato-173818.html",
+    "resumen": "Un reporte al 911 alertó sobre el accidente en Irapuato, donde presuntamente un motociclista derrapó y cayó de la unidad en  la calle Mariano J. García"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato busca impulsar un viaducto elevado para el tren de pasajeros",
+    "fecha": "13/12/2026 10:32",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/irapuato-busca-impulsar-un-viaducto-elevado-para-el-tren-de-pasajeros/",
+    "resumen": "Irapuato, Guanajuato.- Representantes de colegios de profesionistas, cámaras empresariales, especialistas y autoridades municipales de Irapuato coincidieron en promover ante la Federación un viaducto elevado para el tren de pasajeros Querétaro–Irapuato–Guadalajara. La propuesta busca aprovechar el proyecto ferroviario y atender preocupaciones sobre la movilidad, la seguridad y la conectividad de la ciudad. El planteamiento se presentó …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato se prepara para el futuro del agua: apuesta por reutilización, monitoreo y nuevas fuentes de abastecimiento hacia 2050",
+    "fecha": "13/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-apuesta-por-reutilizar-agua-y-vigilar-pozos-para-garantizar-el-abasto-hacia-2050-33564424",
+    "resumen": "Lorena Alfaro reconoce que la ciudad enfrenta estrés hídrico, aunque actualmente no tiene problemas de desabasto generalizado; la estrategia contempla ampliar la Línea Morada, vigilar la extracción de los pozos y concretar proyectos de agua superficial"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Que el aumento no se lo coman los impuestos: Coparmex propone beneficios fiscales",
+    "fecha": "13/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/que-el-aumento-no-se-lo-coman-los-impuestos-coparmex-propone-beneficios-fiscales-33565990",
+    "resumen": "Fernando González López, presidente de Coparmex Irapuato-Salamanca, respaldó el incremento de 10.5% al salario mínimo para 2027, pero advirtió que también crecerán los costos de seguridad social para las empresas; plantea incentivos fiscales para patrones y empleados"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Una explosión cambió su historia: así era el Santuario de Guadalupe del Centro de Irapuato",
+    "fecha": "13/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/una-explosion-cambio-su-historia-asi-era-el-santuario-de-guadalupe-del-centro-de-irapuato-33570799",
+    "resumen": "Aunque es un inmueble antiguo, de todos los templos es uno de los más “nuevos”"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Las policías municipales (no todas); ese viejo lastre",
+    "fecha": "13/12/2026 00:25",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/opinion/2026/dec/13/las-policias-municipales-no-todas-ese-viejo-lastre-173814.html",
+    "resumen": "Se acaban de cumplir dos años del lanzamiento de la estrategia CONFÍA que mañana tendrá su versión 3.0 en un evento en Irapuato, pero tal parece que los avances"
   },
   {
     "prioridad": 2,
@@ -102,45 +158,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/12/nace-pablito-el-mono-arana-en-zoologico-de-irapuato-173779.html",
     "resumen": "Los monos araña están en peligro de extinción, por lo que Pablito y Tommy son dos ejemplares muy importantes para su conservación"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Don Juan, el ‘héroe’ que dio su vida para apagar un incendio en Irapuato",
-    "fecha": "12/12/2026 12:22",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/don-juan-el-heroe-que-dio-su-vida-para-apagar-un-incendio-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Una persona perdió la vida luego de quedar atrapada entre las llamas cuando intentaba sofocar un incendio de pastizal en las inmediaciones de la comunidad de Arandas, Irapuato. Habitantes identificaron a la víctima como don Juan, un hombre de “buena voluntad y servicial” que, según testimonios, laboraba en el lugar. El siniestro fue …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Pese a brote de enfermedad manos, pies y bocas, en primaria de Irapuato se niegan a suspender clases",
-    "fecha": "12/12/2026 11:53",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/12/pese-a-brote-de-enfermedad-manos-pies-y-bocas-en-primaria-de-irapuato-se-niegan-a-suspender-clases-173778.html",
-    "resumen": "Los padres de familia de la primaria 1 de Mayo de Irapuato acusaron el incumplimiento de los protocolos contra la enfermedad manos, pies y bocas"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Torneo del Pavo profesional inicia el 17 de diciembre en Irapuato",
-    "fecha": "12/12/2026 10:24",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/deportes/torneo-del-pavo-profesional-inicia-el-17-de-diciembre-en-irapuato-33568220",
-    "resumen": "Mientras se sigue celebrando el torneo amateur con atractivos duelos en todas las categorías"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato: el PAN gana en los tribunales, ¿pero pierde entre su militancia?",
-    "fecha": "12/12/2026 08:49",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/irapuato-el-pan-gana-en-los-tribunales-pero-pierde-entre-su-militancia/",
-    "resumen": "Opinión editorial: lo ocurrido en Irapuato podría reflejar tensiones internas en los nueve municipios donde el PAN realizó designaciones rumbo a 2027."
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Entre mañanitas, promesas y agradecimientos, Irapuato celebra a la Virgen de Guadalupe en su día",
-    "fecha": "12/12/2026 08:19",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/entre-mananitas-promesas-y-agradecimientos-irapuato-celebra-a-la-virgen-de-guadalupe-en-su-dia-33565235",
-    "resumen": "Desde las primeras horas de este 12 de diciembre, creyentes acudieron a la Parroquia de Nuestra Señora de Guadalupe del Puente para rendir homenaje a la Morenita del Tepeyac. Para muchos, llegar hasta sus puertas significa agradecer por la vida, pedir por la familia o cumplir una promesa que nació en algún momento de dificultad"
   }
 ]
