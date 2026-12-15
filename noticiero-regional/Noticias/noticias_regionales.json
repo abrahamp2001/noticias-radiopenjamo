@@ -1,6 +1,30 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Accidente termina con dos muertos, dos heridos y caos vial  en la carretera 1110, Pénjamo",
+    "fecha": "15/12/2026 14:20",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/15/accidente-termina-con-dos-muertos-dos-heridos-y-caos-vial-en-la-carretera-1110-penjamo-173993.html",
+    "resumen": "Informes señalan que tres de las víctimas del accidente registrado a la altura de Chiripitzeo, Pénjamo, son originarios del municipio de Irapuato"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Atacan a policía de Pénjamo dentro de su casa; queda grave",
+    "fecha": "15/12/2026 11:18",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/15/atacan-a-policia-de-penjamo-dentro-de-su-casa-queda-grave-173978.html",
+    "resumen": "El policía de Pénjamo fue trasladado a un hospital con heridas de gravedad, su muerte fue difundida en medios, pero autoridades la desmintieron"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "‘Sicarios’ balean a policía de Pénjamo en su domicilio; está grave",
+    "fecha": "15/12/2026 11:17",
+    "fuente": "Notus página 2",
+    "url": "https://notus.com.mx/sicarios-balean-a-policia-de-penjamo-en-su-domicilio-esta-grave/",
+    "resumen": "Pénjamo, Guanajuato.- Presuntos sicarios arribaron a la calle Tanhuato de la colonia Cruz Verde, donde se ubica el domicilio de un policía municipal identificado como Ulises Rodrigo Baltazar en Pénjamo y lo agredieron a balazos. El elemento se encontraba al parecer en su día de descanso y tras los disparos, fue trasladado a un hospital …"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Morena lo elige como coordinador en Abasolo, pero Job Gallardo dice que no quiere reelegirse",
     "fecha": "15/12/2026 01:00",
     "fuente": "El Sol de Irapuato",
@@ -9,19 +33,27 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Balacera en Corral de Piedra termina con dos personas lesionadas en Pénjamo",
-    "fecha": "14/12/2026 14:59",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/14/balacera-en-corral-de-piedra-termina-con-dos-personas-lesionadas-en-penjamo-173907.html",
-    "resumen": "Elementos de seguridad acudieron al lugar del ataque armado en Pénjamo, donde encontraron a dos heridos, quienes fueron enviados a un hospital"
+    "titulo": "Trey, esposo de Cris, visita Guanajuato y convive con la familia de la creadora abasolense",
+    "fecha": "15/12/2026 15:03",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/trey-esposo-de-cris-visita-guanajuato-y-convive-con-la-familia-de-la-creadora-abasolense/",
+    "resumen": "Abasolo, Guanajuato.- Trey, esposo de la creadora de contenido Cris, se encuentra de visita en Guanajuato, donde aprovecha su estancia para convivir con la familia de su esposa, originaria de la comunidad de Nombre de Dios, en Abasolo. El estadounidense llegó a México para pasar unos días con sus familiares políticos. Durante su estancia ya …"
   },
   {
     "prioridad": 0,
-    "titulo": "Pénjamo refuerza vigilancia en comercios y bancos ante llamadas de extorsión",
-    "fecha": "14/12/2026 10:17",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/penjamo-refuerza-vigilancia-en-comercios-y-bancos-ante-llamadas-de-extorsion-33598184",
-    "resumen": "El director de Seguridad Pública, Rodolfo Cruz Nicolás, informó que se incrementó la presencia de elementos en el primer cuadro de la ciudad y en las principales zonas comerciales. También anunció vigilancia en instituciones bancarias y acompañamiento gratuito para quienes necesiten retirar o trasladar dinero"
+    "titulo": "Tras ataque a militares, balean a ministerial en Irapuato",
+    "fecha": "15/12/2026 14:56",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/tras-ataque-a-militares-balean-a-ministerial-en-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Elementos de la Fiscalía de Guanajuato fueron atacados a balazos en la comunidad de Santa Elena de la Cruz, uno de ellos resulto lesionado. Según los primeros reportes, realizaban diligencias de investigación cuando hombres armados presuntamente los sorprendieron. El hecho se ocurrió a un costado de la carretera federal Abasolo-Irapuato, cerca del campo …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Inicia construcción de pavimento hidráulico en calles de la comunidad de El Varal",
+    "fecha": "15/12/2026 12:10",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/15/inicia-construccion-de-pavimento-hidraulico-en-calles-de-la-comunidad-de-el-varal-173981.html",
+    "resumen": "Esta obra se realiza entre el gobierno de Abasolo junto con el Gobierno del Estado de Guanajuato para beneficiar a la población"
   },
   {
     "prioridad": 0,
@@ -32,131 +64,99 @@
     "resumen": "La presidenta municipal de Pénjamo consideró que el trabajo debe imponerse a la “grilla política” y llamó a quienes aspiran a gobernar o buscan reelegirse a dar muestras de altura"
   },
   {
-    "prioridad": 0,
-    "titulo": "Morena define a sus primeros 12 “candidatos” a municipios de Guanajuato",
-    "fecha": "14/12/2026 11:14",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/morena-define-a-sus-primeros-12-candidatos-a-municipios-de-guanajuato/",
-    "resumen": "Guanajuato, Gto.- La alcaldesa de Pénjamo, junto a los alcaldes en funciones de Abasolo y Celaya podrían repetir para buscar la reelección en 2027. En total Morena definió a sus primeros 12 “candidatos” a municipios en Guanajuato. La Comisión Nacional de Elecciones de Morena dio a conocer los primeros 12 registros aprobados para las coordinaciones …"
-  },
-  {
     "prioridad": 1,
-    "titulo": "Huanímaro celebra 149 años de municipalización con desfile y Festival de la Identidad",
-    "fecha": "14/12/2026 16:32",
+    "titulo": "Manuel Doblado presenta proyectos hidráulicos a Conagua para atender necesidades de agua",
+    "fecha": "15/12/2026 16:17",
     "fuente": "Notus",
-    "url": "https://notus.com.mx/huanimaro-celebra-149-anos-de-municipalizacion-con-desfile-y-festival-de-la-identidad/",
-    "resumen": "Huanímaro, Guanajuato.- Con la participación de cientos de familias y decenas de contingentes, Huanímaro celebró el 149 aniversario de su municipalización con un desfile conmemorativo por las principales calles de la cabecera municipal, que concluyó en el Jardín Principal. El recorrido comenzó a las 11:00 de la mañana y reunió a agrupaciones culturales, instituciones educativas, …"
+    "url": "https://notus.com.mx/manuel-doblado-presenta-proyectos-hidraulicos-a-conagua-para-atender-necesidades-de-agua/",
+    "resumen": "Manuel Doblado, Guanajuato.- El municipio de Manuel Doblado presentó ante la Comisión Nacional del Agua (Conagua) los avances y proyectos que contempla para atender sus necesidades hídricas, durante una reunión entre el alcalde Gustavo Adolfo Alfaro Reyes y el director local del organismo en Guanajuato, Jhonatan Jardines Fraire. En el encuentro se expuso el trabajo …"
   },
   {
     "prioridad": 1,
-    "titulo": "Cuerámaro: “atascado de motocicletas”",
-    "fecha": "14/12/2026 14:52",
+    "titulo": "Accidente en moto termina con dos jóvenes lesionados en la carretera Huanímaro-Valle de Santiago",
+    "fecha": "15/12/2026 14:49",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/15/accidente-en-moto-termina-con-dos-jovenes-lesionados-en-la-carretera-huanimaro-valle-de-santiago-173997.html",
+    "resumen": "Tras ser auxiliados por paramédicos, los dos heridos en Huanímaro fueron trasladados a un hospital para recibir atención médica"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "El 90% de delitos carreteros en Guanajuato, son en tramos federales",
+    "fecha": "15/12/2026 16:45",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/el-90-de-delitos-carreteros-en-guanajuato-son-en-tramos-federales/",
+    "resumen": "Irapuato, Guanajuato.- Las carreteras federales concentran nueve de cada diez delitos en Guanajuato, así lo afirmó Mauro González Martínez, secretario de Seguridad y Paz del estado de Guanajuato. Mauro, explico que Guanajuato cuenta con mas de 4 mil kilómetros de carreteras, y que representa un reto para las autoridades estatales mantener la vigilancia y detectar …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Llega la navidad a los semáforos del centro de Irapuato",
+    "fecha": "15/12/2026 15:33",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/llega-la-navidad-a-los-semaforos-del-centro-de-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Quien cruce estos días el centro de Irapuato tendrá que esperar el paso frente a un angelito rojo o avanzar con un regalo verde. Los semáforos del primer cuadro de la ciudad cambiaron sus luces por figuras navideñas. Siluetas de galletas de jengibre, copos de nieve, estrellas, esferas, angelitos y cajas de regalo …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Carlos Aguilar León, ‘El Seras’: antes de ser influencer accidente le había quitado su pierna y casi su vida",
+    "fecha": "15/12/2026 14:25",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/15/carlos-aguilar-leon-el-seras-antes-de-ser-influencer-accidente-le-habia-quitado-su-pierna-y-casi-su-vida-173994.html",
+    "resumen": "Carlos Aguilar \"El Seras\", influencer de Irapuato perdió la vida pero detrás quedó su historia de superación tras una tragedia que marcó su vida"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Confirman antecedentes delictivos del influencer ‘El Seras’",
+    "fecha": "15/12/2026 12:43",
     "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/cueramaro-atascado-de-motocicletas/",
-    "resumen": "Cuerámaro, Guanajuato.- Cuerámaro podría decirse que se encuentra atascado de motocicletas”. Ciudadanos reportaron que motociclistas circulan por el municipio sin control, y la mayoría lo hace sin casco. En el municipio otro de los problemas relacionados con las motocicletas y los motociclistas, es que es la “gran cantidad de estos vehículos de motor” al parecer …"
-  },
-  {
-    "prioridad": 1,
-    "titulo": "Banda de Huanímaro sufre aparatoso choque en Michocán",
-    "fecha": "14/12/2026 13:42",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/14/banda-de-huanimaro-sufre-aparatoso-choque-en-michocan-173900.html",
-    "resumen": "La Banda Rivera de Salvador Martínez de Huanímaro informó que no hay personas lesionadas y todo quedó en pérdidas materiales"
-  },
-  {
-    "prioridad": 1,
-    "titulo": "Manuel Doblado arranca obras en caminos rurales de El Huizache y San Antonio de la Presa",
-    "fecha": "14/12/2026 13:25",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/manuel-doblado-arranca-obras-en-caminos-rurales-de-el-huizache-y-san-antonio-de-la-presa/",
-    "resumen": "Manuel Doblado, Guanajuato.- El municipio de Manuel Doblado inició obras en dos caminos rurales de las comunidades El Huizache de Serranos y San Antonio de la Presa, con una inversión conjunta de más de 11 millones de pesos. Los trabajos contemplan pavimentación en ambas localidades, como parte de los proyectos encabezados por el presidente municipal, …"
-  },
-  {
-    "prioridad": 1,
-    "titulo": "Banda La Rivera de Huanímaro se accidenta rumbo a Michoacán",
-    "fecha": "14/12/2026 11:35",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/banda-la-rivera-de-huanimaro-se-accidenta-rumbo-a-michoacan/",
-    "resumen": "Huanímaro, Guanajuato.- La banda huanimarense La Rivera de Salvador Mtz. sufrió un accidente mientras se dirigía a un evento en Michoacán. Según la agrupación originaria de la comunidad Joroches, ninguno de los integrantes requirió atención hospitalaria y únicamente se registraron daños materiales, sobre todo en la parte frontal del camión que abordaban. De acuerdo con …"
+    "url": "https://notus.com.mx/confirman-antecedentes-delictivos-del-influencer-el-seras/",
+    "resumen": "Irapuato, Guanajuato.- El creador de contenido conocido como “El Seras” quien fue asesinado en Irapuato, contaba con antecedentes delictivos, confirmo Mauro González Martínez, secretario de Seguridad y Paz de Guanajuato. El funcionario señaló que esta información forma parte de los datos que se tienen sobre la víctima, sin embargo, aclaró que todavía no es posible …"
   },
   {
     "prioridad": 2,
-    "titulo": "Irapuato registra un accidente vial cada cinco horas; noviembre dejó 9 fallecidos y 109 lesionados",
-    "fecha": "15/12/2026 01:00",
+    "titulo": "Agente ministerial sale herido tras ataque en Santa Elena, Irapuato",
+    "fecha": "15/12/2026 11:50",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/15/agente-ministerial-sale-herido-tras-ataque-en-santa-elena-irapuato-173979.html",
+    "resumen": "Se presume que el agente salió herido durante los trabajos en la comunidad de Santa Elena en Irapuato por un ataque ocurrido el viernes"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Unión Irapuato y Perros del Necaxa disputan la final Máster 40 en Irapuato",
+    "fecha": "15/12/2026 10:47",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-registra-un-accidente-vial-cada-cinco-horas-noviembre-dejo-9-fallecidos-y-109-lesionados-33598816",
-    "resumen": "El Observatorio Ciudadano reportó 142 percances durante noviembre, un incremento de 11% respecto al mismo mes de 2025; la noche concentró el 35% de los casos y el sábado fue el día con más registros"
+    "url": "https://oem.com.mx/elsoldeirapuato/deportes/union-irapuato-y-perros-del-necaxa-disputan-la-final-master-40-en-irapuato-33614406",
+    "resumen": "Las dos mejores escuadras del torneo se encuentran listas para encarar el partido definitivo"
   },
   {
     "prioridad": 2,
-    "titulo": "Guanajuato presenta en Irapuato sus prioridades de seguridad para 2027",
-    "fecha": "14/12/2026 23:18",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/guanajuato-presenta-prioridades-seguridad-2027-irapuato/",
-    "resumen": "Irapuato, Guanajuato.— La gobernadora Libia Dennise García Muñoz Ledo presentó el 14 de diciembre las prioridades de la estrategia de seguridad CONFÍA para 2027. Según el Gobierno del Estado, la…"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Automovilistas piden rehabilitar la avenida Valle de Santiago en Salamanca por enormes baches",
-    "fecha": "14/12/2026 22:57",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/salamanca/2026/dec/14/automovilistas-piden-rehabilitar-la-avenida-valle-de-santiago-en-salamanca-por-enormes-baches-173963.html",
-    "resumen": "El tramo del libramiento Irapuato-Celaya a la carretera a Valle de Santiago en Salamanca presenta \"cráteres\" que se ocultan con la lluvia"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Cinema Tlacuache impulsa la producción de cortometrajes y el talento cinematográfico en Irapuato",
-    "fecha": "14/12/2026 22:11",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/14/cinema-tlacuache-impulsa-la-produccion-de-cortometrajes-y-el-talento-cinematografico-en-irapuato-173960.html",
-    "resumen": "Cinema Tlacuache reúne a cerca de 15 personas en Irapuato para aprender a producir cortometrajes y contar historias locales"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato suma 142 accidentes de tránsito y nueve muertes durante noviembre de 2026",
-    "fecha": "14/12/2026 20:38",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/14/irapuato-suma-142-accidentes-de-transito-y-nueve-muertes-durante-noviembre-de-2026-173945.html",
-    "resumen": "Los accidentes en Irapuato aumentaron 11% durante noviembre de 2026, con 142 percances, 109 personas lesionadas y nueve fallecimientos"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Designaciones de Morena en Irapuato y Salamanca provocan desacuerdos entre diputados de Guanajuato",
-    "fecha": "14/12/2026 18:54",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/14/designaciones-de-morena-en-irapuato-y-salamanca-provocan-desacuerdos-entre-diputados-de-guanajuato-173931.html",
-    "resumen": "Las designaciones de coordinadores municipales en Guanajuato provocaron diferencias entre diputados de Morena, quienes cuestionaron los nombramientos"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Carlos Aguilar, influencer asesinado en Irapuato, tenía antecedentes penales, ¿qué dice la FGE de su caso?",
-    "fecha": "14/12/2026 18:36",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/14/carlos-aguilar-influencer-asesinado-en-irapuato-tenia-antecedentes-penales-que-dice-la-fge-de-su-caso-173929.html",
-    "resumen": "La Fiscalía de Guanajuato reportó avances en la investigación del Influencer asesinado en Irapuato durante una transmisión en vivo"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Perdió una pierna, pero nunca dejó de amar el fútbol: así recuerdan a El Seras en Irapuato",
-    "fecha": "14/12/2026 17:14",
+    "titulo": "¿Vas a emprender en Irapuato? Estos errores fiscales pueden afectar tu negocio",
+    "fecha": "15/12/2026 10:36",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/familia-de-carlos-aguilar-leon-recuerda-su-pasion-por-el-futbol-33604497",
-    "resumen": "Los hermanos de Carlos Aguilar León recordaron su trayectoria deportiva, su alegría y la manera en que enfrentó las dificultades; durante su despedida, pidieron justicia por el asesinato del creador de contenido"
+    "url": "https://oem.com.mx/elsoldeirapuato/local/vas-a-emprender-en-irapuato-estos-errores-fiscales-pueden-afectar-tu-negocio-33614006",
+    "resumen": "El Colegio de Contadores Públicos de Irapuato advierte que desconocer las obligaciones fiscales, elegir un régimen inadecuado y no contemplar el pago de impuestos desde el inicio puede comprometer las ganancias y la permanencia de un emprendimiento"
   },
   {
     "prioridad": 2,
-    "titulo": "Persiste violencia en Irapuato pese a mayor despliegue de Fuerzas Armadas",
-    "fecha": "14/12/2026 16:53",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/persiste-violencia-en-irapuato-pese-a-mayor-despliegue-de-fuerzas-armadas/",
-    "resumen": "Irapuato, Guanajuato.- Irapuato es el municipio de Guanajuato donde existe el mayor despliegue operativo de las Fuerzas Armadas, además de concentrar el mayor número de atenciones relacionadas con el delito de extorsión, informó el secretario de Seguridad y Paz del estado. Mauro González Martínez secretario de Seguridad y Paz del estado de Guanajuato, explicó que …"
+    "titulo": "Salamanca: Baches ponen en riesgo seguridad vial en la avenida Valle de Santiago; usuarios urgen rehabilitación",
+    "fecha": "15/12/2026 10:15",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/salamanca/2026/dec/15/salamanca-baches-ponen-en-riesgo-seguridad-vial-en-la-avenida-valle-de-santiago-usuarios-urgen-rehabilitacion-173975.html",
+    "resumen": "Habitantes de Salamanca piden obras de bacheo en la vialidad que va desde el libramiento Irapuato-Celaya hasta la conexión con la carretera a Valle de Santiago"
   },
   {
     "prioridad": 2,
-    "titulo": "Entregan mil 9 apoyos a familias de 55 comunidades rurales de Irapuato",
-    "fecha": "14/12/2026 16:24",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/entregan-mil-9-apoyos-a-familias-de-55-comunidades-rurales-de-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Más de mil familias de 55 comunidades rurales de Irapuato recibieron herramientas para facilitar sus actividades domésticas y productivas, mediante el programa Familia Productiva 2026, que contempló una inversión conjunta de aproximadamente 5 millones 963 mil pesos. La entrega incluyó mil 9 activos distribuidos de la siguiente manera: 309 molinos de nixtamal, 400 …"
+    "titulo": "De las autopartes a los robots: Marabis ve nuevas oportunidades para la industria de Guanajuato",
+    "fecha": "15/12/2026 10:09",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/de-las-autopartes-a-los-robots-marabis-ve-nuevas-oportunidades-para-la-industria-de-guanajuato-33613595",
+    "resumen": "David Pascual Alemany, presidente de Grupo Marabis, dijo que se mantienen negociaciones para atraer nuevos proyectos industriales a Irapuato y la región en 2027"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Preparar ponche para una posada: ¿cuánto cuesta servir a 15 o 30 personas en Irapuato?",
+    "fecha": "15/12/2026 07:23",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/preparar-ponche-para-una-posada-cuanto-cuesta-servir-a-15-o-30-personas-en-irapuato-33609948",
+    "resumen": "El gasto depende de la cantidad que se prepare y de las tazas que se sirvan; comerciantes del Mercado Hidalgo estima que para diez personas se necesitan al menos 150 pesos"
   }
 ]
