@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Morena lo elige como coordinador en Abasolo, pero Job Gallardo dice que no quiere reelegirse",
+    "fecha": "15/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/morena-lo-elige-como-coordinador-en-abasolo-pero-job-gallardo-dice-que-no-quiere-reelegirse-33598886",
+    "resumen": "El presidente municipal de Abasolo aseguró que podría rechazar una eventual candidatura de Morena"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Balacera en Corral de Piedra termina con dos personas lesionadas en Pénjamo",
     "fecha": "14/12/2026 14:59",
     "fuente": "Periódico Correo",
@@ -14,6 +22,14 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/penjamo-refuerza-vigilancia-en-comercios-y-bancos-ante-llamadas-de-extorsion-33598184",
     "resumen": "El director de Seguridad Pública, Rodolfo Cruz Nicolás, informó que se incrementó la presencia de elementos en el primer cuadro de la ciudad y en las principales zonas comerciales. También anunció vigilancia en instituciones bancarias y acompañamiento gratuito para quienes necesiten retirar o trasladar dinero"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "“En donde el pueblo decida, ahí voy a estar”: Yozajamby Molina rumbo a 2027",
+    "fecha": "15/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/en-donde-el-pueblo-decida-ahi-voy-a-estar-yozajamby-molina-rumbo-a-2027-33599841",
+    "resumen": "La presidenta municipal de Pénjamo consideró que el trabajo debe imponerse a la “grilla política” y llamó a quienes aspiran a gobernar o buscan reelegirse a dar muestras de altura"
   },
   {
     "prioridad": 0,
@@ -51,7 +67,7 @@
     "prioridad": 1,
     "titulo": "Manuel Doblado arranca obras en caminos rurales de El Huizache y San Antonio de la Presa",
     "fecha": "14/12/2026 13:25",
-    "fuente": "Notus página 2",
+    "fuente": "Notus página 3",
     "url": "https://notus.com.mx/manuel-doblado-arranca-obras-en-caminos-rurales-de-el-huizache-y-san-antonio-de-la-presa/",
     "resumen": "Manuel Doblado, Guanajuato.- El municipio de Manuel Doblado inició obras en dos caminos rurales de las comunidades El Huizache de Serranos y San Antonio de la Presa, con una inversión conjunta de más de 11 millones de pesos. Los trabajos contemplan pavimentación en ambas localidades, como parte de los proyectos encabezados por el presidente municipal, …"
   },
@@ -62,6 +78,14 @@
     "fuente": "Notus página 3",
     "url": "https://notus.com.mx/banda-la-rivera-de-huanimaro-se-accidenta-rumbo-a-michoacan/",
     "resumen": "Huanímaro, Guanajuato.- La banda huanimarense La Rivera de Salvador Mtz. sufrió un accidente mientras se dirigía a un evento en Michoacán. Según la agrupación originaria de la comunidad Joroches, ninguno de los integrantes requirió atención hospitalaria y únicamente se registraron daños materiales, sobre todo en la parte frontal del camión que abordaban. De acuerdo con …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato registra un accidente vial cada cinco horas; noviembre dejó 9 fallecidos y 109 lesionados",
+    "fecha": "15/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-registra-un-accidente-vial-cada-cinco-horas-noviembre-dejo-9-fallecidos-y-109-lesionados-33598816",
+    "resumen": "El Observatorio Ciudadano reportó 142 percances durante noviembre, un incremento de 11% respecto al mismo mes de 2025; la noche concentró el 35% de los casos y el sábado fue el día con más registros"
   },
   {
     "prioridad": 2,
@@ -134,29 +158,5 @@
     "fuente": "Notus",
     "url": "https://notus.com.mx/entregan-mil-9-apoyos-a-familias-de-55-comunidades-rurales-de-irapuato/",
     "resumen": "Irapuato, Guanajuato.- Más de mil familias de 55 comunidades rurales de Irapuato recibieron herramientas para facilitar sus actividades domésticas y productivas, mediante el programa Familia Productiva 2026, que contempló una inversión conjunta de aproximadamente 5 millones 963 mil pesos. La entrega incluyó mil 9 activos distribuidos de la siguiente manera: 309 molinos de nixtamal, 400 …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Volcadura en la carretera Silao-Irapuato ocasiona caos vial y daños materiales",
-    "fecha": "14/12/2026 15:17",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/14/volcadura-en-la-carretera-silao-irapuato-ocasiona-caos-vial-y-danos-materiales-173909.html",
-    "resumen": "Un vehículo de carga terminó invadiendo dos de los carriles tras volcarse en la carretera federal, a la altura de la comunidad del Espejo, en Silao"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "El día que Andrés Gudiño silenció el estadio Sergio León Chávez",
-    "fecha": "14/12/2026 15:08",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/deportes/andres-gudino-brilla-y-elimina-al-irapuato-con-cruz-azul-hidalgo-33601883",
-    "resumen": "Con grandes actuaciones contribuyó para eliminar al líder de la Liga Premier, el Irapuato, en 2019"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Sin andar pintando bardas y sin hacer “ruido”: Irma Leticia por Irapuato",
-    "fecha": "14/12/2026 14:34",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/sin-andar-pintando-bardas-y-sin-hacer-ruido-irma-leticia-por-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Irma Leticia González Sánchez volverá a ser la “carta de Morena” en Irapuato, esto fue sin andar pintando bardas y sin hacer “ruido”.  La Comisión Nacional de Elecciones del partido MORENA aprobó su registro como coordinadora municipal de los Comités de Defensa de la Transformación y la Soberanía Nacional, figura con la que …"
   }
 ]
