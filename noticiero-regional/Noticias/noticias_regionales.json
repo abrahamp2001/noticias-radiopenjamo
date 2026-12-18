@@ -1,6 +1,22 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Entrega DIF Estatal camioneta y equipamiento para fortalecer la atención a las familias de Pénjamo",
+    "fecha": "18/12/2026 00:11",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/entrega-dif-estatal-camioneta-y-equipamiento-para-fortalecer-la-atencion-a-las-familias-de-penjamo/",
+    "resumen": "La jornada incluyó 500 cobijas, 340 juguetes, 290 libros, 224 lentes graduados y una camioneta para fortalecer la atención del DIF Pénjamo."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "El “poste volador” de Abasolo cumple un año; pone en riesgo a vecinos",
+    "fecha": "17/12/2026 23:19",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/17/el-poste-volador-de-abasolo-cumple-un-ano-pone-en-riesgo-a-vecinos-174257.html",
+    "resumen": "Desde hace más de un año el \"poste volador\" está suspendido por los aires en Abasolo y las autoridades no lo han retirado pese a ser una amenaza"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Buscan a Bryan de 14 años; desapareció con su bicicleta en Pénjamo",
     "fecha": "17/12/2026 17:16",
     "fuente": "Notus",
@@ -49,30 +65,6 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Estudiante del Conalep de La Piedad muere tras accidentarse en puente de Pénjamo",
-    "fecha": "16/12/2026 20:55",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/16/estudiante-del-conalep-de-la-piedad-muere-tras-accidentarse-en-puente-de-penjamo-174144.html",
-    "resumen": "Un estudiante del Conalep de La Piedad murió tras sufrir un accidente en motocicleta en el puente Guanajuato, en Santa Ana Pacueco"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Alcalde de Abasolo alerta por llamadas de extorsión a comerciantes",
-    "fecha": "16/12/2026 19:45",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/16/alcalde-de-abasolo-alerta-por-llamadas-de-extorsion-a-comerciantes-174130.html",
-    "resumen": "El alcalde de Abasolo, Job Gallardo, alertó sobre presuntos intentos de extorsión telefónica contra comerciantes del municipio"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Dos adultos mayores se pelearon a bastonazos en plaza pública de Pénjamo | Video",
-    "fecha": "16/12/2026 18:48",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/16/dos-adultos-mayores-se-pelearon-a-bastonazos-en-plaza-publica-de-penjamo-video-174120.html",
-    "resumen": "Un video difundido en redes muestra a los rijosos golpeándose entre los puestos de Pénjamo; uno usó una vara y fue sometido por el otro"
-  },
-  {
-    "prioridad": 0,
     "titulo": "“Mátalo”: difunden video de ‘sicarios’ durante ataque a penjamenses",
     "fecha": "17/12/2026 12:06",
     "fuente": "Notus página 3",
@@ -105,11 +97,35 @@
   },
   {
     "prioridad": 1,
-    "titulo": "¿Cómo apoyarán a los productores de agave en Manuel Doblado?",
-    "fecha": "16/12/2026 19:21",
+    "titulo": "Joven motociclista muere tras impactarse contra un automóvil en la carretera Purísima del Rincón-Manuel Doblado",
+    "fecha": "17/12/2026 19:20",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/16/como-apoyaran-a-los-productores-de-agave-en-manuel-doblado-174125.html",
-    "resumen": "El gobierno de Manuel Doblado busca mejorar el precio del agave en Manuel Doblado, pues los productores reciben hasta un peso por kilo"
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/17/joven-motociclista-muere-tras-impactarse-contra-un-automovil-en-la-carretera-purisima-del-rincon-manuel-doblado-174226.html",
+    "resumen": "El accidente ocurrió cerca de las dos de la tarde cuando un automóvil  giró a la izquierda; la motocicleta circulaba a exceso de velocidad y no pudo frenar"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato invertirá 47 millones de pesos en la avenida La Virgen tras cinco años de gestiones",
+    "fecha": "17/12/2026 23:02",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/17/irapuato-invertira-47-millones-de-pesos-en-la-avenida-la-virgen-tras-cinco-anos-de-gestiones-174254.html",
+    "resumen": "La obra abarcará mil 360 metros lineales desde el puente de la carretera hasta la calzada de las Arboledas, en el Comunal Emiliano Zapata, Irapuato"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Lorena Alfaro lanza mensaje rumbo a 2027 y Morena acusa uso electoral de obra",
+    "fecha": "17/12/2026 21:56",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/17/lorena-alfaro-lanza-mensaje-rumbo-a-2027-y-morena-acusa-uso-electoral-de-obra-174245.html",
+    "resumen": "En Irapuato, Guanajuato, la alcaldesa llamó a distinguir entre servidores públicos y políticos de ocasión; Morena analiza denunciar el acto ante el IEEG"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¿Ya conoces a Pablito el \"Punch mexicano\" del Zoológico de Irapuato? ¿Por qué los comparan?",
+    "fecha": "17/12/2026 19:35",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/viral/2026/dec/17/ya-conoces-a-pablito-el-punch-mexicano-del-zoologico-de-irapuato-por-que-los-comparan-174229.html",
+    "resumen": "El mono araña de apenas un mes de edad ha sido nombrado el Punch mexicano por aferrarse a un peluche como lo hacía el macaco japonés"
   },
   {
     "prioridad": 2,
@@ -142,21 +158,5 @@
     "fuente": "Notus",
     "url": "https://notus.com.mx/baja-el-precio-del-jitomate-en-irapuato/",
     "resumen": "Irapuato, Guanajuato.- Después de alcanzar precios de hasta los 100 pesos el kilogramo, el jitomate empezó a bajar de precio en Irapuato. Comerciantes de la Nave Porfiriana aseguran que actualmente el precio ya ronda entre los 50 y 60 pesos por kilogramo, lo que representa un “respiro” para quienes compran esta fruta. La reducción del …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato entrega apoyos de Empleo Temporal a 327 habitantes de comunidades rurales",
-    "fecha": "17/12/2026 15:05",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/irapuato-entrega-apoyos-de-empleo-temporal-a-327-habitantes-de-comunidades-rurales/",
-    "resumen": "Irapuato, Guanajuato.- Un total de 327 habitantes de 34 comunidades rurales de Irapuato recibieron apoyos económicos del programa Empleo Temporal en la Zona Rural 2026, mediante el cual se generaron 3 mil 190 jornales para mejorar espacios públicos e infraestructura comunitaria. El programa, impulsado por el Gobierno Municipal a través de la Dirección General de …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Abren convocatoria para la Presea Vasco de Quiroga 2027",
-    "fecha": "17/12/2026 14:31",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/abren-convocatoria-para-la-presea-vasco-de-quiroga-2027/",
-    "resumen": "Irapuato, Guanajuato.- El Gobierno de Irapuato abrió la convocatoria para la Presea Vasco de Quiroga 2027, reconocimiento que busca distinguir a mujeres, hombres y asociaciones civiles cuya trayectoria y aportaciones hayan contribuido al desarrollo de la ciudad. El registro de candidaturas comenzó este 17 de diciembre y permanecerá abierto hasta el 24 de enero de …"
   }
 ]
