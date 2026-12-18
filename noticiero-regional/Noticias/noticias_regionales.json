@@ -1,6 +1,22 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Solicitan mayor vigilancia en espacio público de Santa Ana Pacueco tras registrarse una riña",
+    "fecha": "18/12/2026 16:08",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/solicitan-mayor-vigilancia-en-espacio-publico-de-santa-ana-pacueco-tras-registrarse-una-rina/",
+    "resumen": "Usuarios de la plaza de la Tumba del Perro Negro solicitan mayor vigilancia tras difundirse un video de una riña entre dos adultos mayores."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Advierten bomberos sobre incremento de incendios durante la temporada decembrina en Abasolo",
+    "fecha": "18/12/2026 16:05",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/advierten-bomberos-sobre-incremento-de-incendios-durante-la-temporada-decembrina-en-abasolo/",
+    "resumen": "Bomberos de Abasolo advierten sobre los riesgos asociados a la pirotecnia y la quema de vegetación seca durante las fiestas decembrinas."
+  },
+  {
+    "prioridad": 0,
     "titulo": "Ataque armado deja un muerto en Corral de Piedra, Pénjamo, a unos metros de la secundaria",
     "fecha": "18/12/2026 10:53",
     "fuente": "Periódico Correo",
@@ -11,7 +27,7 @@
     "prioridad": 0,
     "titulo": "Ultiman a balazos a hombre en Corral de Piedra, Pénjamo",
     "fecha": "18/12/2026 10:52",
-    "fuente": "Notus",
+    "fuente": "Notus página 3",
     "url": "https://notus.com.mx/ultiman-a-balazos-a-hombre-en-corral-de-piedra-penjamo/",
     "resumen": "Pénjamo, Guanajuato.- Un hombre fue ultimado a balazos entre las calles Lorena y Caracol, de la colonia Corral de Piedra en Pénjamo. Los presuntos agresores se dieron a la fuga tras el ataque armado esta mañana. Vecinos reportaron varias detonaciones en el lugar, por lo que la Policía Municipal acudió a la escena para verificar …"
   },
@@ -32,28 +48,12 @@
     "resumen": "Desde hace más de un año el \"poste volador\" está suspendido por los aires en Abasolo y las autoridades no lo han retirado pese a ser una amenaza"
   },
   {
-    "prioridad": 0,
-    "titulo": "Buscan a Bryan de 14 años; desapareció con su bicicleta en Pénjamo",
-    "fecha": "17/12/2026 17:16",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/buscan-a-bryan-de-14-anos-desaparecio-con-su-bicicleta-en-penjamo/",
-    "resumen": "Pénjamo, Guanajuato.- Bryan Alexander Rivera Martínez de 14 años fue visto por última vez el miércoles 16 de diciembre. Según su hermana Janeth, se encontraba en la estación del municipio con una bicicleta color verde. Al momento de su desaparición llevaba una sudadera, un pantalón y sandalias negras. El menor tiene cabello lacio y negro, …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "DIF Estatal entrega camioneta, cobijas y apoyos para familias de Pénjamo",
-    "fecha": "17/12/2026 14:56",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/dif-estatal-entrega-camioneta-cobijas-y-apoyos-para-familias-de-penjamo/",
-    "resumen": "Pénjamo, Guanajuato.- El Gobierno de Guanajuato entregó una camioneta, 500 cobijas y diversos apoyos para fortalecer la atención a personas adultas mayores, personas con discapacidad y familias en situación de vulnerabilidad en Pénjamo. La entrega se realizó a través del Sistema DIF Estatal, como parte de la estrategia Cuidar es… el fortalecimiento integral de las …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Abasolo: Héctor Cisneros asume coordinación municipal del Partido Verde",
-    "fecha": "17/12/2026 14:54",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/17/abasolo-hector-cisneros-asume-coordinacion-municipal-del-partido-verde-174197.html",
-    "resumen": "Sumado a la llegada del nuevo coordinador, el Partido Verde de Abasolo, se anunció la integración del regidor José Luis Neri Castillo al partido"
+    "prioridad": 1,
+    "titulo": "Inauguran pavimentación de la calle 17 de Septiembre en Cuerámaro",
+    "fecha": "18/12/2026 10:43",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/inauguran-pavimentacion-de-la-calle-17-de-septiembre-en-cueramaro-33658191",
+    "resumen": "La pavimentación de la calle 17 de Septiembre fue inaugurada en Cuerámaro, mientras el municipio prepara nuevas obras sin recurrir a deuda"
   },
   {
     "prioridad": 1,
@@ -65,90 +65,98 @@
   },
   {
     "prioridad": 2,
+    "titulo": "Video | Así se verán las estaciones del tren de pasajeros en Guanajuato",
+    "fecha": "18/12/2026 17:13",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/18/video-asi-se-veran-las-estaciones-del-tren-de-pasajeros-en-guanajuato-174300.html",
+    "resumen": "El tren de pasajeros en Guanajuato tendrá cinco estaciones con diseños modernos y accesibles en Apaseo el Grande, Cortazar, Celaya, Salamanca e Irapuato"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Autobús que viajaba desde Tamaulipas hacia Irapuato choca contra un tráiler y deja cinco muertos",
+    "fecha": "18/12/2026 16:36",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/18/autobus-que-viajaba-desde-tamaulipas-hacia-irapuato-choca-contra-un-trailer-y-deja-cinco-muertos-174295.html",
+    "resumen": ""
+  },
+  {
+    "prioridad": 2,
+    "titulo": "“…agentes de investigación les toman fotografías a las compañeras”",
+    "fecha": "18/12/2026 16:09",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/agentes-de-investigacion-les-toman-fotografias-a-las-companeras/",
+    "resumen": "Irapuato, Guanajuato.- “Mientras a la ciudadanía se le pide dejar su teléfono, agentes de investigación le toman fotografías a las compañeras”, así lo dijo una licenciada del Centro de Justicia para las Mujeres del Estado de Guanajuato, con sede en Irapuato. En el Centro de Justicia para las Mujeres del Estado de Guanajuato, ya no …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Inauguran Centro de Rehabilitación “Víctor González Dr. Simi”",
+    "fecha": "18/12/2026 14:57",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/inauguran-centro-de-rehabilitacion-victor-gonzalez-dr-simi/",
+    "resumen": "Irapuato, Guanajuato.- Un centro de rehabilitación para personas con discapacidad “Victor Gonzalez Dr. Simi” fue inaugurado en Irapuato. El lugar contará con atención médica, terapias físicas y ocupacionales, rehabilitación sensorial y acompañamiento psicológico y nutricional. El espacio cuenta con diferentes áreas destinadas a los procesos de rehabilitación, entre las que se encuentra un gimnasio terapéutico, …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¿Vas a entrenar en Navidad y Año Nuevo? Estas serán las fechas y horarios de las unidades deportivas de Irapuato",
+    "fecha": "18/12/2026 14:02",
+    "fuente": "Notus página 2",
+    "url": "https://notus.com.mx/vas-a-entrenar-en-navidad-y-ano-nuevo-estas-seran-las-fechas-y-horarios-de-las-unidades-deportivas-de-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Las unidades deportivas de Irapuato modificarán sus horarios de atención durante las celebraciones de Navidad y Año Nuevo. La Comisión Municipal del Deporte y Atención a la Juventud (Comudaj) informó que el 24 y 31 de diciembre las instalaciones cerrarán al mediodía, mientras que el 25 de diciembre y el 1 de enero …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Autobús que viajaba a Irapuato choca en Zacatecas; reportan cinco personas sin vida",
+    "fecha": "18/12/2026 12:32",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/accidente-de-autobus-deja-cinco-muertos-en-villa-de-cos-viajaba-a-irapuato-33659564",
+    "resumen": "La unidad de Futura salió de Matamoros, Tamaulipas, con destino a Irapuato; el accidente ocurrió en Villa de Cos. La Mesa Estatal de Construcción de Paz publicó los nombres de 39 pasajeros para facilitar su localización por parte de familiares."
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Inseguridad acecha a estudiantes: CECyTEG descarta venta de drogas, pero reconoce riesgos fuera de las aulas",
+    "fecha": "18/12/2026 12:22",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/cecyteg-no-reporta-venta-de-drogas-reciente-en-sus-planteles-33659187",
+    "resumen": "La directora general, Esther Angélica Medina Rivero, señaló que hace dos años hubo sospechas por vehículos que se acercaban a algunas escuelas, pero no pudieron confirmarse actividades ilícitas. En Irapuato, Seguridad Ciudadana ha advertido que algunos jóvenes podrían ser presionados por grupos criminales."
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato estrena centro de rehabilitación para atender a personas con discapacidad de toda la región",
+    "fecha": "18/12/2026 11:23",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-estrena-centro-de-rehabilitacion-para-atender-a-personas-con-discapacidad-de-toda-la-region-33658740",
+    "resumen": "El centro de rehabilitación en Irapuato ofrecerá terapias especializadas, cuotas según ingresos y atención para pacientes de municipios cercanos"
+  },
+  {
+    "prioridad": 2,
     "titulo": "Para Luisa y Guadalupe de nada sirve el aumento el salario",
     "fecha": "18/12/2026 11:19",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/para-luisa-y-guadalupe-de-nada-sirve-el-aumento-el-salario/",
     "resumen": "Irapuato, Guanajuato.- Comprar alimentos se ha convertido en un verdadero reto para Luisa y Guadalupe. Ellas son amas de casa de Irapuato quienes dijeron que cada vez alcanza para menos ante el aumento de precios y de la canasta básica, pese a que aumento el salario mínimo. Luisa Ramírez, ama de casa Irapuatense, señaló que …"
   },
   {
     "prioridad": 2,
-    "titulo": "Irapuato invertirá 47 millones de pesos en la avenida La Virgen tras cinco años de gestiones",
-    "fecha": "17/12/2026 23:02",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/17/irapuato-invertira-47-millones-de-pesos-en-la-avenida-la-virgen-tras-cinco-anos-de-gestiones-174254.html",
-    "resumen": "La obra abarcará mil 360 metros lineales desde el puente de la carretera hasta la calzada de las Arboledas, en el Comunal Emiliano Zapata, Irapuato"
+    "titulo": "Reducirán horarios en unidades deportivas de Irapuato por fiestas decembrinas",
+    "fecha": "18/12/2026 11:04",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/reduciran-horarios-en-unidades-deportivas-de-irapuato-por-fiestas-decembrinas-33658496",
+    "resumen": "Las unidades deportivas de Irapuato tendrán horarios especiales el 24 y 31 de diciembre y cerrarán el 25 de diciembre y 1 de enero de 2027"
   },
   {
     "prioridad": 2,
-    "titulo": "Lorena Alfaro lanza mensaje rumbo a 2027 y Morena acusa uso electoral de obra",
-    "fecha": "17/12/2026 21:56",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/17/lorena-alfaro-lanza-mensaje-rumbo-a-2027-y-morena-acusa-uso-electoral-de-obra-174245.html",
-    "resumen": "En Irapuato, Guanajuato, la alcaldesa llamó a distinguir entre servidores públicos y políticos de ocasión; Morena analiza denunciar el acto ante el IEEG"
+    "titulo": "Fraccionamientos periféricos deben contar con servicios y equipamiento desde su planeación: IMUVI",
+    "fecha": "18/12/2026 10:53",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/fraccionamientos-perifericos-deben-contar-con-servicios-y-equipamiento-desde-su-planeacion-imuvi-33658363",
+    "resumen": "El crecimiento urbano de Irapuato requiere planeación, servicios y equipamiento para evitar traslados largos desde los fraccionamientos periféricos"
   },
   {
     "prioridad": 2,
-    "titulo": "¿Ya conoces a Pablito el \"Punch mexicano\" del Zoológico de Irapuato? ¿Por qué los comparan?",
-    "fecha": "17/12/2026 19:35",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/viral/2026/dec/17/ya-conoces-a-pablito-el-punch-mexicano-del-zoologico-de-irapuato-por-que-los-comparan-174229.html",
-    "resumen": "El mono araña de apenas un mes de edad ha sido nombrado el Punch mexicano por aferrarse a un peluche como lo hacía el macaco japonés"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "CECyTEG cierra 2026 con 43 mil estudiantes, premios internacionales y 109 millones en infraestructura",
-    "fecha": "17/12/2026 17:29",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/leon/2026/dec/17/cecyteg-cierra-2026-con-43-mil-estudiantes-premios-internacionales-y-109-millones-en-infraestructura-174217.html",
-    "resumen": "El subsistema cuenta con 56 planteles en 40 municipios; estudiantes de Irapuato I obtuvieron el cuarto lugar mundial en RobotChallenge China"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Sube el kilo de tortilla en Irapuato",
-    "fecha": "17/12/2026 16:47",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/sube-el-kilo-de-tortilla-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- En Irapuato, algunas tortillerías registraron un incremento en el costo por kilo. El precio de la tortilla, va desde los 16 pesos hasta los 26 pesos por kilogramo; la tortillería con los precios más bajos se encuentra en la calle Guanajuato. Mientras que en algunas tortillerías mantienen el kilogramo entre los 22 o …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato inicia urbanización de avenida La Virgen con inversión de 47 millones de pesos",
-    "fecha": "17/12/2026 16:31",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/irapuato-inicia-urbanizacion-de-avenida-la-virgen-con-inversion-de-47-millones-de-pesos/",
-    "resumen": "Irapuato, Guanajuato.- Con una inversión de 47 millones de pesos, el Gobierno de Irapuato inició la urbanización de la avenida La Virgen, una obra que busca mejorar la movilidad de habitantes de siete colonias y comunidades de la zona sur del municipio. Los trabajos abarcarán mil 360 metros lineales, desde el puente de la carretera …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Baja el precio del jitomate en Irapuato",
-    "fecha": "17/12/2026 16:13",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/baja-el-precio-del-jitomate-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Después de alcanzar precios de hasta los 100 pesos el kilogramo, el jitomate empezó a bajar de precio en Irapuato. Comerciantes de la Nave Porfiriana aseguran que actualmente el precio ya ronda entre los 50 y 60 pesos por kilogramo, lo que representa un “respiro” para quienes compran esta fruta. La reducción del …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato entrega apoyos de Empleo Temporal a 327 habitantes de comunidades rurales",
-    "fecha": "17/12/2026 15:05",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/irapuato-entrega-apoyos-de-empleo-temporal-a-327-habitantes-de-comunidades-rurales/",
-    "resumen": "Irapuato, Guanajuato.- Un total de 327 habitantes de 34 comunidades rurales de Irapuato recibieron apoyos económicos del programa Empleo Temporal en la Zona Rural 2026, mediante el cual se generaron 3 mil 190 jornales para mejorar espacios públicos e infraestructura comunitaria. El programa, impulsado por el Gobierno Municipal a través de la Dirección General de …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Abren convocatoria para la Presea Vasco de Quiroga 2027",
-    "fecha": "17/12/2026 14:31",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/abren-convocatoria-para-la-presea-vasco-de-quiroga-2027/",
-    "resumen": "Irapuato, Guanajuato.- El Gobierno de Irapuato abrió la convocatoria para la Presea Vasco de Quiroga 2027, reconocimiento que busca distinguir a mujeres, hombres y asociaciones civiles cuya trayectoria y aportaciones hayan contribuido al desarrollo de la ciudad. El registro de candidaturas comenzó este 17 de diciembre y permanecerá abierto hasta el 24 de enero de …"
-  },
-  {
-    "prioridad": 3,
-    "titulo": "Congreso de Guanajuato aprueba Ley de Ingresos 2027; gasto se concentra en educación, salud y seguridad",
-    "fecha": "17/12/2026 18:01",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/17/congreso-de-guanajuato-aprueba-ley-de-ingresos-2027-gasto-se-concentra-en-educacion-salud-y-seguridad-174218.html",
-    "resumen": "La Ley de Ingresos aprobada por el Congreso para el ejercicio fiscal 2027 en el estado de Guanajuato es por 142 mil 548 millones 7 mil 98 pesos"
+    "titulo": "Irapuato podría incorporar contenedores inteligentes para modernizar la recolección de basura",
+    "fecha": "18/12/2026 10:24",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-podria-incorporar-contenedores-inteligentes-para-modernizar-la-recoleccion-de-basura-33658271",
+    "resumen": "Irapuato analiza contenedores inteligentes que medirían los residuos, detectarían su llenado y enviarían alertas para programar el vaciado"
   }
 ]
