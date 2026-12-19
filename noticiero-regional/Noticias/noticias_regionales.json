@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Fallece ‘Miguel Vidrios’, pionero de los bomberos de Abasolo",
+    "fecha": "19/12/2026 15:12",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/fallece-miguel-vidrios-pionero-de-los-bomberos-de-abasolo/",
+    "resumen": "Abasolo, Guanajuato.- La comunidad abasolense se encuentra de luto tras la partida de Miguel Ángel Cruz López. ‘Miguel Vidrios’, como era conocido, es recordado como uno de los iniciadores en la atención de emergencias en el municipio, además de haber sido candidato presidencial por parte del PRI. A través de un mensaje de despedida, instituciones …"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Iban contra policías de Pénjamo; enfrentamiento deja un agresor abatido y otro lesionado",
     "fecha": "19/12/2026 12:39",
     "fuente": "Notus",
@@ -19,7 +27,7 @@
     "prioridad": 0,
     "titulo": "Asesinan a despachador de gasolina en Pénjamo",
     "fecha": "19/12/2026 11:14",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/asesinan-a-despachador-de-gasolina-en-penjamo/",
     "resumen": "Pénjamo, Guanajuato.- Un despachador de gasolina fue asesinado durante una agresión armada en el el establecimiento Reyes de Pénjamo. De manera extraoficial, el ataque habría tenido su origen en una discusión relacionada con la falta de combustible en la estación de servicio. De acuerdo con versiones de testigos, el trabajador informó a los agresores que no contaban …"
   },
@@ -81,14 +89,6 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Solicitan mayor vigilancia en espacio público de Santa Ana Pacueco tras registrarse una riña",
-    "fecha": "18/12/2026 16:08",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/solicitan-mayor-vigilancia-en-espacio-publico-de-santa-ana-pacueco-tras-registrarse-una-rina/",
-    "resumen": "Usuarios de la plaza de la Tumba del Perro Negro solicitan mayor vigilancia tras difundirse un video de una riña entre dos adultos mayores."
-  },
-  {
-    "prioridad": 0,
     "titulo": "Muere un despachador tras ataque en una gasolinera de la calle Aldama",
     "fecha": "19/12/2026 00:59",
     "fuente": "Pénjamo TV",
@@ -104,59 +104,59 @@
     "resumen": "Pénjamo, Gto. Un joven murió el viernes 18 de diciembre tras una agresión armada en la colonia Las Américas. El Suroeste Informa situó el hecho cerca de las canchas, mientras…"
   },
   {
+    "prioridad": 1,
+    "titulo": "Hombre muere atropellado en la carretera de Purísima a Manuel Doblado; motociclista queda grave",
+    "fecha": "19/12/2026 14:56",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/19/hombre-muere-atropellado-en-la-carretera-de-purisima-a-manuel-doblado-motociclista-queda-grave-174352.html",
+    "resumen": "Los hechos ocurrieron alrededor de las dos, de la madrugada cuando un hombre de 42 años caminaba por la carretera de Purísima del Rincón"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Arrancan pavimentaciones en Cuerámaro",
+    "fecha": "19/12/2026 14:37",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/arrancan-pavimentaciones-en-cueramaro/",
+    "resumen": "Cuerámaro, Guanajuato.- El Gobierno Municipal de Cuerámaro inauguró la primera calle intervenida mediante el programa estatal Manos a la Obra, mientras que otras siete obras continúan en proceso en el municipio. El alcalde Humberto Hernández Martínez informó que los trabajos se realizan en coordinación con el Gobierno del Estado y la Secretaría del Nuevo Comienzo, …"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Inician construcción de drenaje sanitario en calle de Cuerámaro",
+    "fecha": "19/12/2026 13:24",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/inician-construccion-de-drenaje-sanitario-en-calle-de-cueramaro/",
+    "resumen": "Cuerámaro, Guanajuato.- Comenzó la construcción de la red de drenaje sanitario en la calle Jesús Enríquez, en Cuerámaro, obra que será financiada con recursos del municipio, así lo informó el alcalde. De acuerdo con el presidente Humberto Hernández Martínez, la obra busca atender las necesidades de saneamiento de las familias que viven en esta zona, …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "“Un hombre mayor la llevó a Irapuato”; menor de Jalisco desaparece",
+    "fecha": "19/12/2026 16:17",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/un-hombre-mayor-la-llevo-a-irapuato-menor-de-jalisco-desaparece/",
+    "resumen": "Jalisco.- La adolescente Alexa Liliana Córdoba Erazo, de 13 años, desapareció el 18 de diciembre en San José del Quince, El Salto en Jalisco. Su madre Carolina Maradiaga expresó que presuntamente un hombre mayor se llevó a la menor a Irapuato. Según su familiar, Alexa Liliana se encontraría en el municipio guanajuatense, por lo que …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Consuelo Cruz defiende resultados de seguridad ante exigencias ciudadanas en Irapuato",
+    "fecha": "19/12/2026 08:38",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/consuelo-cruz-defiende-resultados-de-seguridad-ante-exigencias-ciudadanas-en-irapuato-33668445",
+    "resumen": "La secretaria de Seguridad Ciudadana reconoció que hay sectores que solicitan mayor presencia policial y aseguró que empresarios y organizaciones ciudadanas también han reconocido el trabajo de la corporación"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "De Italia a la tierra de las fresas: así comenzó el cultivo de espárrago en Irapuato hace más de 75 años",
+    "fecha": "19/12/2026 08:21",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/de-italia-a-la-tierra-de-las-fresas-asi-comenzo-el-cultivo-de-esparrago-en-irapuato-hace-mas-de-75-anos-33668371",
+    "resumen": "La historia del espárrago en el Bajío comenzó con pequeñas plantaciones experimentales y el impulso de agricultores de ascendencia italiana"
+  },
+  {
     "prioridad": 2,
     "titulo": "Fisioterapeutas atienden a tenistas durante el Torneo del Pavo en Irapuato",
     "fecha": "19/12/2026 07:28",
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/deportes/fisioterapeutas-atienden-a-tenistas-durante-el-torneo-del-pavo-en-irapuato-33667573",
     "resumen": "Cumplen con una buena labor los fisioterapeutas Aaron Alejandro Almaguer y Juan Manuel García"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "La gran familia OEM Guanajuato celebra la Navidad y brinda por los éxitos alcanzados en 2026",
-    "fecha": "19/12/2026 05:35",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/gossip/la-gran-familia-oem-guanajuato-celebra-la-navidad-y-brinda-por-los-exitos-alcanzados-en-2026-33580827",
-    "resumen": "La agradable posada la encabezó el director estatal, Oscar Reyes Rodríguez, quien expresó su orgullo y reconocimiento al personal de Irapuato, Salamanca, León, Celaya y Noticias Vespertinas, destacando su importante compromiso y labor diaria"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Barrios guadalupanos dejan calles llenas de basura en Irapuato",
-    "fecha": "18/12/2026 20:52",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/18/barrios-guadalupanos-dejan-calles-llenas-de-basura-en-irapuato-174325.html",
-    "resumen": "Servicios Públicos reforzó la limpieza en colonias de Irapuato, Guanajuato, tras los festejos del 11 y 12 de diciembre y las actividades decembrinas"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "¿Cómo avanza el caso de los policías de Irapuato denunciados por abuso de autoridad?",
-    "fecha": "18/12/2026 20:20",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/18/como-avanza-el-caso-de-los-policias-de-irapuato-denunciados-por-abuso-de-autoridad-174320.html",
-    "resumen": "El Observatorio Ciudadano pidió que la investigación contra policías de Irapuato por presunto abuso de autoridad llegue hasta sus últimas consecuencias"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "¡Toma precauciones! Anuncian cierres viales por el desfile navideño en Irapuato, ¿qué calles cerrarán?",
-    "fecha": "18/12/2026 18:56",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/18/toma-precauciones-anuncian-cierres-viales-por-el-desfile-navideno-en-irapuato-que-calles-cerraran-174310.html",
-    "resumen": "La Secretaría de Seguridad Ciudadana implementará un operativo especial y cierres viales durante el desfile navideño en Irapuato"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Inauguran el Centro de Rehabilitación Simi Redi para personas con discapacidad en Irapuato",
-    "fecha": "18/12/2026 18:17",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/18/inauguran-el-centro-de-rehabilitacion-simi-redi-para-personas-con-discapacidad-en-irapuato-174308.html",
-    "resumen": "El Centro de Rehabilitación Simi Redi fue inaugurado en Irapuato para ofrecer terapias y atención médica especializada a personas con discapacidad"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Video | Así se verán las estaciones del tren de pasajeros en Guanajuato: lanzan las fotos de las 5 zonas",
-    "fecha": "18/12/2026 17:13",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/18/video-asi-se-veran-las-estaciones-del-tren-de-pasajeros-en-guanajuato-lanzan-las-fotos-de-las-5-zonas-174300.html",
-    "resumen": "El tren de pasajeros en Guanajuato tendrá cinco estaciones con diseños modernos y accesibles en Apaseo el Grande, Cortazar, Celaya, Salamanca e Irapuato"
   }
 ]
