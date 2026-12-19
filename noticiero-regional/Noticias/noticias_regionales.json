@@ -1,11 +1,75 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Iban contra policías de Pénjamo; enfrentamiento deja un agresor abatido y otro lesionado",
+    "fecha": "19/12/2026 12:39",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/iban-contra-policias-de-penjamo-enfrentamiento-deja-un-agresor-abatido-y-otro-lesionado/",
+    "resumen": "Pénjamo, Guanajuato.– Elementos de la Policía Municipal de Pénjamo fueron atacados por sujetos armados mientras realizaban labores de vigilancia en la comunidad de Churipitzeo, durante la madrugada de este sábado. De acuerdo con un boletín de la Dirección de Seguridad Pública, el ataque dejó como saldo un hombre sin vida y otro más lesionado. Tras …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Un muerto y dos lesionados tras ataque en centro de Pénjamo",
+    "fecha": "19/12/2026 11:49",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/un-muerto-y-dos-lesionados-tras-ataque-en-centro-de-penjamo/",
+    "resumen": "Pénjamo, Guanajuato.- Una agresión con arma registrada sobre la calle Juárez en la zona centro de Péjamo dejó como saldo un hombre sin vida y dos personas lesionadas. De acuerdo con los primeros reportes, tras escucharse detonaciones de arma se solicitó apoyo para atender a las víctimas. En un primer momento se informó que dos …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Asesinan a despachador de gasolina en Pénjamo",
+    "fecha": "19/12/2026 11:14",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/asesinan-a-despachador-de-gasolina-en-penjamo/",
+    "resumen": "Pénjamo, Guanajuato.- Un despachador de gasolina fue asesinado durante una agresión armada en el el establecimiento Reyes de Pénjamo. De manera extraoficial, el ataque habría tenido su origen en una discusión relacionada con la falta de combustible en la estación de servicio. De acuerdo con versiones de testigos, el trabajador informó a los agresores que no contaban …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Fortalecen Centro de Desarrollo Comunitario para Personas Mayores en Pénjamo",
+    "fecha": "19/12/2026 09:42",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/fortalecen-centro-de-desarrollo-comunitario-para-personas-mayores-en-penjamo/",
+    "resumen": "Entregan equipamiento, materiales y una camioneta para fortalecer los servicios y el bienestar de las personas mayores de Pénjamo."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Agresión armada contra policías municipales de Pénjamo deja un muerto y un lesionado",
+    "fecha": "19/12/2026 08:35",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/agresion-armada-contra-policias-municipales-en-churipitzeo-penjamo/",
+    "resumen": "Seguridad Pública confirmó que un hombre falleció y otro resultó lesionado en Churipitzeo. Ningún elemento de la Policía Municipal resultó herido."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Asesinan a hombre a unos metros de la Presidencia Municipal de Pénjamo",
+    "fecha": "19/12/2026 07:04",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/asesinan-a-hombre-a-unos-metros-de-la-presidencia-municipal-de-penjamo-33667495",
+    "resumen": "La agresión ocurrió sobre la calle Juárez durante la mañana del sábado; el homicidio se suma a los hechos violentos registrados durante los últimos días en distintos puntos del municipio"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Balacera entre policías y civiles en Pénjamo deja un muerto y un lesionado",
+    "fecha": "19/12/2026 03:37",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/balacera-entre-policias-y-civiles-en-penjamo-deja-un-muerto-y-un-lesionado-33665168",
+    "resumen": "Los oficiales repelieron la agresión. Tras el intercambio de disparos, los presuntos atacantes huyeron y dejaron abandonados los vehículos en los que se desplazaban"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Muere un hombre tras ataque armado en Corral de Piedra, Pénjamo",
     "fecha": "19/12/2026 00:59",
     "fuente": "Pénjamo TV",
     "url": "https://www.penjamotv.com/muere-hombre-ataque-armado-corral-de-piedra-penjamo/",
     "resumen": "Pénjamo, Gto. Un hombre murió la mañana del viernes 18 de diciembre tras ser atacado a balazos en el callejón Caracol, cerca de la calle Lorena, en la colonia Corral…"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "De un curso a un negocio: Mayra crea velas y jabones en Abasolo",
+    "fecha": "18/12/2026 21:35",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/18/de-un-curso-a-un-negocio-mayra-crea-velas-y-jabones-en-abasolo-174331.html",
+    "resumen": "Lo que comenzó como una invitación de una amiga llevó a Mayra a emprender en Abasolo, Guanajuato, donde fabrica artesanías y enseña a elaborarlas"
   },
   {
     "prioridad": 0,
@@ -25,30 +89,6 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Advierten bomberos sobre incremento de incendios durante la temporada decembrina en Abasolo",
-    "fecha": "18/12/2026 16:05",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/advierten-bomberos-sobre-incremento-de-incendios-durante-la-temporada-decembrina-en-abasolo/",
-    "resumen": "Bomberos de Abasolo advierten sobre los riesgos asociados a la pirotecnia y la quema de vegetación seca durante las fiestas decembrinas."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Ataque armado deja un muerto en Corral de Piedra, Pénjamo, a unos metros de la secundaria",
-    "fecha": "18/12/2026 10:53",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/18/ataque-armado-deja-un-muerto-en-corral-de-piedra-penjamo-a-unos-metros-de-la-secundaria-174272.html",
-    "resumen": "El atentado generó pánico en los habitantes de Pénjamo, quienes ingresaron a la secundaria tras escuchar detonaciones de arma de fuego en plena entrada escolar"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Ultiman a balazos a hombre en Corral de Piedra, Pénjamo",
-    "fecha": "18/12/2026 10:52",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/ultiman-a-balazos-a-hombre-en-corral-de-piedra-penjamo/",
-    "resumen": "Pénjamo, Guanajuato.- Un hombre fue ultimado a balazos entre las calles Lorena y Caracol, de la colonia Corral de Piedra en Pénjamo. Los presuntos agresores se dieron a la fuga tras el ataque armado esta mañana. Vecinos reportaron varias detonaciones en el lugar, por lo que la Policía Municipal acudió a la escena para verificar …"
-  },
-  {
-    "prioridad": 0,
     "titulo": "Muere un despachador tras ataque en una gasolinera de la calle Aldama",
     "fecha": "19/12/2026 00:59",
     "fuente": "Pénjamo TV",
@@ -64,12 +104,20 @@
     "resumen": "Pénjamo, Gto. Un joven murió el viernes 18 de diciembre tras una agresión armada en la colonia Las Américas. El Suroeste Informa situó el hecho cerca de las canchas, mientras…"
   },
   {
-    "prioridad": 1,
-    "titulo": "Inauguran pavimentación de la calle 17 de Septiembre en Cuerámaro",
-    "fecha": "18/12/2026 10:43",
+    "prioridad": 2,
+    "titulo": "Fisioterapeutas atienden a tenistas durante el Torneo del Pavo en Irapuato",
+    "fecha": "19/12/2026 07:28",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/inauguran-pavimentacion-de-la-calle-17-de-septiembre-en-cueramaro-33658191",
-    "resumen": "La pavimentación de la calle 17 de Septiembre fue inaugurada en Cuerámaro, mientras el municipio prepara nuevas obras sin recurrir a deuda"
+    "url": "https://oem.com.mx/elsoldeirapuato/deportes/fisioterapeutas-atienden-a-tenistas-durante-el-torneo-del-pavo-en-irapuato-33667573",
+    "resumen": "Cumplen con una buena labor los fisioterapeutas Aaron Alejandro Almaguer y Juan Manuel García"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "La gran familia OEM Guanajuato celebra la Navidad y brinda por los éxitos alcanzados en 2026",
+    "fecha": "19/12/2026 05:35",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/gossip/la-gran-familia-oem-guanajuato-celebra-la-navidad-y-brinda-por-los-exitos-alcanzados-en-2026-33580827",
+    "resumen": "La agradable posada la encabezó el director estatal, Oscar Reyes Rodríguez, quien expresó su orgullo y reconocimiento al personal de Irapuato, Salamanca, León, Celaya y Noticias Vespertinas, destacando su importante compromiso y labor diaria"
   },
   {
     "prioridad": 2,
@@ -110,53 +158,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/18/video-asi-se-veran-las-estaciones-del-tren-de-pasajeros-en-guanajuato-lanzan-las-fotos-de-las-5-zonas-174300.html",
     "resumen": "El tren de pasajeros en Guanajuato tendrá cinco estaciones con diseños modernos y accesibles en Apaseo el Grande, Cortazar, Celaya, Salamanca e Irapuato"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Autobús que viajaba desde Tamaulipas hacia Irapuato choca contra un tráiler y deja cinco muertos",
-    "fecha": "18/12/2026 16:36",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/18/autobus-que-viajaba-desde-tamaulipas-hacia-irapuato-choca-contra-un-trailer-y-deja-cinco-muertos-174295.html",
-    "resumen": ""
-  },
-  {
-    "prioridad": 2,
-    "titulo": "“…agentes de investigación les toman fotografías a las compañeras”",
-    "fecha": "18/12/2026 16:09",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/agentes-de-investigacion-les-toman-fotografias-a-las-companeras/",
-    "resumen": "Irapuato, Guanajuato.- “Mientras a la ciudadanía se le pide dejar su teléfono, agentes de investigación le toman fotografías a las compañeras”, así lo dijo una licenciada del Centro de Justicia para las Mujeres del Estado de Guanajuato, con sede en Irapuato. En el Centro de Justicia para las Mujeres del Estado de Guanajuato, ya no …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Inauguran Centro de Rehabilitación “Víctor González Dr. Simi”",
-    "fecha": "18/12/2026 14:57",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/inauguran-centro-de-rehabilitacion-victor-gonzalez-dr-simi/",
-    "resumen": "Irapuato, Guanajuato.- Un centro de rehabilitación para personas con discapacidad “Victor Gonzalez Dr. Simi” fue inaugurado en Irapuato. El lugar contará con atención médica, terapias físicas y ocupacionales, rehabilitación sensorial y acompañamiento psicológico y nutricional. El espacio cuenta con diferentes áreas destinadas a los procesos de rehabilitación, entre las que se encuentra un gimnasio terapéutico, …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "¿Vas a entrenar en Navidad y Año Nuevo? Estas serán las fechas y horarios de las unidades deportivas de Irapuato",
-    "fecha": "18/12/2026 14:02",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/vas-a-entrenar-en-navidad-y-ano-nuevo-estas-seran-las-fechas-y-horarios-de-las-unidades-deportivas-de-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Las unidades deportivas de Irapuato modificarán sus horarios de atención durante las celebraciones de Navidad y Año Nuevo. La Comisión Municipal del Deporte y Atención a la Juventud (Comudaj) informó que el 24 y 31 de diciembre las instalaciones cerrarán al mediodía, mientras que el 25 de diciembre y el 1 de enero …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "¿Qué falta para abrir el Centro Acuático de Irapuato? Estas son las obras que arrancarán en enero",
-    "fecha": "18/12/2026 13:11",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/centro-acuatico-de-la-deportiva-norte-tendra-segunda-etapa-de-106-mdp-33658976",
-    "resumen": "La intervención contempla completar el edificio, habilitar áreas de medicina deportiva y gimnasio, además de instalar equipamiento para la operación de la alberca; el objetivo es que el complejo funcione durante 2027."
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Autobús que viajaba a Irapuato choca en Zacatecas; reportan cinco personas sin vida",
-    "fecha": "18/12/2026 12:32",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/accidente-de-autobus-deja-cinco-muertos-en-villa-de-cos-viajaba-a-irapuato-33659564",
-    "resumen": "La unidad de Futura salió de Matamoros, Tamaulipas, con destino a Irapuato; el accidente ocurrió en Villa de Cos. La Mesa Estatal de Construcción de Paz publicó los nombres de 39 pasajeros para facilitar su localización por parte de familiares."
   }
 ]
