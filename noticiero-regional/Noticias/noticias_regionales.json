@@ -1,6 +1,22 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Muere un hombre tras ataque armado en Corral de Piedra, Pénjamo",
+    "fecha": "19/12/2026 00:59",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/muere-hombre-ataque-armado-corral-de-piedra-penjamo/",
+    "resumen": "Pénjamo, Gto. Un hombre murió la mañana del viernes 18 de diciembre tras ser atacado a balazos en el callejón Caracol, cerca de la calle Lorena, en la colonia Corral…"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "¿Lo has visto? Buscan a Bryan Rivera, adolescente de 14 años desaparecido en Pénjamo",
+    "fecha": "18/12/2026 19:37",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/18/lo-has-visto-buscan-a-bryan-rivera-adolescente-de-14-anos-desaparecido-en-penjamo-174316.html",
+    "resumen": "La familia de Bryan Rivera Martínez, de 14 años, pide apoyo de la ciudadanía para localizarlo, luego de que fue reportado como desaparecido en Pénjamo"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Solicitan mayor vigilancia en espacio público de Santa Ana Pacueco tras registrarse una riña",
     "fecha": "18/12/2026 16:08",
     "fuente": "Pénjamo TV",
@@ -33,19 +49,19 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Entrega DIF Estatal camioneta y equipamiento para fortalecer la atención a las familias de Pénjamo",
-    "fecha": "18/12/2026 00:11",
+    "titulo": "Muere un despachador tras ataque en una gasolinera de la calle Aldama",
+    "fecha": "19/12/2026 00:59",
     "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/entrega-dif-estatal-camioneta-y-equipamiento-para-fortalecer-la-atencion-a-las-familias-de-penjamo/",
-    "resumen": "La jornada incluyó 500 cobijas, 340 juguetes, 290 libros, 224 lentes graduados y una camioneta para fortalecer la atención del DIF Pénjamo."
+    "url": "https://www.penjamotv.com/muere-despachador-ataque-gasolinera-calle-aldama-penjamo/",
+    "resumen": "Pénjamo, Gto. Un despachador murió el viernes 18 de diciembre tras ser atacado a balazos en una gasolinera de la calle Aldama, en la zona centro de Pénjamo. El Suroeste…"
   },
   {
     "prioridad": 0,
-    "titulo": "El “poste volador” de Abasolo cumple un año; pone en riesgo a vecinos",
-    "fecha": "17/12/2026 23:19",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/17/el-poste-volador-de-abasolo-cumple-un-ano-pone-en-riesgo-a-vecinos-174257.html",
-    "resumen": "Desde hace más de un año el \"poste volador\" está suspendido por los aires en Abasolo y las autoridades no lo han retirado pese a ser una amenaza"
+    "titulo": "Ataque armado deja un joven muerto en la colonia Las Américas",
+    "fecha": "19/12/2026 00:59",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/ataque-armado-deja-joven-muerto-las-americas-penjamo/",
+    "resumen": "Pénjamo, Gto. Un joven murió el viernes 18 de diciembre tras una agresión armada en la colonia Las Américas. El Suroeste Informa situó el hecho cerca de las canchas, mientras…"
   },
   {
     "prioridad": 1,
@@ -56,19 +72,43 @@
     "resumen": "La pavimentación de la calle 17 de Septiembre fue inaugurada en Cuerámaro, mientras el municipio prepara nuevas obras sin recurrir a deuda"
   },
   {
-    "prioridad": 1,
-    "titulo": "Joven motociclista muere tras impactarse contra un automóvil en la carretera Purísima del Rincón-Manuel Doblado",
-    "fecha": "17/12/2026 19:20",
+    "prioridad": 2,
+    "titulo": "Barrios guadalupanos dejan calles llenas de basura en Irapuato",
+    "fecha": "18/12/2026 20:52",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/17/joven-motociclista-muere-tras-impactarse-contra-un-automovil-en-la-carretera-purisima-del-rincon-manuel-doblado-174226.html",
-    "resumen": "El accidente ocurrió cerca de las dos de la tarde cuando un automóvil  giró a la izquierda; la motocicleta circulaba a exceso de velocidad y no pudo frenar"
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/18/barrios-guadalupanos-dejan-calles-llenas-de-basura-en-irapuato-174325.html",
+    "resumen": "Servicios Públicos reforzó la limpieza en colonias de Irapuato, Guanajuato, tras los festejos del 11 y 12 de diciembre y las actividades decembrinas"
   },
   {
     "prioridad": 2,
-    "titulo": "Video | Así se verán las estaciones del tren de pasajeros en Guanajuato",
+    "titulo": "¿Cómo avanza el caso de los policías de Irapuato denunciados por abuso de autoridad?",
+    "fecha": "18/12/2026 20:20",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/18/como-avanza-el-caso-de-los-policias-de-irapuato-denunciados-por-abuso-de-autoridad-174320.html",
+    "resumen": "El Observatorio Ciudadano pidió que la investigación contra policías de Irapuato por presunto abuso de autoridad llegue hasta sus últimas consecuencias"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¡Toma precauciones! Anuncian cierres viales por el desfile navideño en Irapuato, ¿qué calles cerrarán?",
+    "fecha": "18/12/2026 18:56",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/18/toma-precauciones-anuncian-cierres-viales-por-el-desfile-navideno-en-irapuato-que-calles-cerraran-174310.html",
+    "resumen": "La Secretaría de Seguridad Ciudadana implementará un operativo especial y cierres viales durante el desfile navideño en Irapuato"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Inauguran el Centro de Rehabilitación Simi Redi para personas con discapacidad en Irapuato",
+    "fecha": "18/12/2026 18:17",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/18/inauguran-el-centro-de-rehabilitacion-simi-redi-para-personas-con-discapacidad-en-irapuato-174308.html",
+    "resumen": "El Centro de Rehabilitación Simi Redi fue inaugurado en Irapuato para ofrecer terapias y atención médica especializada a personas con discapacidad"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Video | Así se verán las estaciones del tren de pasajeros en Guanajuato: lanzan las fotos de las 5 zonas",
     "fecha": "18/12/2026 17:13",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/18/video-asi-se-veran-las-estaciones-del-tren-de-pasajeros-en-guanajuato-174300.html",
+    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/18/video-asi-se-veran-las-estaciones-del-tren-de-pasajeros-en-guanajuato-lanzan-las-fotos-de-las-5-zonas-174300.html",
     "resumen": "El tren de pasajeros en Guanajuato tendrá cinco estaciones con diseños modernos y accesibles en Apaseo el Grande, Cortazar, Celaya, Salamanca e Irapuato"
   },
   {
@@ -105,58 +145,18 @@
   },
   {
     "prioridad": 2,
+    "titulo": "¿Qué falta para abrir el Centro Acuático de Irapuato? Estas son las obras que arrancarán en enero",
+    "fecha": "18/12/2026 13:11",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/centro-acuatico-de-la-deportiva-norte-tendra-segunda-etapa-de-106-mdp-33658976",
+    "resumen": "La intervención contempla completar el edificio, habilitar áreas de medicina deportiva y gimnasio, además de instalar equipamiento para la operación de la alberca; el objetivo es que el complejo funcione durante 2027."
+  },
+  {
+    "prioridad": 2,
     "titulo": "Autobús que viajaba a Irapuato choca en Zacatecas; reportan cinco personas sin vida",
     "fecha": "18/12/2026 12:32",
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/policiaca/accidente-de-autobus-deja-cinco-muertos-en-villa-de-cos-viajaba-a-irapuato-33659564",
     "resumen": "La unidad de Futura salió de Matamoros, Tamaulipas, con destino a Irapuato; el accidente ocurrió en Villa de Cos. La Mesa Estatal de Construcción de Paz publicó los nombres de 39 pasajeros para facilitar su localización por parte de familiares."
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Inseguridad acecha a estudiantes: CECyTEG descarta venta de drogas, pero reconoce riesgos fuera de las aulas",
-    "fecha": "18/12/2026 12:22",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/cecyteg-no-reporta-venta-de-drogas-reciente-en-sus-planteles-33659187",
-    "resumen": "La directora general, Esther Angélica Medina Rivero, señaló que hace dos años hubo sospechas por vehículos que se acercaban a algunas escuelas, pero no pudieron confirmarse actividades ilícitas. En Irapuato, Seguridad Ciudadana ha advertido que algunos jóvenes podrían ser presionados por grupos criminales."
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato estrena centro de rehabilitación para atender a personas con discapacidad de toda la región",
-    "fecha": "18/12/2026 11:23",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-estrena-centro-de-rehabilitacion-para-atender-a-personas-con-discapacidad-de-toda-la-region-33658740",
-    "resumen": "El centro de rehabilitación en Irapuato ofrecerá terapias especializadas, cuotas según ingresos y atención para pacientes de municipios cercanos"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Para Luisa y Guadalupe de nada sirve el aumento el salario",
-    "fecha": "18/12/2026 11:19",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/para-luisa-y-guadalupe-de-nada-sirve-el-aumento-el-salario/",
-    "resumen": "Irapuato, Guanajuato.- Comprar alimentos se ha convertido en un verdadero reto para Luisa y Guadalupe. Ellas son amas de casa de Irapuato quienes dijeron que cada vez alcanza para menos ante el aumento de precios y de la canasta básica, pese a que aumento el salario mínimo. Luisa Ramírez, ama de casa Irapuatense, señaló que …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Reducirán horarios en unidades deportivas de Irapuato por fiestas decembrinas",
-    "fecha": "18/12/2026 11:04",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/reduciran-horarios-en-unidades-deportivas-de-irapuato-por-fiestas-decembrinas-33658496",
-    "resumen": "Las unidades deportivas de Irapuato tendrán horarios especiales el 24 y 31 de diciembre y cerrarán el 25 de diciembre y 1 de enero de 2027"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Fraccionamientos periféricos deben contar con servicios y equipamiento desde su planeación: IMUVI",
-    "fecha": "18/12/2026 10:53",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/fraccionamientos-perifericos-deben-contar-con-servicios-y-equipamiento-desde-su-planeacion-imuvi-33658363",
-    "resumen": "El crecimiento urbano de Irapuato requiere planeación, servicios y equipamiento para evitar traslados largos desde los fraccionamientos periféricos"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato podría incorporar contenedores inteligentes para modernizar la recolección de basura",
-    "fecha": "18/12/2026 10:24",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-podria-incorporar-contenedores-inteligentes-para-modernizar-la-recoleccion-de-basura-33658271",
-    "resumen": "Irapuato analiza contenedores inteligentes que medirían los residuos, detectarían su llenado y enviarían alertas para programar el vaciado"
   }
 ]
