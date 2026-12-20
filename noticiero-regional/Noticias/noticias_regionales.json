@@ -64,46 +64,6 @@
     "resumen": "Los oficiales repelieron la agresión. Tras el intercambio de disparos, los presuntos atacantes huyeron y dejaron abandonados los vehículos en los que se desplazaban"
   },
   {
-    "prioridad": 0,
-    "titulo": "Muere un hombre tras ataque armado en Corral de Piedra, Pénjamo",
-    "fecha": "19/12/2026 00:59",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/muere-hombre-ataque-armado-corral-de-piedra-penjamo/",
-    "resumen": "Pénjamo, Gto. Un hombre murió la mañana del viernes 18 de diciembre tras ser atacado a balazos en el callejón Caracol, cerca de la calle Lorena, en la colonia Corral…"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "De un curso a un negocio: Mayra crea velas y jabones en Abasolo",
-    "fecha": "18/12/2026 21:35",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/18/de-un-curso-a-un-negocio-mayra-crea-velas-y-jabones-en-abasolo-174331.html",
-    "resumen": "Lo que comenzó como una invitación de una amiga llevó a Mayra a emprender en Abasolo, Guanajuato, donde fabrica artesanías y enseña a elaborarlas"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "¿Lo has visto? Buscan a Bryan Rivera, adolescente de 14 años desaparecido en Pénjamo",
-    "fecha": "18/12/2026 19:37",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/18/lo-has-visto-buscan-a-bryan-rivera-adolescente-de-14-anos-desaparecido-en-penjamo-174316.html",
-    "resumen": "La familia de Bryan Rivera Martínez, de 14 años, pide apoyo de la ciudadanía para localizarlo, luego de que fue reportado como desaparecido en Pénjamo"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Muere un despachador tras ataque en una gasolinera de la calle Aldama",
-    "fecha": "19/12/2026 00:59",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/muere-despachador-ataque-gasolinera-calle-aldama-penjamo/",
-    "resumen": "Pénjamo, Gto. Un despachador murió el viernes 18 de diciembre tras ser atacado a balazos en una gasolinera de la calle Aldama, en la zona centro de Pénjamo. El Suroeste…"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Ataque armado deja un joven muerto en la colonia Las Américas",
-    "fecha": "19/12/2026 00:59",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/ataque-armado-deja-joven-muerto-las-americas-penjamo/",
-    "resumen": "Pénjamo, Gto. Un joven murió el viernes 18 de diciembre tras una agresión armada en la colonia Las Américas. El Suroeste Informa situó el hecho cerca de las canchas, mientras…"
-  },
-  {
     "prioridad": 1,
     "titulo": "Hombre muere atropellado en la carretera de Purísima a Manuel Doblado; motociclista queda grave",
     "fecha": "19/12/2026 14:56",
@@ -126,6 +86,22 @@
     "fuente": "Notus",
     "url": "https://notus.com.mx/inician-construccion-de-drenaje-sanitario-en-calle-de-cueramaro/",
     "resumen": "Cuerámaro, Guanajuato.- Comenzó la construcción de la red de drenaje sanitario en la calle Jesús Enríquez, en Cuerámaro, obra que será financiada con recursos del municipio, así lo informó el alcalde. De acuerdo con el presidente Humberto Hernández Martínez, la obra busca atender las necesidades de saneamiento de las familias que viven en esta zona, …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Reglamento de mercados de Irapuato tiene 43 años sin actualizarse",
+    "fecha": "19/12/2026 19:39",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/19/reglamento-de-mercados-de-irapuato-tiene-43-anos-sin-actualizarse-174362.html",
+    "resumen": "El reglamento de mercados de Irapuato cumple 43 años sin una actualización integral. El Ayuntamiento mantiene en revisión un proyecto"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Caravana Navideña cumple ocho años llevando alimentos a familiares de pacientes en Irapuato",
+    "fecha": "19/12/2026 17:15",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/caravana-navidena-lleva-alimentos-a-familias-afuera-de-un-hospital-33674443",
+    "resumen": "Ocho agrupaciones participaron en esta iniciativa que cada 19 de diciembre apoya a las familias que esperan noticias de sus pacientes."
   },
   {
     "prioridad": 2,
@@ -158,5 +134,21 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/deportes/fisioterapeutas-atienden-a-tenistas-durante-el-torneo-del-pavo-en-irapuato-33667573",
     "resumen": "Cumplen con una buena labor los fisioterapeutas Aaron Alejandro Almaguer y Juan Manuel García"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "La gran familia OEM Guanajuato celebra la Navidad y brinda por los éxitos alcanzados en 2026",
+    "fecha": "19/12/2026 05:35",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/gossip/la-gran-familia-oem-guanajuato-celebra-la-navidad-y-brinda-por-los-exitos-alcanzados-en-2026-33580827",
+    "resumen": "La agradable posada la encabezó el director estatal, Oscar Reyes Rodríguez, quien expresó su orgullo y reconocimiento al personal de Irapuato, Salamanca, León, Celaya y Noticias Vespertinas, destacando su importante compromiso y labor diaria"
+  },
+  {
+    "prioridad": 3,
+    "titulo": "Alma Alcaraz acusa al gobierno de Guanajuato por falta de apoyos a personas con discapacidad",
+    "fecha": "19/12/2026 20:17",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/19/alma-alcaraz-acusa-al-gobierno-de-guanajuato-por-falta-de-apoyos-a-personas-con-discapacidad-174366.html",
+    "resumen": "La delegada de Bienestar, Alma Alcaraz, señaló al gobierno de Guanajuato por no concretar los acuerdos para entregar apoyos económicos"
   }
 ]
