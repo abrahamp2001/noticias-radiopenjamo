@@ -1,66 +1,45 @@
 [
   {
+    "titulo": "Dime cuánto ganas, qué debes, y te diré en qué estrato social está tu familia - El Financiero",
+    "descripcion": "Información publicada por El Financiero. Consulta la nota completa.",
+    "fecha": "20/12/2026 17:57",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdnNVWjduWXFnLVhLYlBHVjhscmdMTENCbElIMUhkRnhMSF9rajdGbVNCdDR5R3RYVnlmaVZRT2JGU3ZIVDl4VUV6UjBZVEVvU3Izb1lTZ2FsUzhpTm15b1hRMVRoNGtja1czVnVpX2x1bUYwYzFxdmZwejNQWGlQc2dOd3lfdGRLUXhYRVFEdDJBQk1CanJnOUlCck5iWGFFQXJ0OU1iMXpJTlM2dXpFVU82NnN6VGhfT2hVTl9NVmhCNVhuemNz?oc=5"
+  },
+  {
+    "titulo": "'Prian' será coalición en 163 distritos para elecciones de 2027 - La Jornada",
+    "descripcion": "Información publicada por La Jornada. Consulta la nota completa.",
+    "fecha": "20/12/2026 14:25",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOV92VVZ6NXZvaDBhSW5GN2NDbXZLTV9nUXlKR1lOYXZhZURHT24yUVBfQzR5TUNIaTlzTDRSamFRT3Z3TG4zR0hMVlhJd0tnbUM4YnpkZUNzcXJYWWFZZ1NOMktacHZlN3FyWVJvdllCajA1c08yN3BsVzlfcnZSSzR1czFncU5lX21yanlNdkY4NWVOdEdQY2lJd1FsNjE2dGZ3cXZVdGlqVjNhOTJVWS1haDZDcHc?oc=5"
+  },
+  {
+    "titulo": "Un Juez libera al director de seguridad de Malinalco detenido por Operación Enjambre - Sin Embargo",
+    "descripcion": "Información publicada por Sin Embargo. Consulta la nota completa.",
+    "fecha": "19/12/2026 04:39",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM3pNbkE3ejBBSTNKYU1ZdjBCUE4xU2xvN3VFbm1yY2sybDUtN29UME14elZKM2FaOTVzeEFOM2JRV0RxWU1ENVczV0JmVF90cE1Yb1VNMk1HaldUbHRKaFZmU2JualIyTTJQVXI4d1JicmVfd3dwOUZDZ0NteWtwREpvMjQycjRKaENLUWoyb1l4OXJ4TWxxOVlobHJOYVNtbmV6U3F3MVRoVjExb1BBSmRabXJScDNOYVFr?oc=5"
+  },
+  {
+    "titulo": "CJNG siembra minas en los campos de Michoacán; deja víctimas de guerra - El Universal",
+    "descripcion": "Información publicada por El Universal. Consulta la nota completa.",
+    "fecha": "20/12/2026 07:15",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNalcxbkZaTm5Rc1hhaVVzRTRUanhCY1B6dnVkd2t6cGoycmZFbG55eTNlV0hvaFVVWXljcmNSbTBfVEJWTmdFYkhBUHZqQTlwcXFDbk53QVVKY0RsemxSYmc3Z1F3dXhKdWVGUW02RmZjUExVa2dzRmpfS1l5anFOT1RnbmFlck41bWhHWTZ6R0VJVzJWc0ZYU2lQMTEyVWpHLVNCc3pUeVBhMGlGd2c?oc=5"
+  },
+  {
+    "titulo": "Desmantelaron laboratorio clandestino en Durango; esto aseguraron - Tiempo La Noticia Digital",
+    "descripcion": "Información publicada por Tiempo La Noticia Digital. Consulta la nota completa.",
+    "fecha": "20/12/2026 04:31",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR3hrQ1JUVUxnbDM1eUhoNHpGaWJvWlV3QUlNR3JnbDZ5T1dkQ21kOHVqS1FxYm9mdFhnMFZ6aG1ieXV3M3BhX3FrSGZJN3NqUllYTV9UYnU4OXpwZnp0VGtHdlE1LTZOVlNhNklsZEJDN044d2ZFazNsblNrR09GT0ZyTDdMSHhKTkpvRA?oc=5"
+  },
+  {
     "titulo": "El EZLN marcha y hace suyo el reclamo por los desaparecidos - La Jornada",
     "descripcion": "Información publicada por La Jornada. Consulta la nota completa.",
     "fecha": "20/12/2026 01:32",
     "imagen": "",
     "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdkx5Uy1RNnAzdWphZGZNLVBybHo3RTROb3hGVGsxRDdURm9KczFPS2VxNGFXLVdUM09HczZybWg2RVZJTnhoUUpfcmdOb3A5b2EwYkYzYmE0VDZFTTdidUlxX3VGR2QtdGRaTHZMdWhmYmNhUzFzN1E0eXZ4a2lnX0gzLTE1cHI3cGtpVmxMSWJkc2pHSHhkWk1nYTRjbWR3R0dqUGdLY3hMS0VETG1Ua1R4dWFmTVZKeG5iZXc3YXNBUm02Y2tYS0MwYkljZUNpUU1pUk5ETXZwaHNtbzdKNg?oc=5"
-  },
-  {
-    "titulo": "Tras contingencias, alertan por males respiratorios en Valle de México; los agravan frío y contaminación, dicen expertos - El Universal",
-    "descripcion": "Información publicada por El Universal. Consulta la nota completa.",
-    "fecha": "20/12/2026 08:27",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLWZnTkJ1MjAxVW5jUG9RQWFEQUx2Vkh3aU14T2x4QWUyNy1IMjVvQjFzYmtZbDJKalZNdllRYkJuSl9DTUVvNUlwX1NnNVF6OEFvYm80amlNS0p1N3lqVEdBeW03YzVHcTBXOWtZUnNKQUVPc2Q0S2E1b2htU0U2aV9Ia3JYOGJjNlByS3FrM3Zja1phRHZodkdaSzV2eDcxWE52UDVMT0FGRzYyRHQ3dGdBY2gzOFhnV2lod1JRY1B4YTBvckFpYXBLcUpJNnVHSXRRMEdDeE1La2w2NnBXaWY3aHFpVzBuWWZzdnR4TEQ?oc=5"
-  },
-  {
-    "titulo": "PRI y PAN van juntos en diputaciones federales: Forman alianza ‘México merece más’ para elecciones 2027 - El Financiero",
-    "descripcion": "Información publicada por El Financiero. Consulta la nota completa.",
-    "fecha": "20/12/2026 00:05",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNelBHQXR5YWR2dk15aU9zVEpjeXhUaVppNnhrRzltbHhuYTRzdEI4U2Q2ZXVtcW9wN2VvbWRxc3pYQ3k5dC1sZ1FUd1lkeWFFdzgwMDhZSzNjRk9UeEd6LTdiWUVXX29HMkdUdm0yM2l1ZlQ2THNvVE5VNVROT1M5Mmwxa21fYXFJNFdEUC0wVGFxR3VFUzNrcGJjeUs5NlRva0ZUaGtab3ZjTHhwU0w3RjBIalpNdVItYlQzMy1fSDNhQTdnRzJETUNPZ1Bwak5MVEo1enZRS0dLR1BVMktBNjJ2NjlHdw?oc=5"
-  },
-  {
-    "titulo": "CJNG siembra minas en los campos de Michoacán; deja víctimas de guerra - El Universal",
-    "descripcion": "Información publicada por El Universal. Consulta la nota completa.",
-    "fecha": "20/12/2026 07:18",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNalcxbkZaTm5Rc1hhaVVzRTRUanhCY1B6dnVkd2t6cGoycmZFbG55eTNlV0hvaFVVWXljcmNSbTBfVEJWTmdFYkhBUHZqQTlwcXFDbk53QVVKY0RsemxSYmc3Z1F3dXhKdWVGUW02RmZjUExVa2dzRmpfS1l5anFOT1RnbmFlck41bWhHWTZ6R0VJVzJWc0ZYU2lQMTEyVWpHLVNCc3pUeVBhMGlGd2c?oc=5"
-  },
-  {
-    "titulo": "Ya es oficial: Entran en vigor nuevas reglas de Banxico para transferencias por celular, ya no se necesitará la CLABE - El Imparcial",
-    "descripcion": "Información publicada por El Imparcial. Consulta la nota completa.",
-    "fecha": "20/12/2026 14:21",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSUtHZk40Ylk5RVFGR2lENS1BYy1iV2ZMVjdwQkxZYnVFTmRjWGJHbVVEcXBMczdjSEdhTW1TSmN2QlY3TE5hLXdfRlk3OHlycHRDVUtPd285NGw5ZWM0LW16U3pTUWxPeWNFUHVvUjNVYVo1akRPYk5DRTBaU1BRNTJCOGIzYk40djRJX3BKTUZaUzhVQzRWOVBacVJxbDJRWVZjai1kUFZDbVBaaUhWUmZpdVFYRmVPbkdXNG1BMlhhd2pqZHhrcHdTNUJBcVlKY1I4aHMzRm5tRnpzbnprcWRzN3Y3WlVyMkNkSHQxQmVWc1kw?oc=5"
-  },
-  {
-    "titulo": "El negocio del chantaje íntimo: Así operan las redes de sextorsión en México - El Financiero",
-    "descripcion": "Información publicada por El Financiero. Consulta la nota completa.",
-    "fecha": "20/12/2026 14:30",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUldteFh1bEVEQzFZOEVGVFJDUDZBNGJRbzd0cnl1bFN1aURhd295T1FkdGsybUl2VTJVdWhqSzJ4WXEzQlI1c3czcFgyRkVGWGJ4OUk2QmtjNjQ1cXlIXzMwckVfYWlEX1kxbkJyU3R6bWdiNy14TTZoR3psNkxRUmU3VW1PdGNsUTRZT3JRUHU0d2F0Q2FZdHp0c1BSRC1GOHhvejFURU9LV1p3enFabjJSRFVhM3dYOFU4YjBwejBPZW9ObkVj?oc=5"
-  },
-  {
-    "titulo": "Una semana después de desatar la tormenta, la ASF se va de vacaciones y pausa investigación sobre gobernadores - La Jornada",
-    "descripcion": "Información publicada por La Jornada. Consulta la nota completa.",
-    "fecha": "20/12/2026 14:18",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMnNjZVJjVlZfTmhpUkJ4V1owTjlxeXVMeXY3OHY2X2k5WEJwZVd5YnNWeHI2aXZmOUdNWVVMNC1wUWxkNFozbngtNUFicFRFaEx5QnFFWFFtb0hKRlhDRFhEdXR0MHVqS2RwR21haUt0MWd0VkE2cWdNOFhDVF9tZXJOeXhaWkZvUVgxN0hBVEVPTFNVTWViNHJUbnA5bHk2UDJvaVdoVGNXQXdsVVNHX3VCdk9LaFVETVJCOEhuemlWdnBUak1pZFhKOGR0M0wtbFc4NTVLNXhkb2pGRUFkYUdZQ1hmeTJzb3ZNM0pqVjFZazRoMm4w?oc=5"
-  },
-  {
-    "titulo": "¿Qué son los enterococos? Las bacterias que contaminan 14 playas mexicanas - UnoTV",
-    "descripcion": "Información publicada por UnoTV. Consulta la nota completa.",
-    "fecha": "18/12/2026 21:57",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdy1aOVVoWU5teU5kaGx6MXc5bFp2VW94OUhQQ1JJVFB0NXUzUjlaWlZnTWlpd01uWjNraWctTk1PdFhkNUFKYWpzeEgweVhTWmZDUTMtT2EtWko2U2duNXNIZGJTd2VBWGxsQmtOWjk0N1p3TFZfWDdUZGpjS2lGMnBuTE9BajBUbmg1Y0tqd2hvR0NHX1Nrb21pbGtTcDRGM2lr?oc=5"
-  },
-  {
-    "titulo": "Van 17 cuerpos hallados en Mazatlán por buscadoras - Tiempo La Noticia Digital",
-    "descripcion": "Información publicada por Tiempo La Noticia Digital. Consulta la nota completa.",
-    "fecha": "20/12/2026 13:17",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT0QzZ1M1OFJla2pUWnB4RFhPOWJ1SmZWelV0RlkxS212c19iQm9OUWxwbXRZUnlzUDNFQzB5V0lXVUlpRERXRWZyeGxfdnNFWmxIamZSTjRhYU5pR2RpZlJOdlFOcnNMSGFBaVhaeUR0T3JGZEJnNktRUnFkZDZaREFFY0lHamJQQWs0dlNlRDZEYnFtRlJLYzV4bG9CTDlvVl9B?oc=5"
   },
   {
     "titulo": "Alerta por río atmosférico en Sinaloa, Durango, Nayarit y Jalisco - La Jornada",
@@ -70,6 +49,27 @@
     "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOWk0alFlY3hma251VkJzMUV5a3BiUDZUbFN4LWh6UXFjV3o1VEgzNzFwdGxWR25lU0dOLU5nY1c1NW5RZVVRRlphbll5SVpKZUp3RXhLcUlvOHh5QmhNT0J3MEx1QWdxOWE3b1lKVjY3Q19KZHN2dTU0aDVfbUwzWWtGYkFWdFdjUTBrbmdUbHZxNXNWMzE5eFJTdjFkYTJlVXp2ZHQ1b0V1NGJ3Z0pvV2NtTFgzZFBa?oc=5"
   },
   {
+    "titulo": "Guadalajara anuncia becas de 10 mil pesos para jóvenes en 2027 - El Informador",
+    "descripcion": "Información publicada por El Informador. Consulta la nota completa.",
+    "fecha": "20/12/2026 14:52",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUlBhRHFKeXdzRFE3ajN1V3FvcmgwU3BpblE4VFpKNm5tcnJnYW5rNk4tUjNwRGJDRWJDM05UeDlqbDEwdlR0OUdqZ0lJZndKcncwMVExVEhEVzRaeHJ0UUVPS3VsWGQwbHF5eGRKaGVzdnB0eXBaUGNSXzJKSFVlTG5FZ2lLc05panliVF9hZHpFWUFGMHZtdW1nUElJSGowOFNKV0VremJsQ1RxTTZBa2RKOUZ2QQ?oc=5"
+  },
+  {
+    "titulo": "Una semana después de desatar la tormenta, la ASF se va de vacaciones y pausa investigación sobre gobernadores - La Jornada",
+    "descripcion": "Información publicada por La Jornada. Consulta la nota completa.",
+    "fecha": "20/12/2026 14:18",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMnNjZVJjVlZfTmhpUkJ4V1owTjlxeXVMeXY3OHY2X2k5WEJwZVd5YnNWeHI2aXZmOUdNWVVMNC1wUWxkNFozbngtNUFicFRFaEx5QnFFWFFtb0hKRlhDRFhEdXR0MHVqS2RwR21haUt0MWd0VkE2cWdNOFhDVF9tZXJOeXhaWkZvUVgxN0hBVEVPTFNVTWViNHJUbnA5bHk2UDJvaVdoVGNXQXdsVVNHX3VCdk9LaFVETVJCOEhuemlWdnBUak1pZFhKOGR0M0wtbFc4NTVLNXhkb2pGRUFkYUdZQ1hmeTJzb3ZNM0pqVjFZazRoMm4w?oc=5"
+  },
+  {
+    "titulo": "Se cumplió el sueño de Nealtican: racionan el agua en La Vista y Lomas de Angelópolis tras el cierre de los pozos - Diario Cambio",
+    "descripcion": "Información publicada por Diario Cambio. Consulta la nota completa.",
+    "fecha": "19/12/2026 23:16",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUJFNXdqZzdWWC1LNkNfcndnczQzdHdxekdrZUZONlpEOHIybW1HaGhEWjNJMEthQlNodjdlQzZpcHJpQmxvcXFIbFp6VkIzRDdTdWVPYnI1MFBvTEo1VEJvNzA3NlJwLU11bVhmaGtNYnRvUkM0UWY5VE90TnhaVXdIUnZ0LVE4TC1OSlVJNG1Ua2lsYW0yMlVfeFAtMXJ0eXBtZ2NnX2NQQjA?oc=5"
+  },
+  {
     "titulo": "Díaz-Canel: enfrenta Cuba las más serias amenazas de EU en 70 años - La Jornada",
     "descripcion": "Información publicada por La Jornada. Consulta la nota completa.",
     "fecha": "20/12/2026 10:00",
@@ -77,11 +77,18 @@
     "enlace": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04M25FdXpjTDZXWV9Xam80VDlVeUJBZmVSVFBQUS04U29kdmhKX2VYMm5ILXFFMGNaMHp1bVNtNExrZ295OVpacGZuWGVveVIzaEhRa1NvbXZidmVkc3lpellR?oc=5"
   },
   {
-    "titulo": "Estados Unidos mata a 4 personas en un nuevo ataque a una narcolancha en el Caribe - López-Dóriga Digital",
-    "descripcion": "Información publicada por López-Dóriga Digital. Consulta la nota completa.",
-    "fecha": "20/12/2026 04:14",
+    "titulo": "Esperanza por la tregua entre Rusia y Ucrania: ¡que las armas callen de verdad! - Vatican News",
+    "descripcion": "Información publicada por Vatican News. Consulta la nota completa.",
+    "fecha": "20/12/2026 12:26",
     "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSGhWOVRtU1lNQUI0WUVLTHlxZzR6dUhGb29IcVgzNW1UaHptY3B3eDFVR3I3RkN6Z1hxS2pNS1dIWURaWUotN2RpamoyWTZNUHZpNkJYd0RWTkFOQnFud3d6WG11cFRVbGZ2b0lsVDM2WXg0VnNKdzIwNU5rSTZOWk9kaC1tVDJvQ0tpN19DYTZJMTJndjhpbDhSMFNLOGRqdlNRTG4tdG0zdGpPZVkyMXlCTFBkZFFRNWdHN1hR?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3ZNcFhqaWoxdnhDc3hmTi03U29WM1ZkQnJrMERuSE5RMkpRM21YUHVtekJmS0JXNkVoTGZRa1N2QWphekdmMGNUV0VUZU40LThDT1pHUDdPdkpMYi04cHNaeFBhdjB1SG0xdzBJUnVoV2Z5QWtpTkRTZ24wSTFDUVRkTlM2WmxaRXRvdmJ1OWJ3d1RWd1I0X2gxLUNyMTdRNzVhdGlZcDVoV0E?oc=5"
+  },
+  {
+    "titulo": "Benjamin Netanyahu mantendrá lucha contra el nuevo gobierno en Israel; miles lo respaldan en calles de Tel Aviv - La Jornada",
+    "descripcion": "Información publicada por La Jornada. Consulta la nota completa.",
+    "fecha": "19/12/2026 21:23",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSDdvR2R6VGhmQnlTa01mZzJoMWRHcURnZmVtVHJGUy1vVmw1d2U2alNEcDkzaFFaenAxdURQNGJHbWlhR2xjWXBybzRybXFFeUgzMW5tMWo0WnZ6MlF5RDFPaVBKaVVDS185VmRUQzdkR2x6VnhRaE1kMUwyalNsUnREZHdWYm1CTjdfYURsa1RjVzFxcS1TYktuQ2tTdVFqcGY3UF9pQUgzcE9oTUxualNkOHNOWC1FMVlBSE9KY0pyRnR0QjBLa2YwU2htakI0?oc=5"
   },
   {
     "titulo": "Tom Homan: “Tenemos que detener a más gente”; advierte que los operativos continuarán - Univision",
@@ -91,20 +98,6 @@
     "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQnlzYWZDWkhDRFpsc0VpUWZoNjlYRjRsTVptUFJvcHpBX0tLeEJ6aWFCVno3ZTk4QTUzdHhfZTFHdTJnOV9TRGZONXBZZFRzTFA4SmN0d1RlOEpVV1VMZmo5OFdNejYtak1FUzNJemk3UTJNbWZWZTk5Z2JHWEg2dlk3bE1EMnB3TS10bC1yU2tHOUFTRVpKaENJZTZDMzBlTTQ2ak41aXRGXzhaUWppRW5KazN4M2JHTjJrWjY4cGtYb3E5eS16cUlCR28yeExmTEpva3EtSnZrMmV0UkMxVXpmbHVTQ2FsSGhRbWNHN1l1V1NnQTVMZQ?oc=5"
   },
   {
-    "titulo": "Nuevo golpe a un símbolo de Putin: drones ucranianos atacaron el puente de Crimea y cortaron el tráfico de trenes - Infobae",
-    "descripcion": "Información publicada por Infobae. Consulta la nota completa.",
-    "fecha": "18/12/2026 10:40",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdmVGaWtZQ050QVdkcmc3a1lINTRMZERsdTR6cXRIYThsdF8xQVFQNmEzYVVFM1VOZDQ1aXB3cE9rN0djRDlsWlFQLS1ySC1CRS1mUllPWEZ2QnJGQWFTaEVlX3JrSEd0TVVDaDFrVURZNjhXMW0xMV9qY2lfZEtWNEJ0bjUwWVZMRTZ0c0FUV1VWcU9fRkIxMlF2OGR2aXROeDRkdWJvTnlsSTRPMEc3ZUttWjl6anc3YXZ6ekVQOXhFN2NRV2txTG5DVl9xTWVTT1dpR0dQZUxjRlcteURuVTVRR1R4VjczRGxkMkt4YTFDM1Ry0gGPAkFVX3lxTE51NmhTS3NQelltQlI3ZGE1NTVQZ1o5TUtOTDhhNVVNWENESmwwalhrV3V0QkdXeEQwQTU3cVZpbnd1NXA5UnpPZVVYYkI2VjNyS3hoZ1BtNnFtX3FfOFpJRGxKWncyc01UNUtHUGJJZlo5d2JvcUtvblN6Y0Z0eENOMUZ3cWJjVl9iNDBDdEhfT3dyekl6OHR5Q0FTdnNvY1FTUS1GMGVHd1FYVWlwTUg1Q2N4aDg1MzhUWTNTMjJMTi1veFp6SUpGN1BheVc4ZFRYanNPaFlqMWMzR2tROG1rczZCZkkwN2h3VHlTUkNVeVhER090V1FtdFNkX2E2bDJ6UHhSUW5sRFp2T09iSE0?oc=5"
-  },
-  {
-    "titulo": "Precio del dólar HOY sábado 19 de diciembre de 2026 en México: ¿Cómo está el peso mexicano en el tipo de cambi - MILENIO",
-    "descripcion": "Información publicada por MILENIO. Consulta la nota completa.",
-    "fecha": "19/12/2026 14:45",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNODZBbl9ORjQ3Q0IyNUV3aUVtcFRwRjZ0aExCQnVfd0NlOGpTRlF6STNvY0IzSWpHZFNzS1dia3hWRHhzdTJBQUR6dUVSQm50Q0M0MDVoWExVbVA1VUxFMUF0a0Z3aGRiaVRzVHlqOFFpQVh4ZVZyR2g1bzBXZ2lmbjlwZ09ETGtSaFBjZW03VE9yNFYwRUppOW8wMC1kcS120gGgAUFVX3lxTE1ud19Xa3BnRi15dWd5dVRRMDhjb0dDSmtmdHNnYmlZSTNXVVVWTUt3ZC1PYTJhYzBhNExscmM3V0xzSHF4NTdMOUJhY245MFFDam5sdW1ycG5tcmpQckdBNnJwdnA3MV82a2lTWjZZME9DekhuSktJMGxzVlVmei1FQUUySHYzZDZMVGlWWnhMS2hrZ2cwcEtqeXpXaHhCdTQ?oc=5"
-  },
-  {
     "titulo": "Mientras los mexicanos compran en masa los tenis urbanos Nike Air Force 1 o Adidas Samba, en China los tenis favoritos de la población son Li-Ning Way of Wade y Anta KT de producción nacional - InformaBTL",
     "descripcion": "Información publicada por InformaBTL. Consulta la nota completa.",
     "fecha": "16/12/2026 22:06",
@@ -112,18 +105,32 @@
     "enlace": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQeTAyNXJOaGNxVXktYXJIRnBRQjJxWEdnemJjbWhuVzNraFQ4T3VGSEZoN0dDNldNeGNTeE5hcFZLT2hCWGdFYlBxdVBrWmVpV2RzajF4SGpmUXdOOUR2WVhZVm9jRFFLMTlWNVFYQ3dNTXhoWTY4Zy1VN2R6MHExTm1tYjVKME93NVBkMkRob3hPX2ZVTTNlcVhfYjR6cm5BbldJTURrQ2RzdmJXb2NlWmNxcjlqS1pycldTLVZpRXVUWG9sU2hoQkhGeW51RTRKcmJUeWpuSzZETUVhRUJLMlJ2SFNScDVNUmh0TzgxRnI0eFlndV9oSy1ld1dadnZqcVIxcXNRMU9HVWtOUW5pTnlMZ2loc3Z4X09FNkNQT0lReXd3cHM2VnBDQnpTckxHd2RMWXYyVy13TjVES1BV?oc=5"
   },
   {
-    "titulo": "Se desprende Foster de The Fountains at Farah - El Diario",
-    "descripcion": "Información publicada por El Diario. Consulta la nota completa.",
-    "fecha": "19/12/2026 12:00",
+    "titulo": "VIDEO: Trepó a cofre para evitar fuga tras choque en la Gómez Morín🎦 - Puente Libre",
+    "descripcion": "Información publicada por Puente Libre. Consulta la nota completa.",
+    "fecha": "20/12/2026 15:26",
     "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcWZ2VHY3S2R1NmMxakdxSzRGTXhyV2JNVUJ2d3FLX0VHTWtJb1lHUkk0YmRQOGQxY1d6djBSU1o4SU5rbnBlWDA2MkEwS3pyT2dpRzNqQ2RLNFpvQkRqQXJFMVBfMlFEOEN3dXNQM01xbE13TkQxRUhBbHExdGRZYWxJdUk1RlJlOF9IVkpNMXg5OTBhRTRIMWNfNEnSAaIBQVVfeXFMTzZScDFkYUdyaUY4NUpGcnNWZmtKbHFhN0FrZFdRWWNiN2M3VHZGMkJQRktRRVFpSHpFajFZS3lCakdpSURpVUtGOHpySFJmQTI1VkFBdkNLR1R1cElPY29BcHVBQzZyUXhOcXBVcUZSaUc3bG9CeUF3VjgtRTU4UmwwSFE1QmFwTk8wb1d1d2pucm80MkVZb1JGQ1VTcEZsMS13?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSUJfd2NTSTBLVVNUYzJVYTNyRlJQMVNuNU1JMTYwTlhpUTlMRHlwUzRxQ25mdElrU3N6ZHBMUGZnOXdsbUt4aVJjWlpKeV82THd1UlRrQlN5WEtaV3lmYTJBVE0wZDFZamUwdWN0MUZWN1ZvM3Q5cTdfUkRDYW9odmxZZEJSNWM1QnNPdXZmM08zM0tEaGpSSHZOSElqYkxsenF0Z2ZDY1ZQdmVVYU9jRy1Da1g?oc=5"
   },
   {
-    "titulo": "Liverpool remata tenis Adidas al 50% de descuento; hay modelos deportivos y casuales para adultos mayores - Radio Fórmula",
-    "descripcion": "Información publicada por Radio Fórmula. Consulta la nota completa.",
-    "fecha": "17/12/2026 22:49",
+    "titulo": "Precio del dólar HOY sábado 19 de diciembre de 2026 en México: ¿Cómo está el peso mexicano en el tipo de cambi - Milenio",
+    "descripcion": "Información publicada por Milenio. Consulta la nota completa.",
+    "fecha": "19/12/2026 14:45",
     "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUXhiTGJUV3hxeUktbnRKQ2Z6b0dGdWM2NzNMdEIzWFVnaUpxN1JUSGRGbWJmalVST0YzRUpJTWYwUy1JSGlUY3AyMG15TFFESVBnMzFnM1hLWEVuemRJb2MxU1Q4RkpvanZ2RmRGZ0dRR28telBadEF4LXlhVF81X0taTU9RWW1fc3owRXJSbFZ6clhEWmd0LThSUmdZMlNONmluVW1yOEJkNElIVHBBNEFzdV9PbElWcnVLeFUyazN1a0ZOX3UtLTRITmpLZkcxVVJEYVhvQnBubGstUUg4YXJQWGNDaVR1SFVQU3VVVUxGS2E0am82V0VqWDZId9IBgwJBVV95cUxQZk5qb0t5cFYzVXZZZGg5TEI5RWdVTklER3dQVVNvTkJueHM0MVZmaWUtQ1lVTjVZSldIUE41Vjg3ckJESmNJb09xX0Q3b2x1NFVRNkJ3bkd5MVhqRWlHR2ZVa3IzcEZYWWNkS3NYZTM3SUo4WGxGOWl2ZE04SF9TNXQ4eExDNkphVjJtY0FfMm9CaVp4a0ZGTUJ1X0VVQnhTU1d5eEduZ2YtOUoyM1BMMXYxN1E2cUduaUNQTy0ybVJuSUFyb2ZuTE5ESmFyWUNBcGgxeklESjJCWV9QT2wxVjNUc3VfSk4yZTdwcXFTSTFMVktid1dRbl9NeWwtb2RpakZv?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNODZBbl9ORjQ3Q0IyNUV3aUVtcFRwRjZ0aExCQnVfd0NlOGpTRlF6STNvY0IzSWpHZFNzS1dia3hWRHhzdTJBQUR6dUVSQm50Q0M0MDVoWExVbVA1VUxFMUF0a0Z3aGRiaVRzVHlqOFFpQVh4ZVZyR2g1bzBXZ2lmbjlwZ09ETGtSaFBjZW03VE9yNFYwRUppOW8wMC1kcS120gGgAUFVX3lxTE1ud19Xa3BnRi15dWd5dVRRMDhjb0dDSmtmdHNnYmlZSTNXVVVWTUt3ZC1PYTJhYzBhNExscmM3V0xzSHF4NTdMOUJhY245MFFDam5sdW1ycG5tcmpQckdBNnJwdnA3MV82a2lTWjZZME9DekhuSktJMGxzVlVmei1FQUUySHYzZDZMVGlWWnhMS2hrZ2cwcEtqeXpXaHhCdTQ?oc=5"
+  },
+  {
+    "titulo": "Se disparan denuncias vs financiadora automotriz - El Diario",
+    "descripcion": "Información publicada por El Diario. Consulta la nota completa.",
+    "fecha": "20/12/2026 12:00",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMjNQUDhldURwbWRkRE9MVnFnQXVQOEhSOXg2WEVwb0RvZ1lMTGg5QnBPb2RiTjQxX3BFRE9jN184QWhTOVVyNGtQVWRpc3ZLZjBySzBMblJick9sZXpMTTR3Q0NwNTVROHZkNnZUV0xwUmRYdUxEOFZzbU5UdmowelJiOE1IVVVLWUw3UUVxdnJxT0JBUXB2Nkl2NmtFZzTSAaQBQVVfeXFMTWk3Nlh4TGE5V3dvb2QxUnB5cDF0UzM5dWpFYkl1SEo3TkZnYi1pNWJrWTZDODJlR2lVVzdWdm5NR3Bodi0zUkNEUUU0MXBsMUZGdVdMNGltZ19DRk5fZkJEUy1zaktXOXh2LXdiQ2ZQcmFNbzhRN1JKU3NMTC1RVXkxeEpudEN3b185UWxwSVFsRUVVcDVMUjc5VEI4VzRhc1JlVlk?oc=5"
+  },
+  {
+    "titulo": "La Epic Games Store lanza su cuarto juego gratis de Navidad: Disponible ahora por 24 horas - Generacion Xbox",
+    "descripcion": "Información publicada por Generacion Xbox. Consulta la nota completa.",
+    "fecha": "20/12/2026 15:16",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaEdZQ1BvQ0U1aUdCWkYzWUZWSkx5clNucGl0V21IQzFLODN5TEhTaVliNWpwS2ptalBPS0pXenNuU2ZLMVYtdy1iMjd1RG1ZbzMwSVBjcTVtVWRpVGdERHV5Z1k3VXFlWldwd05SbFRPR09lcm5VOC1LZDVEakJhZS1JN0w3SllQN0ltRzlzMUtsWk9kRnlqQU9XQjh6TEh6TDN3NXdZdi1lcmxsUE1DeG9uSWZRWFJ2?oc=5"
   },
   {
     "titulo": "¿Un ‘Chernóbil de la IA’? Exinvestigador de Google advierte de un posible desastre por falta de controles - El Financiero",
@@ -131,12 +138,5 @@
     "fecha": "19/12/2026 19:07",
     "imagen": "",
     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcFR0Y0xwUkMwdTZzQXI2MXREYUMyTXVyX0Q4ZlNIRHZOeUYtcUg2TXJZVVNuNnhETzdXbVF2QmR1cDN6blhIZHE0Y0VHd0VLVTBxVGJpLVdHd1NDOHJJOERlLW40WE13RHNQMjBPVFRRd0txallSeTJERjZKSko4OXFVRHJ3SGdVS0FteXcwcHREZ3h3cDlYSXM4TjdIeEdaaEk5NlQzVFp5MW9keTJnb1NjZEhyNHVFNFZCWENXSFJEckFZNzVqS1FDN09aVm8wSUFJVnplT3A2dUlXYUJSajhSbmVidw?oc=5"
-  },
-  {
-    "titulo": "Estrella de Belén no encaja con ningún objeto celeste natural, concluye análisis de 529 millones de órbitas - La Jornada",
-    "descripcion": "Información publicada por La Jornada. Consulta la nota completa.",
-    "fecha": "18/12/2026 02:28",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQLXgyLUFuUzBWVk9sMV9sY0loajZQTEVQMU5UUVhBa01EYTA0cDNMcHdMMGIwVkFERmg0WFBQSm9manBqSmI0YVlualBXSkZJZlNxaVZwWWZ5NTVEcDdJeXh3Vjl3eTF6bGdCeW5qY0std2ZvQWE1OUhEWlVRa1RSRkdXc1NsR2NuNVloSk1ybWg5a1N3dmxaSEpfaFZ2MS1wOGRlMHpEcExiSV96QW9BSGRzdXlnV1ZTcUVFVjkzNmFCemt5VUVuWTlwSDlyeG55Z1VNdEVSaWx6YVJfNm1oOU1QQWZ2d2FoTkt4OVJtVnJQaVdo?oc=5"
   }
 ]
