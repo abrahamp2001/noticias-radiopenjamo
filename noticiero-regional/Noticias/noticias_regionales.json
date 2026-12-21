@@ -1,6 +1,22 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Ataques armados y enfrentamiento entre civiles y policías dejan 5 muertos y varios heridos en Pénjamo",
+    "fecha": "20/12/2026 15:21",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/20/ataques-armados-y-enfrentamiento-entre-civiles-y-policias-dejan-5-muertos-y-varios-heridos-en-penjamo-174397.html",
+    "resumen": "Sin un posicionamiento oficial de los hechos registrados en Pénjamo, la alcaldesa señaló la coordinación estatal y federal para atender la seguridad"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Pénjamo, “competencia abierta” a la candidatura del PAN",
+    "fecha": "20/12/2026 14:17",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/penjamo-competencia-abierta-a-la-candidatura-del-pan/",
+    "resumen": "Pénjamo, Guanajuato.- Pénjamo, uno de los municipios más grandes del suroeste de Guanajuato, tendrá una contienda interna mixta en Acción Nacional, es decir, hombres y mujeres podrán aspirar a la candidatura a la presidencia municipal. Según los criterios de paridad aprobados por la dirigencia nacional, en Pénjamo la definición a la candidatura a la presidencia …"
+  },
+  {
+    "prioridad": 0,
     "titulo": "En Abasolo, el PAN reserva la candidatura a la alcaldía para una mujer",
     "fecha": "20/12/2026 12:51",
     "fuente": "Notus",
@@ -9,19 +25,27 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Fallece ‘Miguel Vidrios’, pionero de los bomberos de Abasolo",
-    "fecha": "19/12/2026 15:12",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/fallece-miguel-vidrios-pionero-de-los-bomberos-de-abasolo/",
-    "resumen": "Abasolo, Guanajuato.- La comunidad abasolense se encuentra de luto tras la partida de Miguel Ángel Cruz López. ‘Miguel Vidrios’, como era conocido, es recordado como uno de los iniciadores en la atención de emergencias en el municipio, además de haber sido candidato presidencial por parte del PRI. A través de un mensaje de despedida, instituciones …"
+    "titulo": "Entregan calle con empedrado en La Atarjea en Pénjamo; beneficia a 125 habitantes",
+    "fecha": "20/12/2026 09:46",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/entregan-calle-con-empedrado-en-la-atarjea-beneficia-a-125-habitantes-33681195",
+    "resumen": "La presidenta municipal de Pénjamo, Yozajamby Molina Balver, encabezó la entrega de 224.25 metros lineales de vialidad en el tramo de Emiliano Zapata y Benito Juárez, entre Avenida del Trabajo y Francisco Villa"
   },
   {
     "prioridad": 0,
-    "titulo": "Investiga Fiscalía posible reclutamiento de un penjamense para combatir en la guerra entre Rusia y Ucrania",
-    "fecha": "20/12/2026 10:28",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/investiga-fiscalia-posible-reclutamiento-de-un-penjamense-para-combatir-en-la-guerra-entre-rusia-y-ucrania/",
-    "resumen": "La Fiscalía de Guanajuato investiga presuntos casos de reclutamiento mediante ofertas de empleo engañosas; un posible caso en Pénjamo aún está por corroborarse."
+    "titulo": "PAN reserva para mujeres 11 distritos locales en Guanajuato",
+    "fecha": "20/12/2026 14:45",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/pan-reserva-para-mujeres-11-distritos-locales-en-guanajuato/",
+    "resumen": "León, Guanajuato.- El PAN en Guanajuato postulará solo a mujeres en 11 de los 22 distritos locales de Guanajuato en la elección de 2027. En los otros 11 distritos, hombres y mujeres podrán competir por la candidatura; Irapuato y Pénjamo serán para mujeres. En el caso de Irapuato sus dos distritos locales, el 11 y …"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "¿Candidato o candidata? del PAN en Manuel Doblado",
+    "fecha": "20/12/2026 14:26",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/candidato-o-candidata-del-pan-en-manuel-doblado/",
+    "resumen": "Manuel Doblado, Guanajuato.- En Manuel Doblado, la candidatura de Acción Nacional a la alcaldía no estará reservada para ninguno de los dos géneros. Así que Diego Castellanos, Blanca Preciado, Artemio León, Selene Ruiz o cualquier otro u otra panista pueden buscar la candidatura. Entre los criterios de paridad que aprobó la Comisión Permanente Nacional del …"
   },
   {
     "prioridad": 1,
@@ -33,33 +57,49 @@
   },
   {
     "prioridad": 1,
-    "titulo": "Hombre muere atropellado en la carretera de Purísima a Manuel Doblado; motociclista queda grave",
-    "fecha": "19/12/2026 14:56",
+    "titulo": "Posada Navideña reúne a trabajadores municipales de Huanímaro",
+    "fecha": "20/12/2026 09:57",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/posada-navidena-reune-a-trabajadores-municipales-de-huanimaro-33681556",
+    "resumen": "La presidenta municipal, Laura Villalpando Arroyo, reconoció la participación de los trabajadores del Ayuntamiento y de las distintas dependencias, a quienes expresó sus deseos de Feliz Navidad y un próspero Año Nuevo"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Detienen 62 personas en una semana durante operativos en Irapuato",
+    "fecha": "20/12/2026 15:17",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/detienen-62-personas-en-una-semana-durante-operativos-en-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- La Secretaría de Seguridad Ciudadana informó los resultados de los operativos realizados durante 7 días en Irapuato, en el que fueron detenidas 62 personas, 30 por su probable participación en delitos y 32 por faltas administrativas, además de 23 vehículos por robo, dos pistolas y 121 dosis de droga. Entre las detenciones destacas, …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Se ‘inunda’ el Mercado Hidalgo de Irapuato",
+    "fecha": "20/12/2026 14:02",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/se-inunda-el-mercado-hidalgo-de-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Un comerciante del Mercado Hidalgo de Irapuato reportó que las lluvias de este domingo provocaron una “inundación” al interior del lugar. El comerciante mencionó que el agua ingresó a varios locales y afectó mercancías, de acuerdo con su testimonio ocurrió porque los trabajos de rehabilitación del techo quedaron sin terminar en una de …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¿Sin planes para estas vacaciones? Zoológico de Irapuato abrirá diario durante la temporada",
+    "fecha": "20/12/2026 13:37",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/19/hombre-muere-atropellado-en-la-carretera-de-purisima-a-manuel-doblado-motociclista-queda-grave-174352.html",
-    "resumen": "Los hechos ocurrieron alrededor de las dos, de la madrugada cuando un hombre de 42 años caminaba por la carretera de Purísima del Rincón"
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/20/sin-planes-para-estas-vacaciones-zoologico-de-irapuato-abrira-diario-durante-la-temporada-174391.html",
+    "resumen": "Durante el periodo vacacional, el parque de Irapuato anunció la extensión de su horario para que los visitantes puedan acudir de lunes a domingo"
   },
   {
-    "prioridad": 1,
-    "titulo": "Arrancan pavimentaciones en Cuerámaro",
-    "fecha": "19/12/2026 14:37",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/arrancan-pavimentaciones-en-cueramaro/",
-    "resumen": "Cuerámaro, Guanajuato.- El Gobierno Municipal de Cuerámaro inauguró la primera calle intervenida mediante el programa estatal Manos a la Obra, mientras que otras siete obras continúan en proceso en el municipio. El alcalde Humberto Hernández Martínez informó que los trabajos se realizan en coordinación con el Gobierno del Estado y la Secretaría del Nuevo Comienzo, …"
-  },
-  {
-    "prioridad": 1,
-    "titulo": "Inician construcción de drenaje sanitario en calle de Cuerámaro",
-    "fecha": "19/12/2026 13:24",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/inician-construccion-de-drenaje-sanitario-en-calle-de-cueramaro/",
-    "resumen": "Cuerámaro, Guanajuato.- Comenzó la construcción de la red de drenaje sanitario en la calle Jesús Enríquez, en Cuerámaro, obra que será financiada con recursos del municipio, así lo informó el alcalde. De acuerdo con el presidente Humberto Hernández Martínez, la obra busca atender las necesidades de saneamiento de las familias que viven en esta zona, …"
+    "prioridad": 2,
+    "titulo": "¿Qué elementos debe llevar un nacimiento?",
+    "fecha": "20/12/2026 13:14",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/que-elementos-debe-llevar-un-nacimiento/",
+    "resumen": "Irapuato, Guanajuato.- Giovanna, comerciante de la Plaza del Comercio de Irapuato, compartió qué elementos puede llevar un nacimiento navideño y estimó que uno pequeño, pero bien elaborado, puede costar alrededor de 3 mil pesos, sin embargo, aclaró que el gasto depende del tamaño y la cantidad de elementos que cada familia quiera incluir. Paisajes, cascadas …"
   },
   {
     "prioridad": 2,
     "titulo": "Irapuatense en situación de calle en la frontera, busca a su familia",
     "fecha": "20/12/2026 11:58",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/irapuatense-en-situacion-de-calle-en-la-frontera-busca-a-su-familia/",
     "resumen": "Irapuato, Guanajuato.- Considerado como “perdido en la frontera” el irapuatense Gregorio Almanza Alvarado, de 55 años busca reencontrarse con su familia después de 26 años. El hombre es originario de Rancho Arandas y lleva 26 años desde que salió de su casa en “busca” del “Sueño Americano” y sólo quedó en las calles. Gregorio vive …"
   },
@@ -67,7 +107,7 @@
     "prioridad": 2,
     "titulo": "Desfile navideño en Irapuato provocará cierres viales este domingo; conoce las calles afectadas",
     "fecha": "20/12/2026 11:38",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/desfile-navideno-en-irapuato-provocara-cierres-viales-este-domingo-conoce-las-calles-afectadas/",
     "resumen": "Irapuato, Guanajuato.- Este domingo 20 de diciembre se realizará la quinta edición del desfile navideño “La Magia de Santa 2026”, por lo que se implementarán cierres viales en distintas calles y avenidas de Irapuato. De acuerdo con la información del Gobierno Municipal, las restricciones a la circulación están contempladas de las 5 de la tarde …"
   },
@@ -75,7 +115,7 @@
     "prioridad": 2,
     "titulo": "Denuncian nuevamente descargas de aguas residuales en camino a Draxton y Evercast, en Irapuato",
     "fecha": "20/12/2026 11:16",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/denuncian-nuevamente-descargas-de-aguas-residuales-en-camino-a-draxton-y-evercast-en-irapuato/",
     "resumen": "Irapuato, Guanajuato.- A través de una publicación en la página de Facebook Malvas Irapuato, ciudadanos denunciaron nuevamente la presencia de agua sobre el camino Prolongación 5 de Mayo, en dirección a las empresas Draxton y Evercast. De acuerdo con el señalamiento, durante los últimos días han observado que el camino vuelve a permanecer mojado, presuntamente …"
   },
@@ -83,7 +123,7 @@
     "prioridad": 2,
     "titulo": "Boiler encendido durante la noche provoca incendio en una vivienda, en Irapuato",
     "fecha": "20/12/2026 11:06",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/boiler-encendido-durante-la-noche-provoca-incendio-en-una-vivienda-en-irapuato/",
     "resumen": "Irapuato, Guanajuato.- Un incendio en una casa habitación movilizó a elementos del Cuerpo de Bomberos hasta el fraccionamiento Godai Living Residencial, luego de que se reportara fuego al interior de una vivienda. De acuerdo con el reporte, el incendio se habría originado en un boiler que permaneció encendido durante la noche, lo que provocó que …"
   },
@@ -91,7 +131,7 @@
     "prioridad": 2,
     "titulo": "Chocan contra poste de CFE y camioneta termina incendiada, en Irapuato",
     "fecha": "20/12/2026 10:56",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/chocan-contra-poste-de-cfe-y-camioneta-termina-incendiada-en-irapuato/",
     "resumen": "Irapuato, Guanajuato.- Una camioneta Jeep de color gris terminó prácticamente destrozada y envuelta en llamas luego de impactarse contra un poste de la Comisión Federal de Electricidad (CFE), durante la madrugada de este domingo. El accidente ocurrió sobre la calle Hidra, entre avenida Guanajuato y San Roque, donde el fuerte choque provocó que un poste …"
   },
@@ -105,58 +145,18 @@
   },
   {
     "prioridad": 2,
-    "titulo": "Futbol Máster 50 en Irapuato: preparan nuevo torneo para arrancar en 2027",
-    "fecha": "20/12/2026 06:43",
+    "titulo": "“Me da tristeza ver a jóvenes como actores de esta violencia”: obispo de Irapuato",
+    "fecha": "20/12/2026 09:10",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/deportes/futbol-master-50-en-irapuato-preparan-nuevo-torneo-para-arrancar-en-2027-33678668",
-    "resumen": "Ya hay seis escuadras que se han acercado para solicitar integrarse a la competencia"
+    "url": "https://oem.com.mx/elsoldeirapuato/local/me-da-tristeza-ver-a-jovenes-como-actores-de-esta-violencia-obispo-de-irapuato-33680332",
+    "resumen": "En vísperas de Navidad, Enrique Díaz Díaz llamó a revisar qué está fallando en la educación y formación de las nuevas generaciones; también pidió proteger los procesos electorales de la intervención de grupos de poder y planteó que la paz no se construye mediante la violencia ni la venganza"
   },
   {
     "prioridad": 2,
-    "titulo": "¿Te quedaste sin luz en Irapuato? Camioneta derribó un poste de la CFE y terminó en llamas",
-    "fecha": "20/12/2026 06:34",
+    "titulo": "Irapuato está listo para tener un museo de talla mundial, asegura Gloria Cano de la Fuente",
+    "fecha": "20/12/2026 09:03",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/te-quedaste-sin-luz-en-irapuato-camioneta-derribo-un-poste-de-la-cfe-y-termino-en-llamas-33678653",
-    "resumen": "El accidente ocurrió durante la madrugada del domingo en la calle Hidra, entre avenida Guanajuato y San Roque"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Llueve en Irapuato: Autoridades emiten recomendaciones ante lluvias y descenso térmico",
-    "fecha": "20/12/2026 03:34",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/lluvia-y-frio-en-irapuato-autoridades-piden-extremar-precauciones-ante-el-descenso-de-temperatura-33676666",
-    "resumen": "Las autoridades exhortaron a la población a mantenerse informada mediante canales oficiales y utilizar responsablemente los números de emergencia 911 y 072"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato: entre charales y peces gordos",
-    "fecha": "20/12/2026 03:07",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/analisis/irapuato-entre-charales-y-peces-gordos-33676426",
-    "resumen": ""
-  },
-  {
-    "prioridad": 2,
-    "titulo": "De una pequeña capilla al templo de San Juan Bosco: así comenzó la historia de los salesianos en Irapuato",
-    "fecha": "20/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/de-una-pequena-capilla-al-templo-de-san-juan-bosco-asi-comenzo-la-historia-de-los-salesianos-en-irapuato-33673296",
-    "resumen": "Ha sido un lugar formador de jóvenes y un referente de la religión en Irapuato"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Lorena Alfaro busca terminar su administración sin dejar obras inconclusas en Irapuato",
-    "fecha": "20/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/lorena-alfaro-busca-terminar-su-administracion-sin-dejar-obras-inconclusas-en-irapuato-33668611",
-    "resumen": "La alcaldesa adelantó que durante los primeros meses de 2027 el municipio devolverá a Japami los 150 millones de pesos solicitados para reparar calles y proyecta cerrar su gestión con una deuda de 175 millones"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Reglamento de mercados de Irapuato tiene 43 años sin actualizarse",
-    "fecha": "19/12/2026 19:39",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/19/reglamento-de-mercados-de-irapuato-tiene-43-anos-sin-actualizarse-174362.html",
-    "resumen": "El reglamento de mercados de Irapuato cumple 43 años sin una actualización integral. El Ayuntamiento mantiene en revisión un proyecto"
+    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-esta-listo-para-tener-un-museo-de-talla-mundial-asegura-gloria-cano-de-la-fuente-33680329",
+    "resumen": "El recinto permitiría gestionar exposiciones internacionales, atraer visitantes y abrir más espacios para los artistas irapuatenses"
   }
 ]
