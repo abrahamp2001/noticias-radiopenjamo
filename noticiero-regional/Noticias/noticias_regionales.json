@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "PAN reserva candidaturas para mujeres en 24 municipios y 11 distritos de Guanajuato; Abasolo y el distrito de Pénjamo, entre ellos",
+    "fecha": "20/12/2026 17:30",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/pan-reserva-candidaturas-mujeres-guanajuato-abasolo-distrito-penjamo/",
+    "resumen": "El PAN reservó 24 candidaturas municipales y 11 distritos locales para mujeres. Abasolo y el Distrito XVIII de Pénjamo figuran entre ellos; la alcaldía de Pénjamo será de participación mixta."
+  },
+  {
+    "prioridad": 0,
     "titulo": "Ataques armados y enfrentamiento entre civiles y policías dejan 5 muertos y varios heridos en Pénjamo",
     "fecha": "20/12/2026 15:21",
     "fuente": "Periódico Correo",
@@ -33,11 +41,27 @@
   },
   {
     "prioridad": 0,
+    "titulo": "Rumbo al 2027: las piezas del ajedrez político comienzan a moverse en el suroeste de Guanajuato",
+    "fecha": "20/12/2026 22:32",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/rumbo-al-2027-ajedrez-politico-suroeste-guanajuato/",
+    "resumen": "Columna de opinión de Juan Carlos Lugo Meléndez. Un análisis de los movimientos partidistas, las posibles alianzas y las aspiraciones rumbo al 2027 en Pénjamo, Abasolo, Pueblo Nuevo, Irapuato y el Distrito XVIII."
+  },
+  {
+    "prioridad": 0,
     "titulo": "PAN reserva para mujeres 11 distritos locales en Guanajuato",
     "fecha": "20/12/2026 14:45",
     "fuente": "Notus",
     "url": "https://notus.com.mx/pan-reserva-para-mujeres-11-distritos-locales-en-guanajuato/",
     "resumen": "León, Guanajuato.- El PAN en Guanajuato postulará solo a mujeres en 11 de los 22 distritos locales de Guanajuato en la elección de 2027. En los otros 11 distritos, hombres y mujeres podrán competir por la candidatura; Irapuato y Pénjamo serán para mujeres. En el caso de Irapuato sus dos distritos locales, el 11 y …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Investiga Fiscalía posible reclutamiento de un penjamense para combatir en la guerra entre Rusia y Ucrania",
+    "fecha": "20/12/2026 10:28",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/investiga-fiscalia-posible-reclutamiento-de-un-penjamense-para-combatir-en-la-guerra-entre-rusia-y-ucrania/",
+    "resumen": "La Fiscalía de Guanajuato investiga presuntos casos de reclutamiento mediante ofertas de empleo engañosas; un posible caso en Pénjamo aún está por corroborarse."
   },
   {
     "prioridad": 1,
@@ -62,6 +86,46 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/posada-navidena-reune-a-trabajadores-municipales-de-huanimaro-33681556",
     "resumen": "La presidenta municipal, Laura Villalpando Arroyo, reconoció la participación de los trabajadores del Ayuntamiento y de las distintas dependencias, a quienes expresó sus deseos de Feliz Navidad y un próspero Año Nuevo"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Obispo de Irapuato pide blindar los procesos electorales y reforzar la construcción de paz",
+    "fecha": "20/12/2026 20:35",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/20/obispo-de-irapuato-pide-blindar-los-procesos-electorales-y-reforzar-la-construccion-de-paz-174428.html",
+    "resumen": "Obispo de Irapuato llamó a evitar la intervención de grupos de poder en las precampañas que inician el 4 de enero y expresó su tristeza por los jóvenes involucrados en hechos violentos"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¿Pasará el camión de la basura en Navidad  y Año Nuevo en Irapuato?",
+    "fecha": "20/12/2026 19:55",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/20/pasara-el-camion-de-la-basura-en-navidad-y-ano-nuevo-en-irapuato-174423.html",
+    "resumen": "Servicios Públicos confirmó que no suspenderá las rutas de recolección en Irapuato, Guanajuato, durante Navidad, Año Nuevo y las actividades decembrinas"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Menor de 9 años muere tras caer a un pozo en el camino La Charca, entre Mancera y la carretera Irapuato-Salamanca",
+    "fecha": "20/12/2026 18:33",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/20/menor-de-9-anos-muere-tras-caer-a-un-pozo-en-el-camino-la-charca-entre-mancera-y-la-carretera-irapuato-salamanca-174415.html",
+    "resumen": "El accidente se reportó minutos después de las 4 de la tarde de este domingo, a un costado del dren 20; Rescataron el cuerpo, mientras la Fiscalía investiga"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Localizan a Byron, niño desaparecido en Irapuato; estaba dormido entre unos matorrales",
+    "fecha": "20/12/2026 17:35",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/localizan-a-byron-nino-desaparecido-en-irapuato-estaba-dormido-entre-unos-matorrales-33686034",
+    "resumen": "Familiares y vecinos del fraccionamiento Expofresas se organizaron para buscarlo desde las siete de la mañana. Durante varias horas recorrieron terrenos baldíos, canales y zonas cercanas a las vías del tren"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "La Navidad se adelantó en Irapuato: miles de familias disfrutaron del desfile La Magia de Santa",
+    "fecha": "20/12/2026 15:18",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/la-navidad-se-adelanto-en-irapuato-miles-de-familias-disfrutaron-del-desfile-la-magia-de-santa-33684817",
+    "resumen": "El Grinch se robó las sonrisas de chicos y grandes, mientras Santa Claus encabezó una celebración que reunió a 81 contingentes, 26 plataformas y alrededor de tres mil participantes"
   },
   {
     "prioridad": 2,
@@ -94,69 +158,5 @@
     "fuente": "Notus",
     "url": "https://notus.com.mx/que-elementos-debe-llevar-un-nacimiento/",
     "resumen": "Irapuato, Guanajuato.- Giovanna, comerciante de la Plaza del Comercio de Irapuato, compartió qué elementos puede llevar un nacimiento navideño y estimó que uno pequeño, pero bien elaborado, puede costar alrededor de 3 mil pesos, sin embargo, aclaró que el gasto depende del tamaño y la cantidad de elementos que cada familia quiera incluir. Paisajes, cascadas …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuatense en situación de calle en la frontera, busca a su familia",
-    "fecha": "20/12/2026 11:58",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/irapuatense-en-situacion-de-calle-en-la-frontera-busca-a-su-familia/",
-    "resumen": "Irapuato, Guanajuato.- Considerado como “perdido en la frontera” el irapuatense Gregorio Almanza Alvarado, de 55 años busca reencontrarse con su familia después de 26 años. El hombre es originario de Rancho Arandas y lleva 26 años desde que salió de su casa en “busca” del “Sueño Americano” y sólo quedó en las calles. Gregorio vive …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Desfile navideño en Irapuato provocará cierres viales este domingo; conoce las calles afectadas",
-    "fecha": "20/12/2026 11:38",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/desfile-navideno-en-irapuato-provocara-cierres-viales-este-domingo-conoce-las-calles-afectadas/",
-    "resumen": "Irapuato, Guanajuato.- Este domingo 20 de diciembre se realizará la quinta edición del desfile navideño “La Magia de Santa 2026”, por lo que se implementarán cierres viales en distintas calles y avenidas de Irapuato. De acuerdo con la información del Gobierno Municipal, las restricciones a la circulación están contempladas de las 5 de la tarde …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Denuncian nuevamente descargas de aguas residuales en camino a Draxton y Evercast, en Irapuato",
-    "fecha": "20/12/2026 11:16",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/denuncian-nuevamente-descargas-de-aguas-residuales-en-camino-a-draxton-y-evercast-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- A través de una publicación en la página de Facebook Malvas Irapuato, ciudadanos denunciaron nuevamente la presencia de agua sobre el camino Prolongación 5 de Mayo, en dirección a las empresas Draxton y Evercast. De acuerdo con el señalamiento, durante los últimos días han observado que el camino vuelve a permanecer mojado, presuntamente …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Boiler encendido durante la noche provoca incendio en una vivienda, en Irapuato",
-    "fecha": "20/12/2026 11:06",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/boiler-encendido-durante-la-noche-provoca-incendio-en-una-vivienda-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Un incendio en una casa habitación movilizó a elementos del Cuerpo de Bomberos hasta el fraccionamiento Godai Living Residencial, luego de que se reportara fuego al interior de una vivienda. De acuerdo con el reporte, el incendio se habría originado en un boiler que permaneció encendido durante la noche, lo que provocó que …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Chocan contra poste de CFE y camioneta termina incendiada, en Irapuato",
-    "fecha": "20/12/2026 10:56",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/chocan-contra-poste-de-cfe-y-camioneta-termina-incendiada-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Una camioneta Jeep de color gris terminó prácticamente destrozada y envuelta en llamas luego de impactarse contra un poste de la Comisión Federal de Electricidad (CFE), durante la madrugada de este domingo. El accidente ocurrió sobre la calle Hidra, entre avenida Guanajuato y San Roque, donde el fuerte choque provocó que un poste …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Accidente vial en la calle Hidra, Irapuato, termina con un auto en llamas ¿qué pasó?",
-    "fecha": "20/12/2026 10:52",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/20/accidente-vial-en-la-calle-hidra-irapuato-termina-con-un-auto-en-llamas-que-paso-174382.html",
-    "resumen": "Autoridades localizaron importantes daños a la infraestructura de CFE derivado del accidente en Irapuato, sin reportarse personas heridas"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "“Me da tristeza ver a jóvenes como actores de esta violencia”: obispo de Irapuato",
-    "fecha": "20/12/2026 09:10",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/me-da-tristeza-ver-a-jovenes-como-actores-de-esta-violencia-obispo-de-irapuato-33680332",
-    "resumen": "En vísperas de Navidad, Enrique Díaz Díaz llamó a revisar qué está fallando en la educación y formación de las nuevas generaciones; también pidió proteger los procesos electorales de la intervención de grupos de poder y planteó que la paz no se construye mediante la violencia ni la venganza"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato está listo para tener un museo de talla mundial, asegura Gloria Cano de la Fuente",
-    "fecha": "20/12/2026 09:03",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-esta-listo-para-tener-un-museo-de-talla-mundial-asegura-gloria-cano-de-la-fuente-33680329",
-    "resumen": "El recinto permitiría gestionar exposiciones internacionales, atraer visitantes y abrir más espacios para los artistas irapuatenses"
   }
 ]
