@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Habitante de Pénjamo muere calcinado al chocar e incendiarse su auto en la carretera La Piedad-Numarán",
+    "fecha": "21/12/2026 19:50",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/21/habitante-de-penjamo-muere-calcinado-al-chocar-e-incendiarse-su-auto-en-la-carretera-la-piedad-numaran-174491.html",
+    "resumen": "La víctima fue identificada como Luis Felipe Andrade, \"El Porritas\", del fraccionamiento Villas de la Loma en La Barranca del Chillar de Pénjamo"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Abasolo: lanzan rifas con causa para cubrir gastos médicos de Ángel Noe",
     "fecha": "21/12/2026 13:04",
     "fuente": "Notus página 2",
@@ -33,14 +41,6 @@
   },
   {
     "prioridad": 0,
-    "titulo": "PAN reserva candidaturas para mujeres en 24 municipios y 11 distritos de Guanajuato; Abasolo y el distrito de Pénjamo, entre ellos",
-    "fecha": "20/12/2026 17:30",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/pan-reserva-candidaturas-mujeres-guanajuato-abasolo-distrito-penjamo/",
-    "resumen": "El PAN reservó 24 candidaturas municipales y 11 distritos locales para mujeres. Abasolo y el Distrito XVIII de Pénjamo figuran entre ellos; la alcaldía de Pénjamo será de participación mixta."
-  },
-  {
-    "prioridad": 0,
     "titulo": "Cuestionan a Erandi Bermúdez por usar ropa de marca durante entrega de cobijas",
     "fecha": "21/12/2026 16:18",
     "fuente": "Notus",
@@ -51,7 +51,7 @@
     "prioridad": 0,
     "titulo": "Muere el penjamense ‘Porritas’ en accidente sobre La Piedad-Numarán",
     "fecha": "21/12/2026 11:05",
-    "fuente": "Notus página 2",
+    "fuente": "Notus página 3",
     "url": "https://notus.com.mx/muere-el-penjamense-porritas-en-accidente-sobre-la-piedad-numaran/",
     "resumen": "Pénjamo, Guanajuato.- Un choque contra el muro de contención de la carretera La Piedad-Numarán provocó la muerte de Luis Felipe ‘Porritas’, originario de la comunidad La Barranca del Chillar. Tras el impacto en el acceso al Libramiento Norte de La Piedad, su vehículo ardió en llamas. El accidente ocurrió la noche del domingo, identificando a …"
   },
@@ -65,17 +65,41 @@
   },
   {
     "prioridad": 1,
+    "titulo": "Reportan “desabasto” de gasolina en Manuel Doblado",
+    "fecha": "21/12/2026 16:26",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/reportan-desabasto-de-gasolina-en-manuel-doblado/",
+    "resumen": "Manuel Doblado, Guanajuato.- Habitantes de Manuel Doblado reportaron durante este lunes una presunta falta de gasolina en algunas estaciones de servicio, sin embargo, otros conductores señalaron que sí encontraron combustible y pudieron llenar sus tanques sin problemas. Los primeros reportes compartidos por ciudadanos indicaban que varias gasolineras de la cabecera municipal habían amanecido sin gasolina …"
+  },
+  {
+    "prioridad": 1,
     "titulo": "Reconocen a 10 servidores públicos por su desempeño en Manuel Doblado",
     "fecha": "21/12/2026 15:50",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/reconocen-a-10-servidores-publicos-por-su-desempeno-en-manuel-doblado/",
     "resumen": "Manuel Doblado, Guanajuato.- Diez trabajadores de la Administración Pública Municipal de Manuel Doblado recibieron reconocimientos por su desempeño y compromiso laboral, como parte del Sistema de Evaluación de Desempeño. Durante la ceremonia, el alcalde destacó la importancia del trabajo que realiza cada servidor público y agradeció su disposición para atender las necesidades de la ciudadanía. …"
   },
   {
     "prioridad": 2,
+    "titulo": "Irapuato ya espera a los Reyes Magos: conoce por dónde pasarán",
+    "fecha": "21/12/2026 20:01",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/21/irapuato-ya-espera-a-los-reyes-magos-conoce-por-donde-pasaran-174493.html",
+    "resumen": "Carros alegóricos, música y más de mil 500 participantes llenarán de fiesta las calles de Irapuato; el recorrido comenzará a las 19:00 horas"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Localizan cuerpo de hombre flotando en río Guanajuato, en Irapuato",
+    "fecha": "21/12/2026 19:45",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/21/localizan-cuerpo-de-hombre-flotando-en-rio-guanajuato-en-irapuato-174490.html",
+    "resumen": "l cuerpo de un hombre fue localizado en estado de descomposición en el río Guanajuato, en la comunidad Tomelopitos, al sur de Irapuato"
+  },
+  {
+    "prioridad": 2,
     "titulo": "Cabalgata de los Reyes Magos cambia de ruta",
     "fecha": "21/12/2026 15:21",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/cabalgata-de-los-reyes-magos-cambia-de-ruta/",
     "resumen": "Irapuato, Guanajuato.- Después de mantener 51 años viva esta tradición, Irapuato se prepara para celebrar la edición número 52 de la Cabalgata de Reyes Magos, que contará con 66 contingentes, 1500 participantes en un recorrido por algunas de las principales avenidas de la ciudad y concluirá en el cruce de Francisco Sarabia y Bulevar Díaz …"
   },
@@ -99,7 +123,7 @@
     "prioridad": 2,
     "titulo": "¿Qué hacer en la Villa Navideña de Irapuato?",
     "fecha": "21/12/2026 10:13",
-    "fuente": "Notus página 2",
+    "fuente": "Notus página 3",
     "url": "https://notus.com.mx/que-hacer-en-la-villa-navidena-de-irapuato/",
     "resumen": "Irapuato, Guanajuato.- Subirse a la rueda de la fortuna, dar una vuelta en el carrusel, recorrer los espacios iluminados del Centro Histórico o participar en actividades recreativas son algunas de las opciones que ofrece la Villa Navideña de Irapuato para quienes buscan pasar una tarde diferente con sus pequeños en las vacaciones decembrinas. Uno de …"
   },
@@ -134,29 +158,5 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/gossip/udl-presenta-la-muestra-piedra-fe-y-memoria-la-historia-viva-del-santuario-de-nuestra-senora-de-guadalupe-del-centro-33626942",
     "resumen": "La exposición fotográfica y documental realizada por los estudiantes y la maestra Vania Berenice Hernández, rescata el valor histórico, arquitectónico y religioso de uno de los recintos más visitados y emblemáticos del corazón de la ciudad"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Templo de San Francisquito requiere una intervención mayor: Enrique Díaz Díaz",
-    "fecha": "21/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/templo-de-san-francisquito-requiere-una-intervencion-mayor-enrique-diaz-diaz-33680606",
-    "resumen": "El obispo de la Diócesis de Irapuato señaló que existe preocupación por las condiciones del inmueble, que presenta deterioro ante la falta de ocupación de una parte del templo. Buscarán dialogar con el nuevo párroco para revisar las acciones que pueden realizarse"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato está envejeciendo: el reto será adaptar la ciudad para sus adultos mayores",
-    "fecha": "21/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-esta-envejeciendo-el-reto-sera-adaptar-la-ciudad-para-sus-adultos-mayores-33678264",
-    "resumen": "Entre 1990 y 2020, Irapuato pasó de tener 21 mil a más de 64 mil habitantes de 60 años y más; el DIF advierte que será necesario fortalecer los servicios de atención, rehabilitación y accesibilidad en el municipio"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "¿Puede la inteligencia artificial descubrir algo que los humanos aún desconocen? Esto dice el Cinvestav Irapuato",
-    "fecha": "21/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/puede-la-inteligencia-artificial-descubrir-algo-que-los-humanos-aun-desconocen-esto-dice-el-cinvestav-irapuato-33680570",
-    "resumen": "Aunque ya existen sistemas capaces de plantear hipótesis, realizar experimentos y redactar artículos científicos, Agustín Martínez Antonio, del Cinvestav Irapuato, considera que todavía estamos lejos de que estas herramientas sustituyan por completo a los investigadores"
   }
 ]
