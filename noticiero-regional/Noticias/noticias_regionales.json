@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Ante crisis del campo, campesino de Abasolo busca trabajo reparando las calles del municipio",
+    "fecha": "22/12/2026 10:22",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/22/ante-crisis-del-campo-campesino-de-abasolo-busca-trabajo-reparando-las-calles-del-municipio-174521.html",
+    "resumen": "Adrián Moreno Álvarez está desempleado desde hace varios meses, quien busca en las obras municipales una oportunidad para ganar el sustento para su familia"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Deudas heredadas ponen en aprietos las finanzas de Pénjamo",
     "fecha": "21/12/2026 23:03",
     "fuente": "Periódico Correo",
@@ -17,49 +25,17 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Abasolo: lanzan rifas con causa para cubrir gastos médicos de Ángel Noe",
-    "fecha": "21/12/2026 13:04",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/abasolo-lanzan-rifas-con-causa-para-cubrir-gastos-medicos-de-angel-noe/",
-    "resumen": "Abasolo, Guanajuato.- El joven abasolense Ángel Noé lucha por su recuperación luego de ser víctima de un accidente. Su familia organiza dos rifas “con causa” para poder solventar sus gastos médicos; la primera ofrece dos horas de música, y en la segunda se contemplan varios regalos para hasta 4 lugares. La primer rifa “Cantando con …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Destinan 15.5 millones de pesos a pavimentación de cuatro calles en Rancho Nuevo de la Cruz, en Abasolo",
-    "fecha": "21/12/2026 11:16",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/destinan-15-5-millones-de-pesos-a-pavimentacion-de-cuatro-calles-en-rancho-nuevo-de-la-cruz-en-abasolo-33693444",
-    "resumen": "El proyecto contempla la colocación de concreto hidráulico en Circuito Avenida del Trabajo, Emiliano Zapata, Lázaro Cárdenas y Miguel Hidalgo. Los trabajos se realizarán en esta localidad de Abasolo"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "La pista de hielo, entre risas, caídas y nuevos intentos, Pénjamo disfruta la Villa Navideña",
-    "fecha": "21/12/2026 06:59",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/la-pista-de-hielo-entre-risas-caidas-y-nuevos-intentos-penjamo-disfruta-la-villa-navidena-33689430",
-    "resumen": "La Utopía Miguel Hidalgo en Pénjamo se convirtió en uno de los puntos de encuentro de la temporada decembrina. Entre los adornos navideños, la música y la pista de hielo, niñas, niños, jóvenes y adultos comparten la diversión, mientras aprenden a deslizarse"
-  },
-  {
-    "prioridad": 0,
     "titulo": "Cuestionan a Erandi Bermúdez por usar ropa de marca durante entrega de cobijas",
     "fecha": "21/12/2026 16:18",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/cuestionan-a-erandi-bermudez-por-usar-ropa-de-marca-durante-entrega-de-cobijas/",
     "resumen": "Pénjamo, Guanajuato.- La entrega de cobijas que realizó el diputado local Erandi Bermúdez en comunidades de Pénjamo generó comentarios y críticas en redes sociales, luego de que usuarios cuestionaran la ropa que utilizó durante estas actividades de apoyo a familias vulnerables. Las críticas surgieron después de que el legislador compartiera fotografías de sus recorridos por …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Muere el penjamense ‘Porritas’ en accidente sobre La Piedad-Numarán",
-    "fecha": "21/12/2026 11:05",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/muere-el-penjamense-porritas-en-accidente-sobre-la-piedad-numaran/",
-    "resumen": "Pénjamo, Guanajuato.- Un choque contra el muro de contención de la carretera La Piedad-Numarán provocó la muerte de Luis Felipe ‘Porritas’, originario de la comunidad La Barranca del Chillar. Tras el impacto en el acceso al Libramiento Norte de La Piedad, su vehículo ardió en llamas. El accidente ocurrió la noche del domingo, identificando a …"
   },
   {
     "prioridad": 1,
     "titulo": "Reportan “desabasto” de gasolina en Manuel Doblado",
     "fecha": "21/12/2026 16:26",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/reportan-desabasto-de-gasolina-en-manuel-doblado/",
     "resumen": "Manuel Doblado, Guanajuato.- Habitantes de Manuel Doblado reportaron durante este lunes una presunta falta de gasolina en algunas estaciones de servicio, sin embargo, otros conductores señalaron que sí encontraron combustible y pudieron llenar sus tanques sin problemas. Los primeros reportes compartidos por ciudadanos indicaban que varias gasolineras de la cabecera municipal habían amanecido sin gasolina …"
   },
@@ -70,6 +46,102 @@
     "fuente": "Notus página 2",
     "url": "https://notus.com.mx/reconocen-a-10-servidores-publicos-por-su-desempeno-en-manuel-doblado/",
     "resumen": "Manuel Doblado, Guanajuato.- Diez trabajadores de la Administración Pública Municipal de Manuel Doblado recibieron reconocimientos por su desempeño y compromiso laboral, como parte del Sistema de Evaluación de Desempeño. Durante la ceremonia, el alcalde destacó la importancia del trabajo que realiza cada servidor público y agradeció su disposición para atender las necesidades de la ciudadanía. …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Joven de Irapuato supera cirugía a corazón abierto y sale de terapia intensiva en vísperas de Navidad",
+    "fecha": "22/12/2026 13:58",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/joven-de-irapuato-supera-cirugia-a-corazon-abierto-y-sale-de-terapia-intensiva-en-visperas-de-navidad/",
+    "resumen": "Irapuato, Guanajuato.- A sus 25 años, Erick Gómez Solorio enfrentó una de las operaciones más importantes de su vida. El joven originario de Irapuato fue sometido a una cirugía a corazón abierto en el Hospital General de Irapuato, donde especialistas reemplazaron una válvula dañada y cerraron una abertura que presentaba en el corazón. Después de …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Hallan cuerpo de Carlos Antonio, el adolescente ahogado en Zihuatanejo",
+    "fecha": "22/12/2026 12:08",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/22/hallan-cuerpo-de-carlos-antonio-el-adolescente-ahogado-en-zihuatanejo-174524.html",
+    "resumen": "El joven Carlos Antonio había ido desde una comunidad de Irapuato a vacacionar en Zihuatanejo con su hermano y sus abuelos paternos"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "“Falleció como un guerrero”: despiden a Carlitos de la Banda Junior de Irapuato",
+    "fecha": "22/12/2026 11:44",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/fallecio-como-un-guerrero-despiden-a-carlitos-de-la-banda-junior-de-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- La muerte de Carlitos, integrante de la Banda Junior de Irapuato dejó al gremio musical de luto. “Ha fallecido como todo un guerrero, siempre con toda la actitud”, expresó la agrupación sobre la inesperada noticia del joven. Banda Junior se unió en oración por su partida y manifestó sus condolencias a la familia …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Motociclista fallece al derrapar en la carretera hacia San Agustín de los Tordos, en Irapuato",
+    "fecha": "22/12/2026 09:35",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/motociclista-fallece-al-derrapar-en-la-carretera-hacia-san-agustin-de-los-tordos-en-irapuato-33702864",
+    "resumen": "La víctima permanece sin identificar y la Fiscalía General del Estado realiza las investigaciones para determinar las causas del percance"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Tandeos de agua, el escenario que Irapuato debe evitar: CIAG",
+    "fecha": "22/12/2026 08:58",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/tandeos-de-agua-el-escenario-que-irapuato-debe-evitar-ciag-33702370",
+    "resumen": "René Eloy Mendoza Franco, presidente del Colegio de Ingenieros del Agua de Guanajuato, señaló que el principal desafío de la ciudad será garantizar un suministro continuo y de calidad"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Erick, de 25 años, supera cirugía a corazón abierto en Irapuato y sale de terapia intensiva antes de Navidad",
+    "fecha": "22/12/2026 08:50",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/erick-de-25-anos-supera-cirugia-a-corazon-abierto-en-irapuato-y-sale-de-terapia-intensiva-antes-de-navidad-33702162",
+    "resumen": "El joven comerciante nació con una afección cardíaca que comenzó a limitar sus actividades cotidianas; especialistas del Hospital General de Irapuato reemplazaron una válvula y cerraron una abertura en su corazón"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato arrastra desde 2025 pendientes en reglamentos de mercados, tránsito y movilidad",
+    "fecha": "22/12/2026 08:36",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-arrastra-desde-2025-pendientes-en-reglamentos-de-mercados-transito-y-movilidad-33702055",
+    "resumen": "La síndica Karen Guerra Ramírez adelantó que el Ayuntamiento prevé comenzar a emitir nuevos ordenamientos durante 2027, último año de la administración de Lorena Alfaro García"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Riñas, ebriedad, escándalos y conductas agresivas concentran casi la mitad de las detenciones en Irapuato",
+    "fecha": "22/12/2026 08:18",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/rinas-ebriedad-escandalos-y-conductas-agresivas-concentran-casi-la-mitad-de-las-detenciones-en-irapuato-33701780",
+    "resumen": "El Observatorio Ciudadano Irapuato ¿Cómo Vamos? identificó al Centro, San Miguelito y Benito Juárez entre las zonas con mayor número de detenciones"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¿Vas a brindar en Navidad? Así puedes revisar una botella de alcohol con tu celular",
+    "fecha": "22/12/2026 08:09",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/vas-a-brindar-en-navidad-asi-puedes-revisar-una-botella-de-alcohol-con-tu-celular-33701732",
+    "resumen": "Eduardo Tovar, director de Salud Municipal de Irapuato, exhortó a evitar excesos en las cenas decembrinas, principalmente entre personas con diabetes"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Tras casi dos días de búsqueda, localizan sin vida a Carlos Antonio, estudiante del CBTIS 65 de Irapuato",
+    "fecha": "22/12/2026 07:16",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/tras-casi-dos-dias-de-busqueda-localizan-sin-vida-a-carlos-antonio-estudiante-del-cbtis-65-de-irapuato-33701100",
+    "resumen": "El adolescente de 16 años, originario de Ex Hacienda de Márquez, había viajado con su hermano gemelo y sus abuelos a Zihuatanejo; desapareció el domingo en Playa Larga"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato incorpora al uruguayo Rodrigo Ariel Marín para reforzar a la Trinca Fresera",
+    "fecha": "22/12/2026 04:31",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/deportes/irapuato-incorpora-al-uruguayo-rodrigo-ariel-marin-para-reforzar-a-la-trinca-fresera-33693850",
+    "resumen": "El mediocampista uruguayo espera reforzar a la Trinca Fresera en la Liga Premier"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato destaca en Guanajuato por sus avances en inclusión y accesibilidad: director del CRIT",
+    "fecha": "22/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-destaca-en-guanajuato-por-sus-avances-en-inclusion-y-accesibilidad-director-del-crit-33692369",
+    "resumen": "El representante del CRIT Guanajuato destacó las acciones del municipio para garantizar los derechos de las personas con discapacidad y señaló que otras ciudades enfrentan retos distintos para avanzar en movilidad y espacios accesibles"
   },
   {
     "prioridad": 2,
@@ -86,77 +158,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/21/joven-de-16-anos-de-irapuato-desaparece-arrastrado-por-el-oleaje-en-playa-larga-zihuatanejo-174512.html",
     "resumen": "Carlos Antonio Chagoya Limón, originario de Ex Hacienda de Márquez, se metió al mar el domingo 21 de diciembre; la Marina y Protección Civil mantienen la búsqueda"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Choque entre ciclista y motociclista deja un muerto en bulevar Lázaro Cárdenas de Irapuato",
-    "fecha": "21/12/2026 23:31",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/21/choque-entre-ciclista-y-motociclista-deja-un-muerto-en-bulevar-lazaro-cardenas-de-irapuato-174511.html",
-    "resumen": "El accidente ocurrió en el bulevar Lázaro Cárdenas, frente al fraccionamiento El Campestre, en Irapuato, Guanajuato; el motociclista fue hospitalizado"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Compras de productos básicos y electrónicos impulsan Buen Fin en Irapuato",
-    "fecha": "21/12/2026 21:36",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/21/compras-de-productos-basicos-y-electronicos-impulsan-buen-fin-en-irapuato-174500.html",
-    "resumen": "La Canaco ServyTur destacó la respuesta de los consumidores en Irapuato, donde comercios registraron mayor movimiento durante los días de descuentos"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato ya espera a los Reyes Magos: conoce por dónde pasarán",
-    "fecha": "21/12/2026 20:01",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/21/irapuato-ya-espera-a-los-reyes-magos-conoce-por-donde-pasaran-174493.html",
-    "resumen": "Carros alegóricos, música y más de mil 500 participantes llenarán de fiesta las calles de Irapuato; el recorrido comenzará a las 19:00 horas"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Localizan cuerpo de hombre flotando en río Guanajuato, en Irapuato",
-    "fecha": "21/12/2026 19:45",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/21/localizan-cuerpo-de-hombre-flotando-en-rio-guanajuato-en-irapuato-174490.html",
-    "resumen": "l cuerpo de un hombre fue localizado en estado de descomposición en el río Guanajuato, en la comunidad Tomelopitos, al sur de Irapuato"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Muere ciclista tras ser arrollado por motocicleta de alto cilindraje",
-    "fecha": "21/12/2026 17:43",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/muere-ciclista-tras-ser-arrollado-por-motocicleta-de-alto-cilindraje-33697174",
-    "resumen": "Un ciclista murió tras ser arrollado por una motocicleta en Irapuato; el conductor resultó lesionado y el bulevar Lázaro Cárdenas fue cerrado"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Cabalgata de los Reyes Magos cambia de ruta",
-    "fecha": "21/12/2026 15:21",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/cabalgata-de-los-reyes-magos-cambia-de-ruta/",
-    "resumen": "Irapuato, Guanajuato.- Después de mantener 51 años viva esta tradición, Irapuato se prepara para celebrar la edición número 52 de la Cabalgata de Reyes Magos, que contará con 66 contingentes, 1500 participantes en un recorrido por algunas de las principales avenidas de la ciudad y concluirá en el cruce de Francisco Sarabia y Bulevar Díaz …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Tianguis de Irapuato ofrece animales silvestres y exóticos ¿son seguros?",
-    "fecha": "21/12/2026 12:13",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/21/tianguis-de-irapuato-ofrece-animales-silvestres-y-exoticos-son-seguros-174448.html",
-    "resumen": "Los reportes de serpientes, lagartos y aves exóticos o silvestres en el tianguis de Irapuato son frecuentes, sin que este clara la legalidad de estas ventas"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Más de mil 900 artistas participan en la Villa Navideña de Irapuato",
-    "fecha": "21/12/2026 11:38",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/mas-de-mil-900-artistas-participan-en-la-villa-navidena-de-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- La música, la danza y otras expresiones artísticas forman parte de las actividades navideñas en el Centro Histórico de Irapuato, donde mil 920 artistas de 90 agrupaciones locales participan en el Foro Cultural de la Villa Navideña, Fiestas de Paz. Las presentaciones se realizan en el escenario de la plazuela Miguel Hidalgo, con …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "¿Qué hacer en la Villa Navideña de Irapuato?",
-    "fecha": "21/12/2026 10:13",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/que-hacer-en-la-villa-navidena-de-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Subirse a la rueda de la fortuna, dar una vuelta en el carrusel, recorrer los espacios iluminados del Centro Histórico o participar en actividades recreativas son algunas de las opciones que ofrece la Villa Navideña de Irapuato para quienes buscan pasar una tarde diferente con sus pequeños en las vacaciones decembrinas. Uno de …"
   }
 ]
