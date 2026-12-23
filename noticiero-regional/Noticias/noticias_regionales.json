@@ -1,6 +1,38 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Prevención Social de Abasolo orienta a estudiantes y familias sobre seguridad en internet",
+    "fecha": "23/12/2026 12:03",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/abasolo-prevencion-social-seguridad-digital-comunidad-educativa/",
+    "resumen": "La jornada abordó cómo proteger cuentas personales, evitar compartir datos sensibles y navegar de forma segura."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Pénjamo reporta 63.29 millones de pesos en pagos y presenta avances de 62 obras",
+    "fecha": "23/12/2026 12:03",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/penjamo-balance-financiero-obra-publica-diciembre-2026/",
+    "resumen": "La alcaldesa Yozajamby Molina presentó el balance municipal del 23 de diciembre. El Ayuntamiento reportó 28 obras concluidas, 32 en ejecución y dos pendientes de iniciar."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Accidente en carretera Irapuato-Abasolo genera tráfico",
+    "fecha": "23/12/2026 11:23",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/accidente-en-carretera-irapuato-abasolo-genera-trafico/",
+    "resumen": "Irapuato, Guanajuato.- Un accidente vial sobre la carretera Irapuato-Abasolo, en el tramo aledaño al la Expo Agropecuaria, provocó el cierre parcial del sentido de Abasolo a Irapuato. Al parecer un vehículo particular y un tráiler estarían involucrado en un choque por alcance. Elementos de la Policía Municipal y paramédicos de la cruz Roja se movilizaron …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Policías de Abasolo suspenden labores de manera breve para exigir mejoras laborales",
+    "fecha": "23/12/2026 03:24",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/policias-de-abasolo-suspenden-labores-de-manera-breve-para-exigir-mejoras-laborales-33705028",
+    "resumen": "El retraso en el pago del aguinaldo, la revisión de salarios, la entrega de uniformes y las condiciones de las instalaciones formaron parte de las inconformidades planteadas por elementos de Seguridad Pública durante una reunión con el alcalde Job Gallardo Santellano"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Policías de Abasolo paran labores para exigir aguinaldo y aumento",
     "fecha": "22/12/2026 20:20",
     "fuente": "Periódico Correo",
@@ -27,7 +59,7 @@
     "prioridad": 0,
     "titulo": "Volcadura en la Irapuato-Abasolo deja a adulto mayor prensado",
     "fecha": "22/12/2026 17:03",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/volcadura-en-la-irapuato-abasolo-deja-a-adulto-mayor-prensado/",
     "resumen": "Irapuato, Guanajuato.- La volcadura de un automóvil sobre la carretera Irapuato-Abasolo a la altura del Rastro Municipal dejó al menos una persona lesionada. De acuerdo con los primeros reportes, un hombre al parecer de la tercera edad fue trasladado a un hospital luego de quedar prensado. Según la información preliminar, el vehículo Nissan Versa color …"
   },
@@ -35,17 +67,17 @@
     "prioridad": 0,
     "titulo": "Abasolo atiende 54 casos de violencia contra la mujer",
     "fecha": "22/12/2026 14:44",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/abasolo-atiende-54-casos-de-violencia-contra-la-mujer/",
     "resumen": "Abasolo, Guanajuato.- Durante 2026, Abasolo atendió 54 casos de violencia contra la mujer y destinó apoyos de 25 mil pesos a 200 beneficiarias para impulsar su independencia económica, dio a conocer el alcalde Job Gallardo Santellano. El informe se realizó durante un encuentro entre autoridades estatales y municipales, en el que se revisaron los avances …"
   },
   {
     "prioridad": 0,
-    "titulo": "Ante crisis del campo, campesino de Abasolo busca trabajo reparando las calles del municipio",
-    "fecha": "22/12/2026 10:22",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/22/ante-crisis-del-campo-campesino-de-abasolo-busca-trabajo-reparando-las-calles-del-municipio-174521.html",
-    "resumen": "Adrián Moreno Álvarez está desempleado desde hace varios meses, quien busca en las obras municipales una oportunidad para ganar el sustento para su familia"
+    "titulo": "Más de seis mil mujeres atendidas en Guanajuato bajo las acciones de la alerta de género: Itzel Balderas",
+    "fecha": "23/12/2026 04:03",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/mas-de-seis-mil-mujeres-atendidas-en-guanajuato-bajo-las-acciones-de-la-alerta-de-genero-itzel-balderas-33705648",
+    "resumen": "El estado reporta avances en las 40 recomendaciones emitidas por la Federación. En Abasolo, 59 mujeres recibieron atención especializada, con 421 servicios de trabajo social, psicología y asesoría jurídica"
   },
   {
     "prioridad": 0,
@@ -59,9 +91,57 @@
     "prioridad": 0,
     "titulo": "Ocho de cada diez mujeres que pidieron ayuda en Guanajuato vivieron violencia familiar",
     "fecha": "22/12/2026 17:04",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/ocho-de-cada-diez-mujeres-que-pidieron-ayuda-en-guanajuato-vivieron-violencia-familiar/",
     "resumen": "Abasolo, Guanajuato.- Ocho de cada diez mujeres que solicitaron apoyo a la Secretaría de las Mujeres de Guanajuato durante 2026 vivieron violencia en el ámbito familiar. Ante esta situación, las autoridades aplicaron instrumentos para identificar el riesgo de violencia feminicida y emitir medidas de protección para quienes se encontraban en peligro. Hasta el momento, 6 …"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "“El Belén de San Francisco”: el monumental nacimiento que llena de fe y tradición a Cuerámaro, Guanajuato",
+    "fecha": "23/12/2026 08:24",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/gossip/el-belen-de-san-francisco-el-monumental-nacimiento-que-llena-de-fe-y-tradicion-a-cueramaro-guanajuato-33693482",
+    "resumen": "Con un arduo trabajo en equipo, el padre Octavio Cervantes Andrade, junto con la familia Cruz Mendoza, dieron vida a esta hermosa representación navideña, que reúne cerca de 2 mil figuras y alrededor de 6 mil focos"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Asesinan a “pareja” en Irapuato",
+    "fecha": "23/12/2026 11:49",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/asesinan-a-pareja-en-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Una mujer y un hombre perdieron la vida luego de ser víctimas de una agresión a balazos en la colonia Quinta San Joaquín en Irapuato; fue detenido un hombre que presuntamente estaría relacionado con el ataque. Los hechos ocurrieron en la calle Quinta de los Laureles, de la colonia Quinta San Joaquín, donde …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Invitan al Último Trote del Año en Irapuato: será gratuito y de 10 kilómetros",
+    "fecha": "23/12/2026 09:12",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/deportes/invitan-al-ultimo-trote-del-ano-en-irapuato-sera-gratuito-y-de-10-kilometros-33713250",
+    "resumen": "Un evento organizado por Carlos Cordero y Así o más Rico con distancia de 10 kilómetros"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¿Costco sigue en los planes para Irapuato? Esto se sabe sobre su posible llegada",
+    "fecha": "23/12/2026 06:56",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/costco-sigue-en-los-planes-para-irapuato-esto-se-sabe-sobre-su-posible-llegada-33711963",
+    "resumen": "La ciudad aparece entre los siete nuevos mercados que la cadena estadounidense contempla para ampliar su presencia en México; busca zonas metropolitanas con más de 500 mil habitantes y terrenos de hasta 20 mil metros cuadrados para sus nuevas bodegas"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Eliane Hernández da el paso rumbo a 2027; se registra para buscar candidatura de MC en Irapuato",
+    "fecha": "23/12/2026 03:06",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/eliane-hernandez-da-el-paso-rumbo-a-2027-se-registra-para-buscar-candidatura-de-mc-en-irapuato-33705047",
+    "resumen": "Eliane Hernández Hinojosa anunció que buscará la precandidatura de Movimiento Ciudadano a la presidencia municipal de Irapuato rumbo a 2027"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Piden que elección de titular de Diversidad Sexual en Irapuato no sea “por el compadrazgo”",
+    "fecha": "23/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/piden-que-eleccion-de-titular-de-diversidad-sexual-en-irapuato-no-sea-por-el-compadrazgo-33702213",
+    "resumen": "Arturo Álvarez Martínez, presidente de Dehusex, pidió al gobierno de Lorena Alfaro García escuchar a la comunidad LGBTI+ y transparentar el procedimiento para designar a quien ocupará el cargo que dejó Evera Vica Chávez"
   },
   {
     "prioridad": 2,
@@ -78,85 +158,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/22/san-miguelito-benito-juarez-y-residencial-campestre-concentran-detenciones-por-delitos-en-irapuato-174589.html",
     "resumen": "En noviembre, policías municipales detuvieron a 375 personas en Irapuato, de las cuales 138 fueron señaladas por presuntos delitos como robo y posesión"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Amigos del Tren México comparte comida navideña con migrantes y personas vulnerables en Irapuato",
-    "fecha": "22/12/2026 20:09",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/22/amigos-del-tren-mexico-comparte-comida-navidena-con-migrantes-y-personas-vulnerables-en-irapuato-174580.html",
-    "resumen": "Alrededor de 120 personas disfrutaron de una comida navideña y recibieron paquetes con ropa, artículos de higiene y cobijas en Irapuato"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Productores de Purísima del Rincón logran avances sobre el trazo del tren Irapuato-Guadalajara",
-    "fecha": "22/12/2026 17:49",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/22/productores-de-purisima-del-rincon-logran-avances-sobre-el-trazo-del-tren-irapuato-guadalajara-174560.html",
-    "resumen": "El vocero José David López informó que la nueva propuesta ya no afectaría pozos, viviendas ni la red de riego, pero la vía sigue partiendo terrenos de cultivo"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "¿Quién es Carlos, el joven irapuatense hallado sin vida en Zihuatanejo?",
-    "fecha": "22/12/2026 15:50",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/quien-es-carlos-el-joven-irapuatense-hallado-sin-vida-en-zihuatanejo/",
-    "resumen": "Irapuato, Guanajuato.- Carlos Antonio Chagoya viajó a Zihuatanejo para disfrutar sus vacaciones escolares junto a su familia. El irapuatense fue arrastrado el domingo por las olas y localizado sin vida dos días después, unos kilómetros más lejos de donde se extravió. ¿Cómo ocurrió el accidente? Carlos pasaba unos días en la playa Larga en compañía de …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Muere motociclista tras impactarse contra un auto en la carretera Irapuato-Romita",
-    "fecha": "22/12/2026 15:33",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/22/muere-motociclista-tras-impactarse-contra-un-auto-en-la-carretera-irapuato-romita-174546.html",
-    "resumen": "Un adulto mayor perdió la vida tras sufrir un aparatoso accidente cuando viajaba en la carretera de Irapuato a Romita tras salir de trabajar"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Conoce el precio de la fruta en Irapuato",
-    "fecha": "22/12/2026 15:07",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/conoce-el-precio-de-la-fruta-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Si estas pensando en comprar fruta, en la Nave Porfiriana de Irapuato puedes encontrar distintas opciones y precios, en Notus realizamos un recorrido para conocer cuanto cuesta el kilo de cada variedad, donde los precios van desde los 15 hasta los 160 pesos por kilogramo. Naranja: $40 el kilo. Mandarina: $40 el kilo. …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Joven de Irapuato supera cirugía a corazón abierto y sale de terapia intensiva en vísperas de Navidad",
-    "fecha": "22/12/2026 13:58",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/joven-de-irapuato-supera-cirugia-a-corazon-abierto-y-sale-de-terapia-intensiva-en-visperas-de-navidad/",
-    "resumen": "Irapuato, Guanajuato.- A sus 25 años, Erick Gómez Solorio enfrentó una de las operaciones más importantes de su vida. El joven originario de Irapuato fue sometido a una cirugía a corazón abierto en el Hospital General de Irapuato, donde especialistas reemplazaron una válvula dañada y cerraron una abertura que presentaba en el corazón. Después de …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Hallan cuerpo de Carlos Antonio, el adolescente ahogado en Zihuatanejo",
-    "fecha": "22/12/2026 12:08",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/22/hallan-cuerpo-de-carlos-antonio-el-adolescente-ahogado-en-zihuatanejo-174524.html",
-    "resumen": "El joven Carlos Antonio había ido desde una comunidad de Irapuato a vacacionar en Zihuatanejo con su hermano y sus abuelos paternos"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "“Falleció como un guerrero”: despiden a Carlitos de la Banda Junior de Irapuato",
-    "fecha": "22/12/2026 11:44",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/fallecio-como-un-guerrero-despiden-a-carlitos-de-la-banda-junior-de-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- La muerte de Carlitos, integrante de la Banda Junior de Irapuato dejó al gremio musical de luto. “Ha fallecido como todo un guerrero, siempre con toda la actitud”, expresó la agrupación sobre la inesperada noticia del joven. Banda Junior se unió en oración por su partida y manifestó sus condolencias a la familia …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Detienen a dos hombres con dos escopetas y cartuchos en San Francisco de la Cruz",
-    "fecha": "22/12/2026 09:45",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/detienen-a-dos-hombres-con-dos-escopetas-y-cartuchos-en-san-francisco-de-la-cruz-irapuato-33702983",
-    "resumen": "Dos hombres, de 27 y 53 años, fueron detenidos por policías municipales en la comunidad de San Francisco de la Cruz, en Irapuato, luego de un reporte ciudadano por detonaciones de arma de fuego"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Motociclista fallece al derrapar en la carretera hacia San Agustín de los Tordos, en Irapuato",
-    "fecha": "22/12/2026 09:35",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/motociclista-fallece-al-derrapar-en-la-carretera-hacia-san-agustin-de-los-tordos-en-irapuato-33702864",
-    "resumen": "La víctima permanece sin identificar y la Fiscalía General del Estado realiza las investigaciones para determinar las causas del percance"
   }
 ]
