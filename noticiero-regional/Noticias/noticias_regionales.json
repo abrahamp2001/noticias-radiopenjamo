@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Policías de Abasolo paran labores para exigir aguinaldo y aumento",
+    "fecha": "22/12/2026 20:20",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/22/policias-de-abasolo-paran-labores-para-exigir-aguinaldo-y-aumento-174581.html",
+    "resumen": "Elementos de Seguridad Pública de Abasolo, protestaron por el pago del aguinaldo, uniformes y mejores salarios; el paro duró menos de una hora"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Exigen policías de Abasolo pago de aguinaldo",
     "fecha": "22/12/2026 18:17",
     "fuente": "Notus",
@@ -41,19 +49,11 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Deudas heredadas ponen en aprietos las finanzas de Pénjamo",
-    "fecha": "21/12/2026 23:03",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/21/deudas-heredadas-ponen-en-aprietos-las-finanzas-de-penjamo-174507.html",
-    "resumen": "La alcaldesa Yozajamby Molina señaló que el gobierno anterior dejó pendientes pagos al SATEG, CFE, SAT e IMSS, que ahora generan recargos al municipio"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Habitante de Pénjamo muere calcinado al chocar e incendiarse su auto en la carretera La Piedad-Numarán",
-    "fecha": "21/12/2026 19:50",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/21/habitante-de-penjamo-muere-calcinado-al-chocar-e-incendiarse-su-auto-en-la-carretera-la-piedad-numaran-174491.html",
-    "resumen": "La víctima fue identificada como Luis Felipe Andrade, \"El Porritas\", del fraccionamiento Villas de la Loma en La Barranca del Chillar de Pénjamo"
+    "titulo": "Familia abasolense solicita apoyo para la recuperación de Ángel Noé",
+    "fecha": "22/12/2026 22:30",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/familia-abasolense-solicita-apoyo-para-la-recuperacion-de-angel-noe/",
+    "resumen": "Organizan dos rifas solidarias en Abasolo para contribuir a los gastos médicos de Ángel Noé, quien se recupera de un accidente."
   },
   {
     "prioridad": 0,
@@ -62,6 +62,30 @@
     "fuente": "Notus",
     "url": "https://notus.com.mx/ocho-de-cada-diez-mujeres-que-pidieron-ayuda-en-guanajuato-vivieron-violencia-familiar/",
     "resumen": "Abasolo, Guanajuato.- Ocho de cada diez mujeres que solicitaron apoyo a la Secretaría de las Mujeres de Guanajuato durante 2026 vivieron violencia en el ámbito familiar. Ante esta situación, las autoridades aplicaron instrumentos para identificar el riesgo de violencia feminicida y emitir medidas de protección para quienes se encontraban en peligro. Hasta el momento, 6 …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Comerciantes de Irapuato piden frenar permisos a semifijos en el Centro",
+    "fecha": "22/12/2026 22:20",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/22/comerciantes-de-irapuato-piden-frenar-permisos-a-semifijos-en-el-centro-174593.html",
+    "resumen": "Comerciantes establecidos de Irapuato, denunciaron instalaciones eléctricas y cilindros de gas que consideran riesgosos en la plazuela y los portales."
+  },
+  {
+    "prioridad": 2,
+    "titulo": "San Miguelito, Benito Juárez y Residencial Campestre concentran detenciones por delitos en Irapuato",
+    "fecha": "22/12/2026 21:37",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/22/san-miguelito-benito-juarez-y-residencial-campestre-concentran-detenciones-por-delitos-en-irapuato-174589.html",
+    "resumen": "En noviembre, policías municipales detuvieron a 375 personas en Irapuato, de las cuales 138 fueron señaladas por presuntos delitos como robo y posesión"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Amigos del Tren México comparte comida navideña con migrantes y personas vulnerables en Irapuato",
+    "fecha": "22/12/2026 20:09",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/22/amigos-del-tren-mexico-comparte-comida-navidena-con-migrantes-y-personas-vulnerables-en-irapuato-174580.html",
+    "resumen": "Alrededor de 120 personas disfrutaron de una comida navideña y recibieron paquetes con ropa, artículos de higiene y cobijas en Irapuato"
   },
   {
     "prioridad": 2,
@@ -134,29 +158,5 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/policiaca/motociclista-fallece-al-derrapar-en-la-carretera-hacia-san-agustin-de-los-tordos-en-irapuato-33702864",
     "resumen": "La víctima permanece sin identificar y la Fiscalía General del Estado realiza las investigaciones para determinar las causas del percance"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Tandeos de agua, el escenario que Irapuato debe evitar: CIAG",
-    "fecha": "22/12/2026 08:58",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/tandeos-de-agua-el-escenario-que-irapuato-debe-evitar-ciag-33702370",
-    "resumen": "René Eloy Mendoza Franco, presidente del Colegio de Ingenieros del Agua de Guanajuato, señaló que el principal desafío de la ciudad será garantizar un suministro continuo y de calidad"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Erick, de 25 años, supera cirugía a corazón abierto en Irapuato y sale de terapia intensiva antes de Navidad",
-    "fecha": "22/12/2026 08:50",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/erick-de-25-anos-supera-cirugia-a-corazon-abierto-en-irapuato-y-sale-de-terapia-intensiva-antes-de-navidad-33702162",
-    "resumen": "El joven comerciante nació con una afección cardíaca que comenzó a limitar sus actividades cotidianas; especialistas del Hospital General de Irapuato reemplazaron una válvula y cerraron una abertura en su corazón"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato arrastra desde 2025 pendientes en reglamentos de mercados, tránsito y movilidad",
-    "fecha": "22/12/2026 08:36",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-arrastra-desde-2025-pendientes-en-reglamentos-de-mercados-transito-y-movilidad-33702055",
-    "resumen": "La síndica Karen Guerra Ramírez adelantó que el Ayuntamiento prevé comenzar a emitir nuevos ordenamientos durante 2027, último año de la administración de Lorena Alfaro García"
   }
 ]
