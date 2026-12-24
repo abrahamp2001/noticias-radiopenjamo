@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Autoridades mantienen operativo tras tiroteo en Pénjamo",
+    "fecha": "24/12/2026 11:47",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/autoridades-mantienen-operativo-tras-tiroteo-en-penjamo/",
+    "resumen": "Pénjamo, Guanajuato.- Luego del tiroteo entre civiles que dejó dos detenidos y tres lesionados en Pénjamo, las autoridades mantienen un operativo de vigilancia e investigación con los presuntos relacionados. Supuestamente, testigos señalaron a dos hombres con los rostros cubiertos que habían huido en una motocicleta. El hecho fue reportado la tarde del miércoles, cuando vecinos …"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Pénjamo reporta baja en robos, pero evita hablar de homicidios",
     "fecha": "23/12/2026 23:01",
     "fuente": "Periódico Correo",
@@ -51,7 +59,7 @@
     "prioridad": 0,
     "titulo": "Arranca pavimentación de calle en Rancho Nuevo de la Cruz, Abasolo",
     "fecha": "23/12/2026 15:24",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/arranca-pavimentacion-de-calle-en-rancho-nuevo-de-la-cruz-abasolo/",
     "resumen": "Abasolo, Guanajuato.- Con una inversión de 15 millones 547 mil 331 pesos, el Gobierno Municipal de Abasolo inició la construcción de pavimento con concreto hidráulico en la calle Circuito, ubicada en la comunidad de Rancho Nuevo de la Cruz. La obra contempla también trabajos de drenaje sanitario, red de agua potable, banquetas y guarniciones. El …"
   },
@@ -80,44 +88,36 @@
     "resumen": "Percance a la altura de la Expo Agropecuaria genera afectaciones viales y movilización de cuerpos de emergencia."
   },
   {
-    "prioridad": 0,
-    "titulo": "Prevención Social de Abasolo orienta a estudiantes y familias sobre seguridad en internet",
-    "fecha": "23/12/2026 12:03",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/abasolo-prevencion-social-seguridad-digital-comunidad-educativa/",
-    "resumen": "La jornada abordó cómo proteger cuentas personales, evitar compartir datos sensibles y navegar de forma segura."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Pénjamo reporta 63.29 millones de pesos en pagos y presenta avances de 62 obras",
-    "fecha": "23/12/2026 12:03",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/penjamo-balance-financiero-obra-publica-diciembre-2026/",
-    "resumen": "La alcaldesa Yozajamby Molina presentó el balance municipal del 23 de diciembre. El Ayuntamiento reportó 28 obras concluidas, 32 en ejecución y dos pendientes de iniciar."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Accidente en carretera Irapuato-Abasolo genera tráfico",
-    "fecha": "23/12/2026 11:23",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/accidente-en-carretera-irapuato-abasolo-genera-trafico/",
-    "resumen": "Irapuato, Guanajuato.- Un accidente vial sobre la carretera Irapuato-Abasolo, en el tramo aledaño al la Expo Agropecuaria, provocó el cierre parcial del sentido de Abasolo a Irapuato. Al parecer un vehículo particular y un tráiler estarían involucrado en un choque por alcance. Elementos de la Policía Municipal y paramédicos de la cruz Roja se movilizaron …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Más de seis mil mujeres atendidas en Guanajuato bajo las acciones de la alerta de género: Itzel Balderas",
-    "fecha": "23/12/2026 04:03",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/mas-de-seis-mil-mujeres-atendidas-en-guanajuato-bajo-las-acciones-de-la-alerta-de-genero-itzel-balderas-33705648",
-    "resumen": "El estado reporta avances en las 40 recomendaciones emitidas por la Federación. En Abasolo, 59 mujeres recibieron atención especializada, con 421 servicios de trabajo social, psicología y asesoría jurídica"
-  },
-  {
     "prioridad": 1,
-    "titulo": "“El Belén de San Francisco”: el monumental nacimiento que llena de fe y tradición a Cuerámaro, Guanajuato",
-    "fecha": "23/12/2026 08:24",
+    "titulo": "De la ingeniería agroindustrial a los helados artesanales: Elvia Canchola apuesta por emprender en Cuerámaro",
+    "fecha": "24/12/2026 01:00",
     "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/gossip/el-belen-de-san-francisco-el-monumental-nacimiento-que-llena-de-fe-y-tradicion-a-cueramaro-guanajuato-33693482",
-    "resumen": "Con un arduo trabajo en equipo, el padre Octavio Cervantes Andrade, junto con la familia Cruz Mendoza, dieron vida a esta hermosa representación navideña, que reúne cerca de 2 mil figuras y alrededor de 6 mil focos"
+    "url": "https://oem.com.mx/elsoldeirapuato/local/de-la-ingenieria-agroindustrial-a-los-helados-artesanales-elvia-canchola-apuesta-por-emprender-en-cueramaro-33715056",
+    "resumen": "Después de trabajar en empresas del sector alimentario, Elvia Canchola Torres decidió regresar a su municipio y comenzar un negocio propio. Con Helados Cuerámaro, elabora productos a base de fruta de la región y leche, mientras busca financiamiento para abrir una sucursal y ampliar la distribución"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Operador “se duerme” e impacta el camión contra muro de contención en la Silao-Irapuato",
+    "fecha": "24/12/2026 14:17",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/operador-se-duerme-e-impacta-el-camion-contra-muro-de-contencion-en-la-silao-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Un camión de transporte de personal de la empresa TEB chocó contra la barrera de contención en la carretera Irapuato-Silao. No se reportaron personas lesionadas. El percance ocurrió sobre la carretera federal 45, en el tramo de Silao hacia Irapuato, a la altura de la comunidad de Aldama, justo antes de subir el …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Pirotecnia y accidentes en casa: 50 menores sufrieron quemaduras graves en Guanajuato durante 2026",
+    "fecha": "24/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/pirotecnia-y-accidentes-en-casa-50-menores-sufrieron-quemaduras-graves-en-guanajuato-durante-2026-33712936",
+    "resumen": "La Secretaría de Salud llamó a las familias a extremar precauciones durante las fiestas; en Irapuato, Protección Civil mantiene operativos contra la venta y uso de cohetes hasta después del 7 de enero"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Conseguir empleo, el verdadero reto para las personas con discapacidad: CRIT Guanajuato",
+    "fecha": "24/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/conseguir-empleo-el-verdadero-reto-para-las-personas-con-discapacidad-crit-guanajuato-33712167",
+    "resumen": "Aunque durante 2026 al menos 113 personas con discapacidad lograron incorporarse al mercado laboral en Irapuato, el desafío sigue siendo abrir más espacios, vencer prejuicios y garantizar condiciones de trabajo dignas"
   },
   {
     "prioridad": 2,
@@ -155,7 +155,7 @@
     "prioridad": 2,
     "titulo": "Fallece hombre por “hipotermia” en Irapuato",
     "fecha": "23/12/2026 15:45",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/fallece-hombre-por-hipotermia-en-irapuato/",
     "resumen": "Irapuato, Guanajuato.- Un hombre en “situación de calle”, fue encontrado sin vida en la colonia Roma, en Irapuato. La víctima al parecer pudo morir por hipotermia. El hecho ocurrió sobre la calle Juventus, donde vecinos reportaron la presencia una persona aparentemente sin vida en la vía pública, esto tras recibir el reporte, elementos de la …"
   }
