@@ -1,6 +1,22 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Pénjamo reporta baja en robos, pero evita hablar de homicidios",
+    "fecha": "23/12/2026 23:01",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/23/penjamo-reporta-baja-en-robos-pero-evita-hablar-de-homicidios-174680.html",
+    "resumen": "Mientras la alcaldesa destacó reducciones en delitos patrimoniales, cinco personas murieron en ataques armados durante el fin de semana en Pénjamo"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Migrantes de Pénjamo relatan extorsiones en el retorno y el alza del \"pollero\" de 200 a 15 mil dólares",
+    "fecha": "23/12/2026 22:04",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/23/migrantes-de-penjamo-relatan-extorsiones-en-el-retorno-y-el-alza-del-pollero-de-200-a-15-mil-dolares-174673.html",
+    "resumen": "Arturo González, Carlos Méndez y Juan Pérez contaron que son extorsionados en la aduana y retenes; don Carlos, tras 40 años como migrante"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Reportan enfrentamiento armado en Pénjamo; saldo preliminar de tres lesionados y dos detenidos",
     "fecha": "23/12/2026 18:40",
     "fuente": "Pénjamo TV",
@@ -89,35 +105,11 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Policías de Abasolo suspenden labores de manera breve para exigir mejoras laborales",
-    "fecha": "23/12/2026 03:24",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/policias-de-abasolo-suspenden-labores-de-manera-breve-para-exigir-mejoras-laborales-33705028",
-    "resumen": "El retraso en el pago del aguinaldo, la revisión de salarios, la entrega de uniformes y las condiciones de las instalaciones formaron parte de las inconformidades planteadas por elementos de Seguridad Pública durante una reunión con el alcalde Job Gallardo Santellano"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Policías de Abasolo paran labores para exigir aguinaldo y aumento",
-    "fecha": "22/12/2026 20:20",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/22/policias-de-abasolo-paran-labores-para-exigir-aguinaldo-y-aumento-174581.html",
-    "resumen": "Elementos de Seguridad Pública de Abasolo, protestaron por el pago del aguinaldo, uniformes y mejores salarios; el paro duró menos de una hora"
-  },
-  {
-    "prioridad": 0,
     "titulo": "Más de seis mil mujeres atendidas en Guanajuato bajo las acciones de la alerta de género: Itzel Balderas",
     "fecha": "23/12/2026 04:03",
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/mas-de-seis-mil-mujeres-atendidas-en-guanajuato-bajo-las-acciones-de-la-alerta-de-genero-itzel-balderas-33705648",
     "resumen": "El estado reporta avances en las 40 recomendaciones emitidas por la Federación. En Abasolo, 59 mujeres recibieron atención especializada, con 421 servicios de trabajo social, psicología y asesoría jurídica"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Familia abasolense solicita apoyo para la recuperación de Ángel Noé",
-    "fecha": "22/12/2026 22:30",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/familia-abasolense-solicita-apoyo-para-la-recuperacion-de-angel-noe/",
-    "resumen": "Organizan dos rifas solidarias en Abasolo para contribuir a los gastos médicos de Ángel Noé, quien se recupera de un accidente."
   },
   {
     "prioridad": 1,
@@ -126,6 +118,30 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/gossip/el-belen-de-san-francisco-el-monumental-nacimiento-que-llena-de-fe-y-tradicion-a-cueramaro-guanajuato-33693482",
     "resumen": "Con un arduo trabajo en equipo, el padre Octavio Cervantes Andrade, junto con la familia Cruz Mendoza, dieron vida a esta hermosa representación navideña, que reúne cerca de 2 mil figuras y alrededor de 6 mil focos"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Salud Mental de Irapuato advierte que depresión y ansiedad pueden intensificarse en fiestas decembrinas",
+    "fecha": "23/12/2026 22:50",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/23/salud-mental-de-irapuato-advierte-que-depresion-y-ansiedad-pueden-intensificarse-en-fiestas-decembrinas-174679.html",
+    "resumen": "Angélica Fernanda Rea Honesto explicó que duelos, problemas familiares y económicos o la soledad agravan los síntomas durante las fiestas decembrinas"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Menos donativos ponen en aprietos a Villa Infantil en Irapuato",
+    "fecha": "23/12/2026 21:20",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/23/menos-donativos-ponen-en-aprietos-a-villa-infantil-en-irapuato-174669.html",
+    "resumen": "La institución recibió regalos y alimentos en Navidad, pero tuvo menos aportaciones económicas para sostener sus gastos de operación en Irapuato"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Mujeres encabezan registros de MC para alcaldías de Guanajuato",
+    "fecha": "23/12/2026 19:51",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/23/mujeres-encabezan-registros-de-mc-para-alcaldias-de-guanajuato-174660.html",
+    "resumen": "Yulma Rocha reconoció la participación de aspirantes de Salvatierra, Irapuato, Celaya y otros municipios de Guanajuato en el proceso interno de MC"
   },
   {
     "prioridad": 2,
@@ -142,21 +158,5 @@
     "fuente": "Notus",
     "url": "https://notus.com.mx/fallece-hombre-por-hipotermia-en-irapuato/",
     "resumen": "Irapuato, Guanajuato.- Un hombre en “situación de calle”, fue encontrado sin vida en la colonia Roma, en Irapuato. La víctima al parecer pudo morir por hipotermia. El hecho ocurrió sobre la calle Juventus, donde vecinos reportaron la presencia una persona aparentemente sin vida en la vía pública, esto tras recibir el reporte, elementos de la …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Borracheras, pleitos y escándalos encabezan las detenciones en Irapuato",
-    "fecha": "23/12/2026 15:33",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/borracheras-pleitos-y-escandalos-encabezan-las-detenciones-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Pleitos, personas alcoholizadas, discusiones y escándalos encabezaron las detenciones en Irapuato durante noviembre. En total se registraron 375 detenciones, la mayoría por faltas administrativas, según el reporte del Observatorio Ciudadano Irapuato ¿Cómo Vamos? El estudio expuso que 237 personas fueron detenidas por faltas administrativas, mientras que 138 fueron arrestadas por presuntos delitos. Entre …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Asesinan a una mujer y lesionan a un hombre en Quinta San Joaquín, Irapuato; hay un detenido",
-    "fecha": "23/12/2026 14:51",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/23/asesinan-a-una-mujer-y-lesionan-a-un-hombre-en-quinta-san-joaquin-irapuato-hay-un-detenido-174627.html",
-    "resumen": "El ataque armado registrado en la zona sur de Irapuato fue reportado al sistema de emergencias, donde habitantes reportaron detonaciones de arma de fuego"
   }
 ]
