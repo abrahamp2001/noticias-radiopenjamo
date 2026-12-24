@@ -1,6 +1,70 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Reportan enfrentamiento armado en Pénjamo; saldo preliminar de tres lesionados y dos detenidos",
+    "fecha": "23/12/2026 18:40",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/reportan-enfrentamiento-armado-en-penjamo-saldo-preliminar-de-tres-lesionados-y-dos-detenidos/",
+    "resumen": "El Suroeste Informa reporta tres lesionados y dos detenidos tras un enfrentamiento armado en Pénjamo. Las cifras están pendientes de confirmación oficial."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Alarman balaceras en Pénjamo; reportan más de 50 disparos cerca de oficinas del Registro Civil",
+    "fecha": "23/12/2026 18:23",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/23/alarman-balaceras-en-penjamo-reportan-mas-de-50-disparos-cerca-de-oficinas-del-registro-civil-174649.html",
+    "resumen": "Operativos tras las balaceras en distintas zonas de Pénjamo dejaron al menos tres detenidos que habrían participado en las detonaciones"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Reconoce Job Gallardo el “cansancio” de los policías en Abasolo",
+    "fecha": "23/12/2026 16:49",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/reconoce-job-gallardo-el-cansancio-de-los-policias-en-abasolo/",
+    "resumen": "Abasolo, Guanajuato.- El gobierno municipal de Abasolo analiza mejorar los horarios de sus policías, luego de reconocer que los turnos actuales de 24 por 24 horas generan desgaste físico y afectan su desempeño, aunque por ahora no hay fecha para el cambio. El alcalde Job Gallardo mencionó que se analiza cambiar el esquema de trabajo …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Tránsitos de Abasolo denuncian que tampoco han recibido aguinaldo",
+    "fecha": "23/12/2026 15:55",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/transitos-de-abasolo-denuncian-que-tampoco-han-recibido-aguinaldo/",
+    "resumen": "Abasolo, Guanajuato.- Un día después de la protesta de policías municipales, elementos de Tránsito de Abasolo denunciaron que a su corporación al parecer tampoco le han pagado el aguinaldo. Según el testimonio de uno de los tránsitos municipales supuestamente son 43 los agentes afectados; el trabajador, quien pidió el anonimato, señaló que hasta este miércoles …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Arranca pavimentación de calle en Rancho Nuevo de la Cruz, Abasolo",
+    "fecha": "23/12/2026 15:24",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/arranca-pavimentacion-de-calle-en-rancho-nuevo-de-la-cruz-abasolo/",
+    "resumen": "Abasolo, Guanajuato.- Con una inversión de 15 millones 547 mil 331 pesos, el Gobierno Municipal de Abasolo inició la construcción de pavimento con concreto hidráulico en la calle Circuito, ubicada en la comunidad de Rancho Nuevo de la Cruz. La obra contempla también trabajos de drenaje sanitario, red de agua potable, banquetas y guarniciones. El …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Abasolo presenta avances en acciones contra la violencia de género",
+    "fecha": "23/12/2026 15:13",
+    "fuente": "Notus página 2",
+    "url": "https://notus.com.mx/abasolo-presenta-avances-en-acciones-contra-la-violencia-de-genero/",
+    "resumen": "Abasolo, Guanajuato.- El Gobierno Municipal de Abasolo presentó los avances de las acciones implementadas para prevenir, atender y erradicar la violencia contra las mujeres, como parte de los trabajos relacionados con la Alerta de Violencia de Género contra las Mujeres (AVGM). Durante una rueda de prensa encabezada por el presidente municipal, Job Eduardo Gallardo Santellano, …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Pénjamo reporta avances en obra pública y atiende adeudos por 84.6 millones de pesos",
+    "fecha": "23/12/2026 15:07",
+    "fuente": "Notus página 2",
+    "url": "https://notus.com.mx/penjamo-reporta-avances-en-obra-publica-y-atiende-adeudos-por-84-6-millones-de-pesos/",
+    "resumen": "Pénjamo, Guanajuato.- El Gobierno de Pénjamo ha atendido compromisos financieros por 84.6 millones de pesos, de los más de 130.8 millones que recibió como adeudos al inicio de la administración 2024-2027. Este fue uno de los principales resultados presentados por la alcaldesa Yozajamby Molina durante una conferencia de prensa en la que también expuso los …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Accidente vehicular provoca afectaciones en la carretera Abasolo–Irapuato",
+    "fecha": "23/12/2026 15:02",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/accidente-vehicular-provoca-afectaciones-en-la-carretera-abasolo-irapuato/",
+    "resumen": "Percance a la altura de la Expo Agropecuaria genera afectaciones viales y movilización de cuerpos de emergencia."
+  },
+  {
+    "prioridad": 0,
     "titulo": "Prevención Social de Abasolo orienta a estudiantes y familias sobre seguridad en internet",
     "fecha": "23/12/2026 12:03",
     "fuente": "Pénjamo TV",
@@ -19,7 +83,7 @@
     "prioridad": 0,
     "titulo": "Accidente en carretera Irapuato-Abasolo genera tráfico",
     "fecha": "23/12/2026 11:23",
-    "fuente": "Notus",
+    "fuente": "Notus página 3",
     "url": "https://notus.com.mx/accidente-en-carretera-irapuato-abasolo-genera-trafico/",
     "resumen": "Irapuato, Guanajuato.- Un accidente vial sobre la carretera Irapuato-Abasolo, en el tramo aledaño al la Expo Agropecuaria, provocó el cierre parcial del sentido de Abasolo a Irapuato. Al parecer un vehículo particular y un tráiler estarían involucrado en un choque por alcance. Elementos de la Policía Municipal y paramédicos de la cruz Roja se movilizaron …"
   },
@@ -41,38 +105,6 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Exigen policías de Abasolo pago de aguinaldo",
-    "fecha": "22/12/2026 18:17",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/exigen-policias-de-abasolo-pago-de-aguinaldo/",
-    "resumen": "Abasolo, Guanajuato.- Elementos de Seguridad Pública de Abasolo de los turnos matutino y vespertino se unieron en protesta por el supuesto retraso de pago del aguinaldo. Algunos trabajadores se inconformaron porque supuestamente no les dieron el aguinaldo, además de exigir contar con el equipo necesario para cumplir sus labores, como el uniforme. De acuerdo con …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Regidor de Pénjamo insinúa que regidor de MORENA pidió “moches”",
-    "fecha": "22/12/2026 17:25",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/regidor-de-penjamo-insinua-que-regidor-de-morena-pidio-moches/",
-    "resumen": "Pénjamo, Guanajuato. Los regidores Rolando Flores, de Morena, y Luis Valle regidor independiente, protagonizaron un intercambio de señalamientos durante la sesión de Cabildo. El ex panista habló de presuntos “moches” de Rolando relacionados con la feria. La discusión quedó registrada cuando Rolando Flores afirmó que Valle “estaba haciendo campaña en el otro lado” y que …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Volcadura en la Irapuato-Abasolo deja a adulto mayor prensado",
-    "fecha": "22/12/2026 17:03",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/volcadura-en-la-irapuato-abasolo-deja-a-adulto-mayor-prensado/",
-    "resumen": "Irapuato, Guanajuato.- La volcadura de un automóvil sobre la carretera Irapuato-Abasolo a la altura del Rastro Municipal dejó al menos una persona lesionada. De acuerdo con los primeros reportes, un hombre al parecer de la tercera edad fue trasladado a un hospital luego de quedar prensado. Según la información preliminar, el vehículo Nissan Versa color …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Abasolo atiende 54 casos de violencia contra la mujer",
-    "fecha": "22/12/2026 14:44",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/abasolo-atiende-54-casos-de-violencia-contra-la-mujer/",
-    "resumen": "Abasolo, Guanajuato.- Durante 2026, Abasolo atendió 54 casos de violencia contra la mujer y destinó apoyos de 25 mil pesos a 200 beneficiarias para impulsar su independencia económica, dio a conocer el alcalde Job Gallardo Santellano. El informe se realizó durante un encuentro entre autoridades estatales y municipales, en el que se revisaron los avances …"
-  },
-  {
-    "prioridad": 0,
     "titulo": "Más de seis mil mujeres atendidas en Guanajuato bajo las acciones de la alerta de género: Itzel Balderas",
     "fecha": "23/12/2026 04:03",
     "fuente": "El Sol de Irapuato",
@@ -88,14 +120,6 @@
     "resumen": "Organizan dos rifas solidarias en Abasolo para contribuir a los gastos médicos de Ángel Noé, quien se recupera de un accidente."
   },
   {
-    "prioridad": 0,
-    "titulo": "Ocho de cada diez mujeres que pidieron ayuda en Guanajuato vivieron violencia familiar",
-    "fecha": "22/12/2026 17:04",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/ocho-de-cada-diez-mujeres-que-pidieron-ayuda-en-guanajuato-vivieron-violencia-familiar/",
-    "resumen": "Abasolo, Guanajuato.- Ocho de cada diez mujeres que solicitaron apoyo a la Secretaría de las Mujeres de Guanajuato durante 2026 vivieron violencia en el ámbito familiar. Ante esta situación, las autoridades aplicaron instrumentos para identificar el riesgo de violencia feminicida y emitir medidas de protección para quienes se encontraban en peligro. Hasta el momento, 6 …"
-  },
-  {
     "prioridad": 1,
     "titulo": "“El Belén de San Francisco”: el monumental nacimiento que llena de fe y tradición a Cuerámaro, Guanajuato",
     "fecha": "23/12/2026 08:24",
@@ -105,58 +129,34 @@
   },
   {
     "prioridad": 2,
-    "titulo": "Asesinan a “pareja” en Irapuato",
-    "fecha": "23/12/2026 11:49",
+    "titulo": "Muere motociclista tras ser arrollado en la autopista Querétaro-Irapuato",
+    "fecha": "23/12/2026 16:01",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/23/muere-motociclista-tras-ser-arrollado-en-la-autopista-queretaro-irapuato-174634.html",
+    "resumen": "En el accidente en la autopista Querétaro-Irapuato, se vio involucrado un tráiler, por lo que el conductor detuvo su marcha y espero a las autoridades"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Fallece hombre por “hipotermia” en Irapuato",
+    "fecha": "23/12/2026 15:45",
     "fuente": "Notus",
-    "url": "https://notus.com.mx/asesinan-a-pareja-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Una mujer y un hombre perdieron la vida luego de ser víctimas de una agresión a balazos en la colonia Quinta San Joaquín en Irapuato; fue detenido un hombre que presuntamente estaría relacionado con el ataque. Los hechos ocurrieron en la calle Quinta de los Laureles, de la colonia Quinta San Joaquín, donde …"
+    "url": "https://notus.com.mx/fallece-hombre-por-hipotermia-en-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Un hombre en “situación de calle”, fue encontrado sin vida en la colonia Roma, en Irapuato. La víctima al parecer pudo morir por hipotermia. El hecho ocurrió sobre la calle Juventus, donde vecinos reportaron la presencia una persona aparentemente sin vida en la vía pública, esto tras recibir el reporte, elementos de la …"
   },
   {
     "prioridad": 2,
-    "titulo": "Invitan al Último Trote del Año en Irapuato: será gratuito y de 10 kilómetros",
-    "fecha": "23/12/2026 09:12",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/deportes/invitan-al-ultimo-trote-del-ano-en-irapuato-sera-gratuito-y-de-10-kilometros-33713250",
-    "resumen": "Un evento organizado por Carlos Cordero y Así o más Rico con distancia de 10 kilómetros"
+    "titulo": "Borracheras, pleitos y escándalos encabezan las detenciones en Irapuato",
+    "fecha": "23/12/2026 15:33",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/borracheras-pleitos-y-escandalos-encabezan-las-detenciones-en-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Pleitos, personas alcoholizadas, discusiones y escándalos encabezaron las detenciones en Irapuato durante noviembre. En total se registraron 375 detenciones, la mayoría por faltas administrativas, según el reporte del Observatorio Ciudadano Irapuato ¿Cómo Vamos? El estudio expuso que 237 personas fueron detenidas por faltas administrativas, mientras que 138 fueron arrestadas por presuntos delitos. Entre …"
   },
   {
     "prioridad": 2,
-    "titulo": "¿Costco sigue en los planes para Irapuato? Esto se sabe sobre su posible llegada",
-    "fecha": "23/12/2026 06:56",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/costco-sigue-en-los-planes-para-irapuato-esto-se-sabe-sobre-su-posible-llegada-33711963",
-    "resumen": "La ciudad aparece entre los siete nuevos mercados que la cadena estadounidense contempla para ampliar su presencia en México; busca zonas metropolitanas con más de 500 mil habitantes y terrenos de hasta 20 mil metros cuadrados para sus nuevas bodegas"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Eliane Hernández da el paso rumbo a 2027; se registra para buscar candidatura de MC en Irapuato",
-    "fecha": "23/12/2026 03:06",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/eliane-hernandez-da-el-paso-rumbo-a-2027-se-registra-para-buscar-candidatura-de-mc-en-irapuato-33705047",
-    "resumen": "Eliane Hernández Hinojosa anunció que buscará la precandidatura de Movimiento Ciudadano a la presidencia municipal de Irapuato rumbo a 2027"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Piden que elección de titular de Diversidad Sexual en Irapuato no sea “por el compadrazgo”",
-    "fecha": "23/12/2026 01:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/piden-que-eleccion-de-titular-de-diversidad-sexual-en-irapuato-no-sea-por-el-compadrazgo-33702213",
-    "resumen": "Arturo Álvarez Martínez, presidente de Dehusex, pidió al gobierno de Lorena Alfaro García escuchar a la comunidad LGBTI+ y transparentar el procedimiento para designar a quien ocupará el cargo que dejó Evera Vica Chávez"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Comerciantes de Irapuato piden frenar permisos a semifijos en el Centro",
-    "fecha": "22/12/2026 22:20",
+    "titulo": "Asesinan a una mujer y lesionan a un hombre en Quinta San Joaquín, Irapuato; hay un detenido",
+    "fecha": "23/12/2026 14:51",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/22/comerciantes-de-irapuato-piden-frenar-permisos-a-semifijos-en-el-centro-174593.html",
-    "resumen": "Comerciantes establecidos de Irapuato, denunciaron instalaciones eléctricas y cilindros de gas que consideran riesgosos en la plazuela y los portales."
-  },
-  {
-    "prioridad": 2,
-    "titulo": "San Miguelito, Benito Juárez y Residencial Campestre concentran detenciones por delitos en Irapuato",
-    "fecha": "22/12/2026 21:37",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/22/san-miguelito-benito-juarez-y-residencial-campestre-concentran-detenciones-por-delitos-en-irapuato-174589.html",
-    "resumen": "En noviembre, policías municipales detuvieron a 375 personas en Irapuato, de las cuales 138 fueron señaladas por presuntos delitos como robo y posesión"
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/23/asesinan-a-una-mujer-y-lesionan-a-un-hombre-en-quinta-san-joaquin-irapuato-hay-un-detenido-174627.html",
+    "resumen": "El ataque armado registrado en la zona sur de Irapuato fue reportado al sistema de emergencias, donde habitantes reportaron detonaciones de arma de fuego"
   }
 ]
