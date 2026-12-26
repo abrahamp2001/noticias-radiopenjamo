@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Navidad deja jornada de incendios y movilización de bomberos en Abasolo",
+    "fecha": "25/12/2026 19:07",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/25/navidad-deja-jornada-de-incendios-y-movilizacion-de-bomberos-en-abasolo-174745.html",
+    "resumen": "En Abasolo se reportaron varios incendios en distintos puntos del municipio, algunos en la zona serrana. Una casa resultó afectada"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Navidad con múltiples incendios en Abasolo; Job Gallardo llama a evitar la pirotecnia",
     "fecha": "25/12/2026 14:21",
     "fuente": "Pénjamo TV",
@@ -17,11 +25,43 @@
   },
   {
     "prioridad": 1,
+    "titulo": "Director de Desarrollo Social de Huanímaro deja el PRI y se afilia al PAN",
+    "fecha": "25/12/2026 20:07",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/25/director-de-desarrollo-social-de-huanimaro-deja-el-pri-y-se-afilia-al-pan-174751.html",
+    "resumen": "Juan Sierra Chacón anunció en redes sociales que concluyó con éxito su proceso de afiliación a Acción Nacional; se perfila como posible aspirante a la alcaldía"
+  },
+  {
+    "prioridad": 1,
     "titulo": "Villas Navideñas en Manuel Doblado: continúa la tradición",
     "fecha": "25/12/2026 16:46",
     "fuente": "Notus",
     "url": "https://notus.com.mx/villas-navidenas-en-manuel-doblado-continua-la-tradicion/",
     "resumen": "Manuel Doblado, Guanajuato.-  A través de la dirección de Desarrollo Social, Rural y Económico de Manuel Doblado, se dio lugar a la presentación de un evento que ya se ha convertido en una tradición en Manuel Doblado: Las Villas Navideñas. El Presidente Municipal, Ing. Gustavo Adolfo Alfaro Reyes emitió un mensaje para las familias dobladenses en …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Música y danza llenan de talento la Villa Navideña de Irapuato",
+    "fecha": "25/12/2026 20:10",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/25/musica-y-danza-llenan-de-talento-la-villa-navidena-de-irapuato-174752.html",
+    "resumen": "El Foro Cultural de la plazuela Miguel Hidalgo reúne a artistas y agrupaciones de Irapuato, con presentaciones gratuitas hasta enero"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Trinca Fresera del Irapuato regresa a entrenamientos para la segunda vuelta de la Liga Premier",
+    "fecha": "25/12/2026 19:49",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/deportes/trinca-fresera-del-irapuato-regresa-a-entrenamientos-para-la-segunda-vuelta-de-la-liga-premier-33729812",
+    "resumen": "Prepara el profesor Luis Almada a la Trinca Fresera para la segunda vuelta de la Liga Premier"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Trabajadores de limpieza de Irapuato barren las calles desde temprano en Navidad",
+    "fecha": "25/12/2026 19:16",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/25/trabajadores-de-limpieza-de-irapuato-barren-las-calles-desde-temprano-en-navidad-174746.html",
+    "resumen": "Mientras muchas familias descansaban o convivían el 25 de diciembre, el personal de barrido manual recorrió las vialidades de Irapuato"
   },
   {
     "prioridad": 2,
@@ -118,29 +158,5 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/contadores-piden-revisar-que-el-gasto-en-obras-y-servicios-de-irapuato-no-este-inflado-33728284",
     "resumen": "El presupuesto de Irapuato para 2027 será de 4 mil 173 millones de pesos; contadores buscan revisar su distribución, costos y aplicación"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "¿Quién cuida a quienes cuidan? El desgaste y los gastos que enfrentan familias de Irapuato",
-    "fecha": "25/12/2026 07:51",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/quien-cuida-a-quienes-cuidan-el-desgaste-y-los-gastos-que-enfrentan-familias-de-irapuato-33728025",
-    "resumen": "Conseguir dinero para comprar pañales y medicamentos, pagar traslados y acompañar a sus familiares a rehabilitación son parte de las tareas que asumen las personas cuidadoras, quienes también necesitan atención para preservar su propia salud"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato amanece con calidad del aire moderada en Navidad; pirotecnia mantiene la alerta ambiental",
-    "fecha": "25/12/2026 05:23",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-amanece-con-calidad-del-aire-moderada-en-navidad-pirotecnia-mantiene-la-alerta-ambiental-33727232",
-    "resumen": "Una plataforma reportó un índice de 70 puntos durante la mañana de este 25 de diciembre, con presencia de partículas PM2.5; las estaciones oficiales de monitoreo no cuentan con registros recientes para confirmar las condiciones en la ciudad"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato: el tren del desarrollo frente al descarrilamiento político",
-    "fecha": "25/12/2026 03:58",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/analisis/irapuato-el-tren-del-desarrollo-frente-al-descarrilamiento-politico-33726872",
-    "resumen": ""
   }
 ]
