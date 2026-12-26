@@ -16,14 +16,6 @@
     "resumen": "Bomberos y Protección Civil atendieron múltiples incendios en Abasolo durante las celebraciones navideñas. El alcalde pidió evitar el uso indebido de pirotecnia."
   },
   {
-    "prioridad": 0,
-    "titulo": "Bomberos pasan navidad combatiendo incendios en Abasolo",
-    "fecha": "25/12/2026 11:58",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/bomberos-pasan-navidad-combatiendo-incendios-en-abasolo/",
-    "resumen": "Abasolo, Guanajuato.- Bomberos y Protección Civil de Abasolo pasaron Nochebuena y Navidad atendiendo incendios en su mayoría provocados por el uso de pirotecnia. Al menos seis colonias reportaron incidentes, además del cerro entre Las Margaritas y Potreros, poniendo en riesgo viviendas y vehículos. Pese a que las autoridades hicieron un llamado a evitar el uso …"
-  },
-  {
     "prioridad": 1,
     "titulo": "Director de Desarrollo Social de Huanímaro deja el PRI y se afilia al PAN",
     "fecha": "25/12/2026 20:07",
@@ -38,6 +30,38 @@
     "fuente": "Notus",
     "url": "https://notus.com.mx/villas-navidenas-en-manuel-doblado-continua-la-tradicion/",
     "resumen": "Manuel Doblado, Guanajuato.-  A través de la dirección de Desarrollo Social, Rural y Económico de Manuel Doblado, se dio lugar a la presentación de un evento que ya se ha convertido en una tradición en Manuel Doblado: Las Villas Navideñas. El Presidente Municipal, Ing. Gustavo Adolfo Alfaro Reyes emitió un mensaje para las familias dobladenses en …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Visita a los babuinos del Zoológico de Irapuato estas vacaciones",
+    "fecha": "26/12/2026 12:13",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/visita-a-los-babuinos-del-zoologico-de-irapuato-estas-vacaciones/",
+    "resumen": "Irapuato, Guanajuato.- En estas vacaciones de fin de año, el Zoológico de Irapuato es una excelente opción para pasar un día divertido, al mismo tiempo que aprendes y conoces de la naturaleza. Y uno de sus habitantes es el Papión de Guinea, también conocido como Babuino. Originario de África, tiene una longevidad de 35 a …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Del jaguar al mono araña, así trabaja el Zoológico de Irapuato para conservar cinco especies",
+    "fecha": "26/12/2026 06:51",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/del-jaguar-al-mono-arana-asi-trabaja-el-zoologico-de-irapuato-para-conservar-cinco-especies-33734209",
+    "resumen": "El ZooIra mantiene programas de conservación de jaguares, leopardos africanos, bisontes americanos, cebras de Grant y monos araña, cuyos cuidados incluyen desde el seguimiento de las crías hasta la prevención de enfermedades durante el invierno"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Cada vez más familias de Irapuato buscan atención para sus hijos con autismo y discapacidad intelectual",
+    "fecha": "26/12/2026 06:21",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/cada-vez-mas-familias-de-irapuato-buscan-atencion-para-sus-hijos-con-autismo-y-discapacidad-intelectual-33733997",
+    "resumen": "La demanda de rehabilitación rebasa la capacidad de atención del DIF municipal, mientras que las familias enfrentan gastos constantes en medicamentos, pañales y terapias que pueden prolongarse durante años"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Con espíritu navideño, jubilados de la UG en Irapuato celebran su tradicional desayuno",
+    "fecha": "26/12/2026 06:13",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/gossip/con-espiritu-navideno-jubilados-de-la-ug-en-irapuato-celebran-su-tradicional-desayuno-33642127",
+    "resumen": "Entre muestras de cariño, actividades artísticas, exhibiciones y regalos, los integrantes de la AJUG, compartieron una inolvidable convivencia y fortalecieron lazos de amistad"
   },
   {
     "prioridad": 2,
@@ -91,7 +115,7 @@
     "prioridad": 2,
     "titulo": "Irrumpen festejos navideños en Irapuato y dejan 4 heridos",
     "fecha": "25/12/2026 13:21",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/irrumpen-festejos-navidenos-en-irapuato-y-dejan-4-heridos/",
     "resumen": "Irapuato, Guanajuato.- Dos hechos violentos en distintos puntos de Irapuato dejaron al menos cuatro heridos durante la madrugada del 25 de diciembre. Tras los ataques en las colonias Bajada San Martín y Playa Azul, se reportaron dos hombres y dos mujeres que fueron trasladados a recibir atención médica. Según información preliminar, un hombre, que se …"
   },
@@ -102,61 +126,5 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/kyro-el-perro-que-viaja-en-motocicleta-de-estados-unidos-a-panama-y-paso-por-irapuato-33730336",
     "resumen": "Recorre las carreteras de México a bordo de un sidecar junto a su dueño y en el camino ha encontrado un nuevo pasatiempo, coleccionar fotografías frente a las letras monumentales de las ciudades que visita"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Caen 7 elementos del CJNG tras operativo en Irapuato",
-    "fecha": "25/12/2026 12:17",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/25/caen-7-elementos-del-cjng-tras-operativo-en-irapuato-174723.html",
-    "resumen": "Los siete presuntos criminales fueron detenidos el pasado miércoles 23 de diciembre por narcomenudeo en la Yerbabuena de Guanajuato capital"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Eliane Hernández busca candidatura de MC a presidencia municipal de Irapuato",
-    "fecha": "25/12/2026 11:11",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/25/eliane-hernandez-busca-candidatura-de-mc-a-presidencia-municipal-de-irapuato-174720.html",
-    "resumen": "Eliane Hernández está al frente de la coordinación municipal de Movimiento Ciudadano en el municipio de Irapuato desde hace casi un año"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Nochebuena deja mala calidad del aire en Irapuato",
-    "fecha": "25/12/2026 10:51",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/25/nochebuena-deja-mala-calidad-del-aire-en-irapuato-174718.html",
-    "resumen": "El registro, consultado alrededor de las 3:00 de la mañana del 25 de diciembre, colocó al municipio de Irapuato en la categoría de insalubre"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "De una mesa prestada a una casa propia: lo que Gaby consiguió vendiendo quesadillas en Irapuato",
-    "fecha": "25/12/2026 10:28",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/de-una-mesa-prestada-a-una-casa-propia-lo-que-gaby-consiguio-vendiendo-quesadillas-en-irapuato-33728531",
-    "resumen": "El sueldo de la maquila dejó de alcanzarle para mantener a sus cuatro hijos. Comenzó con un comal, tres guisados, frijoles y dos salsas; hoy prepara más de 20 guisados diariamente, da empleo"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Dos ataques armados dejan tres heridos durante la madrugada de Navidad en Irapuato",
-    "fecha": "25/12/2026 09:43",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/dos-ataques-armados-dejan-tres-heridos-durante-la-madrugada-de-navidad-en-irapuato-33728888",
-    "resumen": "Una familia fue atacada mientras permanecía reunida alrededor de una fogata en la colonia Playa Azul, mientras que en Bajada de San Martín un hombre fue baleado presuntamente por uno de sus vecinos"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "¿Habrá agua en Irapuato en 2050? El reto comienza con la que hoy se pierde",
-    "fecha": "25/12/2026 08:54",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/habra-agua-en-irapuato-en-2050-el-reto-comienza-con-la-que-hoy-se-pierde-33728376",
-    "resumen": "Japami llegó a registrar pérdidas de 55% del agua que produce"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Contadores piden revisar que el gasto en obras y servicios de Irapuato no esté inflado",
-    "fecha": "25/12/2026 08:34",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/contadores-piden-revisar-que-el-gasto-en-obras-y-servicios-de-irapuato-no-este-inflado-33728284",
-    "resumen": "El presupuesto de Irapuato para 2027 será de 4 mil 173 millones de pesos; contadores buscan revisar su distribución, costos y aplicación"
   }
 ]
