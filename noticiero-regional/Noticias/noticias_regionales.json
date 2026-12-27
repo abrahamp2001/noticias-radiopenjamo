@@ -1,19 +1,27 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Develan monumento al Migrante que representa la identidad de Pénjamo",
+    "fecha": "26/12/2026 17:00",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/develan-monumento-al-migrante-que-representa-la-identidad-de-penjamo/",
+    "resumen": "Pénjamo, Guanajuato.– Como un homenaje permanente a las mujeres y hombres que han construido su futuro lejos de su tierra, sin olvidar sus raíces, la presidenta municipal, Yozajamby Molina, encabezó la develación del Monumento al Migrante y la entrega de la rehabilitación de la Plazuela de las Fuentes Saltarinas, ubicada en la calle Orizaba. La migración …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Incendio en local de comida moviliza a bomberos en Pénjamo",
+    "fecha": "26/12/2026 14:33",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/incendio-en-local-de-comida-moviliza-a-bomberos-en-penjamo/",
+    "resumen": "Pénjamo, Guanajuato.- Elementos de emergencia se movilizaron tras el reporte de un incendio dentro de un local de comida en Pénjamo. El fuego se originó en la zona de la cocina del negocio ubicado entre las calles insurgentes y Constitución de la colonia Palo Blanco. Los bomberos de Pénjamo informaron que se trató de un …"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Navidad deja jornada de incendios y movilización de bomberos en Abasolo",
     "fecha": "25/12/2026 19:07",
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/25/navidad-deja-jornada-de-incendios-y-movilizacion-de-bomberos-en-abasolo-174745.html",
     "resumen": "En Abasolo se reportaron varios incendios en distintos puntos del municipio, algunos en la zona serrana. Una casa resultó afectada"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Navidad con múltiples incendios en Abasolo; Job Gallardo llama a evitar la pirotecnia",
-    "fecha": "25/12/2026 14:21",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/navidad-con-multiples-incendios-en-abasolo-job-gallardo-llama-a-evitar-la-pirotecnia/",
-    "resumen": "Bomberos y Protección Civil atendieron múltiples incendios en Abasolo durante las celebraciones navideñas. El alcalde pidió evitar el uso indebido de pirotecnia."
   },
   {
     "prioridad": 1,
@@ -24,12 +32,20 @@
     "resumen": "Juan Sierra Chacón anunció en redes sociales que concluyó con éxito su proceso de afiliación a Acción Nacional; se perfila como posible aspirante a la alcaldía"
   },
   {
-    "prioridad": 1,
-    "titulo": "Villas Navideñas en Manuel Doblado: continúa la tradición",
-    "fecha": "25/12/2026 16:46",
+    "prioridad": 2,
+    "titulo": "No aparecen Noemí y Jennyfer, desaparecieron en Navidad en Irapuato",
+    "fecha": "26/12/2026 16:44",
     "fuente": "Notus",
-    "url": "https://notus.com.mx/villas-navidenas-en-manuel-doblado-continua-la-tradicion/",
-    "resumen": "Manuel Doblado, Guanajuato.-  A través de la dirección de Desarrollo Social, Rural y Económico de Manuel Doblado, se dio lugar a la presentación de un evento que ya se ha convertido en una tradición en Manuel Doblado: Las Villas Navideñas. El Presidente Municipal, Ing. Gustavo Adolfo Alfaro Reyes emitió un mensaje para las familias dobladenses en …"
+    "url": "https://notus.com.mx/no-aparecen-noemi-y-jennyfer-desaparecieron-en-navidad-en-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- La Fiscalía General del Estado de Guanajuato activó la Alerta Amber para localizar a dos adolescentes de Irapuato, de 14 años, de las que no se sabe nada desde el viernes 25 de diciembre. Las irapuatenses Noemí Ruíz Patlán de 14 años y de Jennyfer Guadalupe Aylin Cervantes Sánchez, de 15 años aparecen con las …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Muere mujer herida en el ataque de Navidad en Playa Azul, Irapuato",
+    "fecha": "26/12/2026 15:21",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/muere-mujer-herida-en-el-ataque-de-navidad-en-playa-azul-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Laura Inés “N”, murió en el hospital general, luego del ataque ocurrido el viernes 25 de diciembre en la colonia Playa Azul, en Irapuato. El ataque ocurrió alrededor de las 6 de la madrugada del viernes 25 de diciembre en la calle Casimiro Chowell, cuando hombres armados llegaron en un vehículo y dispararon contra …"
   },
   {
     "prioridad": 2,
@@ -94,37 +110,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/25/distrito-de-riego-011-de-irapuato-advierte-que-sin-tecnificacion-no-habra-agua-174743.html",
     "resumen": "Las lluvias bajaron de 800-900 a 450-500 milímetros anuales y que el proyecto ya cuenta con interés federal, estatal y municipal de Irapuato"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Detienen a siete personas en Guanajuato capital; operativo contra el narcomenudeo",
-    "fecha": "25/12/2026 16:37",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/detienen-a-siete-personas-en-guanajuato-capital-operativo-contra-el-narcomenudeo/",
-    "resumen": "Irapuato, Guanajuato.- A través de un comunicado se informó que Elementos de la Guardia Nacional y del Ejército Mexicano detuvieron a siete personas en la comunidad de Yerbabuena, en el municipio de Guanajuato, durante un operativo contra el narcomenudeo. De acuerdo con el comunicado de las comandancias de la XII Región Militar y la 16/a. …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Muere representante de comerciantes del Mercado Hidalgo de Irapuato a los 73 años",
-    "fecha": "25/12/2026 15:23",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/25/muere-representante-de-comerciantes-del-mercado-hidalgo-de-irapuato-a-los-73-anos-174732.html",
-    "resumen": "Lucio Pérez “Pachis” falleció a los 73 años tras años siendo representante del mercado Miguel Hidalgo en Irapuato y gestionando mejoras"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irrumpen festejos navideños en Irapuato y dejan 4 heridos",
-    "fecha": "25/12/2026 13:21",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/irrumpen-festejos-navidenos-en-irapuato-y-dejan-4-heridos/",
-    "resumen": "Irapuato, Guanajuato.- Dos hechos violentos en distintos puntos de Irapuato dejaron al menos cuatro heridos durante la madrugada del 25 de diciembre. Tras los ataques en las colonias Bajada San Martín y Playa Azul, se reportaron dos hombres y dos mujeres que fueron trasladados a recibir atención médica. Según información preliminar, un hombre, que se …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Kyro, el perro que viaja en motocicleta de Estados Unidos a Panamá y pasó por Irapuato",
-    "fecha": "25/12/2026 13:18",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/kyro-el-perro-que-viaja-en-motocicleta-de-estados-unidos-a-panama-y-paso-por-irapuato-33730336",
-    "resumen": "Recorre las carreteras de México a bordo de un sidecar junto a su dueño y en el camino ha encontrado un nuevo pasatiempo, coleccionar fotografías frente a las letras monumentales de las ciudades que visita"
   }
 ]
