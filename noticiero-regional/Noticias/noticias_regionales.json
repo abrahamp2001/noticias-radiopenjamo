@@ -1,11 +1,35 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Secretario de Ayuntamiento de Pénjamo nuevo presidente de MORENA en Guanajuato",
+    "fecha": "26/12/2026 23:15",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/secretario-de-ayuntamiento-de-penjamo-nuevo-presidente-de-morena-en-guanajuato/",
+    "resumen": "Pénjamo, Guanajuato.- El secretario del Ayuntamiento de Pénjamo, Christian David Tejeda Alatorre, dio a conocer que fue designado delegado en funciones de presidente del Comité Ejecutivo Estatal de Morena en Guanajuato. En un mensaje publicado en sus redes sociales, informó que el nombramiento proviene del Comité Ejecutivo Nacional del partido y de su presidenta, Ariadna …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Incendio en negocio de comida moviliza a Bomberos de Pénjamo",
+    "fecha": "26/12/2026 20:17",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/incendio-en-negocio-de-comida-moviliza-a-bomberos-de-penjamo/",
+    "resumen": "Bomberos atendieron un incendio en un establecimiento de comida de la colonia Palo Blanco. Según los primeros reportes, no hubo lesionados."
+  },
+  {
+    "prioridad": 0,
     "titulo": "Develan monumento al Migrante que representa la identidad de Pénjamo",
     "fecha": "26/12/2026 17:00",
     "fuente": "Notus",
     "url": "https://notus.com.mx/develan-monumento-al-migrante-que-representa-la-identidad-de-penjamo/",
     "resumen": "Pénjamo, Guanajuato.– Como un homenaje permanente a las mujeres y hombres que han construido su futuro lejos de su tierra, sin olvidar sus raíces, la presidenta municipal, Yozajamby Molina, encabezó la develación del Monumento al Migrante y la entrega de la rehabilitación de la Plazuela de las Fuentes Saltarinas, ubicada en la calle Orizaba. La migración …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Christian Tejeda deja el gobierno de Pénjamo y dirigirá Morena en Guanajuato rumbo a 2027",
+    "fecha": "26/12/2026 16:31",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/christian-tejeda-deja-el-gobierno-de-penjamo-y-dirigira-morena-en-guanajuato-rumbo-a-2027-33738476",
+    "resumen": "El Comité Ejecutivo Nacional lo designó delegado en funciones de presidente estatal a poco más de cinco meses de las elecciones"
   },
   {
     "prioridad": 0,
@@ -16,20 +40,52 @@
     "resumen": "Pénjamo, Guanajuato.- Elementos de emergencia se movilizaron tras el reporte de un incendio dentro de un local de comida en Pénjamo. El fuego se originó en la zona de la cocina del negocio ubicado entre las calles insurgentes y Constitución de la colonia Palo Blanco. Los bomberos de Pénjamo informaron que se trató de un …"
   },
   {
-    "prioridad": 0,
-    "titulo": "Navidad deja jornada de incendios y movilización de bomberos en Abasolo",
-    "fecha": "25/12/2026 19:07",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/25/navidad-deja-jornada-de-incendios-y-movilizacion-de-bomberos-en-abasolo-174745.html",
-    "resumen": "En Abasolo se reportaron varios incendios en distintos puntos del municipio, algunos en la zona serrana. Una casa resultó afectada"
+    "prioridad": 1,
+    "titulo": "El Guanajuato que vive de los dólares: en un mes, migrantes mandan casi lo que un municipio recibe en un año",
+    "fecha": "26/12/2026 23:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/el-guanajuato-que-vive-de-los-dolares-en-un-mes-migrantes-mandan-casi-lo-que-un-municipio-recibe-en-un-ano-33717019",
+    "resumen": "En Manuel Doblado, las remesas de nueve meses equivalen a más de ocho años de ingresos de su ayuntamiento; los dólares que llegan de Estados Unidos sirven para comprar las tortillas que el campo dejó de dar, surtir recetas y llevar a los enfermos al médico"
   },
   {
-    "prioridad": 1,
-    "titulo": "Director de Desarrollo Social de Huanímaro deja el PRI y se afilia al PAN",
-    "fecha": "25/12/2026 20:07",
+    "prioridad": 2,
+    "titulo": "Salamanca e Irapuato siguen sin concretar su zona metropolitana tras 15 años de gestiones",
+    "fecha": "26/12/2026 23:53",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/vida-publica/2026/dec/25/director-de-desarrollo-social-de-huanimaro-deja-el-pri-y-se-afilia-al-pan-174751.html",
-    "resumen": "Juan Sierra Chacón anunció en redes sociales que concluyó con éxito su proceso de afiliación a Acción Nacional; se perfila como posible aspirante a la alcaldía"
+    "url": "https://periodicocorreo.com.mx/salamanca/2026/dec/26/salamanca-e-irapuato-siguen-sin-concretar-su-zona-metropolitana-tras-15-anos-de-gestiones-174802.html",
+    "resumen": "Axel Fernando Ortiz Hernández, titular del IMPLAN, explicó que Salamanca está considerada como zona conurbada, no metropolitana"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "De Calle Real a Vicente Guerrero, la historia de una de las calles más antiguas de Irapuato",
+    "fecha": "26/12/2026 23:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/de-calle-real-a-vicente-guerrero-la-historia-de-una-de-las-calles-mas-antiguas-de-irapuato-33736699",
+    "resumen": "Por esta vialidad pasaron Agustín de Iturbide, la emperatriz Carlota y las diligencias que hacían escala en su recorrido entre la Ciudad de México y Guadalajara"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "El Zoológico de Irapuato invita a conocer al papión de Guinea estas vacaciones",
+    "fecha": "26/12/2026 21:09",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/26/el-zoologico-de-irapuato-invita-a-conocer-al-papion-de-guinea-estas-vacaciones-174800.html",
+    "resumen": "El doctor Gustavo Graciano explicó que este babuino originario de África pesa hasta 25 kilos en los machos, tiene pelaje pardo rojizo"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato prevé rehabilitar la Plaza de los Fundadores en 2027 con una inversión estimada de 30 millones",
+    "fecha": "26/12/2026 20:35",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/26/irapuato-preve-rehabilitar-la-plaza-de-los-fundadores-en-2027-con-una-inversion-estimada-de-30-millones-174798.html",
+    "resumen": "El director de Obras Públicas, Manuel Venegas Pérez, informó que el proyecto ya está inscrito en el Banco Integrado de Proyectos con validación del INAH"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Padres de la guardería Tercer Milenio de Irapuato se manifiestan para evitar su cierre el 31 de diciembre",
+    "fecha": "26/12/2026 18:46",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/26/padres-de-la-guarderia-tercer-milenio-de-irapuato-se-manifiestan-para-evitar-su-cierre-el-31-de-diciembre-174792.html",
+    "resumen": "Unos 12 padres, acompañados por sus hijos, advirtieron que 96 niños serán afectados porque el IMSS no incrementó la cuota"
   },
   {
     "prioridad": 2,
@@ -51,7 +107,7 @@
     "prioridad": 2,
     "titulo": "Visita a los babuinos del Zoológico de Irapuato estas vacaciones",
     "fecha": "26/12/2026 12:13",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/visita-a-los-babuinos-del-zoologico-de-irapuato-estas-vacaciones/",
     "resumen": "Irapuato, Guanajuato.- En estas vacaciones de fin de año, el Zoológico de Irapuato es una excelente opción para pasar un día divertido, al mismo tiempo que aprendes y conoces de la naturaleza. Y uno de sus habitantes es el Papión de Guinea, también conocido como Babuino. Originario de África, tiene una longevidad de 35 a …"
   },
@@ -78,37 +134,5 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/gossip/con-espiritu-navideno-jubilados-de-la-ug-en-irapuato-celebran-su-tradicional-desayuno-33642127",
     "resumen": "Entre muestras de cariño, actividades artísticas, exhibiciones y regalos, los integrantes de la AJUG, compartieron una inolvidable convivencia y fortalecieron lazos de amistad"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Música y danza llenan de talento la Villa Navideña de Irapuato",
-    "fecha": "25/12/2026 20:10",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/25/musica-y-danza-llenan-de-talento-la-villa-navidena-de-irapuato-174752.html",
-    "resumen": "El Foro Cultural de la plazuela Miguel Hidalgo reúne a artistas y agrupaciones de Irapuato, con presentaciones gratuitas hasta enero"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Trinca Fresera del Irapuato regresa a entrenamientos para la segunda vuelta de la Liga Premier",
-    "fecha": "25/12/2026 19:49",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/deportes/trinca-fresera-del-irapuato-regresa-a-entrenamientos-para-la-segunda-vuelta-de-la-liga-premier-33729812",
-    "resumen": "Prepara el profesor Luis Almada a la Trinca Fresera para la segunda vuelta de la Liga Premier"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Trabajadores de limpieza de Irapuato barren las calles desde temprano en Navidad",
-    "fecha": "25/12/2026 19:16",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/25/trabajadores-de-limpieza-de-irapuato-barren-las-calles-desde-temprano-en-navidad-174746.html",
-    "resumen": "Mientras muchas familias descansaban o convivían el 25 de diciembre, el personal de barrido manual recorrió las vialidades de Irapuato"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Distrito de Riego 011 de Irapuato advierte que sin tecnificación no habrá agua",
-    "fecha": "25/12/2026 18:20",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/25/distrito-de-riego-011-de-irapuato-advierte-que-sin-tecnificacion-no-habra-agua-174743.html",
-    "resumen": "Las lluvias bajaron de 800-900 a 450-500 milímetros anuales y que el proyecto ya cuenta con interés federal, estatal y municipal de Irapuato"
   }
 ]
