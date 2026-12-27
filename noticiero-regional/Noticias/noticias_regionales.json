@@ -1,6 +1,22 @@
 [
   {
     "prioridad": 0,
+    "titulo": "¿Qué hay en la Villa Navideña en Pénjamo?",
+    "fecha": "27/12/2026 12:47",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/que-hay-en-la-villa-navidena-en-penjamo/",
+    "resumen": "Pénjamo, Guanajuato.- Una pista de hielo, carrusel, un árbol navideño gigante y escenarios navideños forman parte de la Villa Navideña instalada en la Utopía Miguel Hidalgo de Pénjamo, donde familias y visitantes pueden disfrutar de distintas actividades gratuitas hasta el 6 de enero. Si estás de visita en Pénjamo o todavía no sabes qué hacer …"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Movimiento Ciudadano en Pénjamo: ¿por la presidencia o por una silla en el Cabildo?",
+    "fecha": "27/12/2026 11:44",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/movimiento-ciudadano-en-penjamo-por-la-presidencia-o-por-una-silla-en-el-cabildo/",
+    "resumen": "Columna de opinión: Movimiento Ciudadano rumbo a 2027 y las interrogantes sobre la integración de su futura planilla municipal en Pénjamo."
+  },
+  {
+    "prioridad": 0,
     "titulo": "Secretario de Ayuntamiento de Pénjamo nuevo presidente de MORENA en Guanajuato",
     "fecha": "26/12/2026 23:15",
     "fuente": "Notus",
@@ -35,7 +51,7 @@
     "prioridad": 0,
     "titulo": "Incendio en local de comida moviliza a bomberos en Pénjamo",
     "fecha": "26/12/2026 14:33",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/incendio-en-local-de-comida-moviliza-a-bomberos-en-penjamo/",
     "resumen": "Pénjamo, Guanajuato.- Elementos de emergencia se movilizaron tras el reporte de un incendio dentro de un local de comida en Pénjamo. El fuego se originó en la zona de la cocina del negocio ubicado entre las calles insurgentes y Constitución de la colonia Palo Blanco. Los bomberos de Pénjamo informaron que se trató de un …"
   },
@@ -46,6 +62,78 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/el-guanajuato-que-vive-de-los-dolares-en-un-mes-migrantes-mandan-casi-lo-que-un-municipio-recibe-en-un-ano-33717019",
     "resumen": "En Manuel Doblado, las remesas de nueve meses equivalen a más de ocho años de ingresos de su ayuntamiento; los dólares que llegan de Estados Unidos sirven para comprar las tortillas que el campo dejó de dar, surtir recetas y llevar a los enfermos al médico"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Impacto entre motocicleta y patrulla de policía deja a civil herido en Irapuato",
+    "fecha": "27/12/2026 13:07",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/impacto-entre-motocicleta-y-patrulla-de-policia-deja-a-civil-herido-en-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- Un motociclista resultó lesionado luego de impactarse contra una patrulla del Grupo de Operaciones Especiales de la Policía Municipal, en la colonia Guanajuato del municipio de Irapuato. El percance ocurrió en el cruce de las calles Guanajuato y Esperanza, cuando la unidad policial se dirigía a atender un reporte de emergencia en la …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Agarran en Irapuato a 2 de Los Chapitos con 12 kilos de metanfetamina",
+    "fecha": "27/12/2026 12:28",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/agarran-en-irapuato-a-2-de-los-chapitos-con-12-kilos-de-metanfetamina/",
+    "resumen": "Irapuato, Guanajuato.- Elementos del Ejército y de la Guardia Nacional, en coordinación con la Policía Estatal, detuvieron en la colonia Rincón de los Arcos, en Irapuato, a dos presuntos integrantes de una célula del Cártel de Sinaloa ligada a la facción de Los Chapitos, informaron las comandancias de la XII Región Militar y de la …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Asesinan a Jorge Uriel de 17 años y le roban su moto en Irapuato",
+    "fecha": "27/12/2026 11:55",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/asesinan-a-jorge-uriel-de-17-anos-y-le-roban-su-moto-en-irapuato/",
+    "resumen": "Irapuato, Guanajuato.- El adolescente Jorge Uriel perdió la vida en un ataque a balazos mientras presuntamente lo despojaron de su motocicleta en la comunidad de Peñuelas, Irapuato. Los agresores huyeron con su vehículo. De acuerdo con los primeros reportes, los hechos ocurrieron en el camino a Valencianita. El joven de 17 años fue atacado a …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Detienen a dos integrantes de grupo criminal en Irapuato; decomisan 12 kilos de metanfetamina",
+    "fecha": "27/12/2026 11:52",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/27/detienen-a-dos-integrantes-de-grupo-criminal-en-irapuato-decomisan-12-kilos-de-metanfetamina-174813.html",
+    "resumen": "Un operativo en la colonia Rincón de los Arcos permitió capturar a dos presuntos líderes regionales de un grupo criminal y asegurar un vehículo de lujo"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Asesinan a adolescente de 17 años en camino a Valencianita; le roban su motocicleta en Irapuato",
+    "fecha": "27/12/2026 11:04",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/27/asesinan-a-adolescente-de-17-anos-en-camino-a-valencianita-le-roban-su-motocicleta-en-irapuato-174810.html",
+    "resumen": "Uriel Pérez López, de 17 años, fue asesinado a balazos en el camino a Valencianita en Irapuato; sus agresores también le robaron su motocicleta"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Accidente entre motociclista y patrulla deja un lesionado en calles de Irapuato",
+    "fecha": "27/12/2026 10:44",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/27/accidente-entre-motociclista-y-patrulla-deja-un-lesionado-en-calles-de-irapuato-174809.html",
+    "resumen": "Motociclista resulta lesionado tras chocar contra una patrulla que atendía una emergencia en la colonia Guanajuato de Irapuato; Fiscalía investiga"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¿Cablebús o Metrobús en Irapuato? Las propuestas del Colegio de Arquitectos para mejorar la movilidad",
+    "fecha": "27/12/2026 07:52",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/cablebus-o-metrobus-en-irapuato-las-propuestas-del-colegio-de-arquitectos-para-mejorar-la-movilidad-33741838",
+    "resumen": "Raúl Sergio García planteó que durante las próximas dos décadas la ciudad deberá contar con opciones de transporte público que permitan a los irapuatenses depender menos del automóvil particular"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Una esposa enferma y un hijo herido: así son las noches de frío afuera del Hospital General de Irapuato",
+    "fecha": "27/12/2026 07:16",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/una-esposa-enferma-y-un-hijo-herido-asi-son-las-noches-de-frio-afuera-del-hospital-general-de-irapuato-33741737",
+    "resumen": "Más de 15 familias han improvisado refugios con cartones, hules y cobijas para permanecer cerca de sus seres queridos; algunos han dejado de trabajar y dependen de la solidaridad de quienes les llevan alimentos y ropa"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¿Quién protege a los estudiantes cuando salen de la escuela? Esto dice la SEG en Irapuato",
+    "fecha": "27/12/2026 01:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/quien-protege-a-los-estudiantes-cuando-salen-de-la-escuela-esto-dice-la-seg-en-irapuato-33734649",
+    "resumen": "El delegado Juan Luis Saldaña López explicó que hasta ahora la inseguridad no ha obligado a modificar los horarios en las escuelas de educación básica de la región"
   },
   {
     "prioridad": 2,
@@ -70,69 +158,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/26/el-zoologico-de-irapuato-invita-a-conocer-al-papion-de-guinea-estas-vacaciones-174800.html",
     "resumen": "El doctor Gustavo Graciano explicó que este babuino originario de África pesa hasta 25 kilos en los machos, tiene pelaje pardo rojizo"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato prevé rehabilitar la Plaza de los Fundadores en 2027 con una inversión estimada de 30 millones",
-    "fecha": "26/12/2026 20:35",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/26/irapuato-preve-rehabilitar-la-plaza-de-los-fundadores-en-2027-con-una-inversion-estimada-de-30-millones-174798.html",
-    "resumen": "El director de Obras Públicas, Manuel Venegas Pérez, informó que el proyecto ya está inscrito en el Banco Integrado de Proyectos con validación del INAH"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Padres de la guardería Tercer Milenio de Irapuato se manifiestan para evitar su cierre el 31 de diciembre",
-    "fecha": "26/12/2026 18:46",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/26/padres-de-la-guarderia-tercer-milenio-de-irapuato-se-manifiestan-para-evitar-su-cierre-el-31-de-diciembre-174792.html",
-    "resumen": "Unos 12 padres, acompañados por sus hijos, advirtieron que 96 niños serán afectados porque el IMSS no incrementó la cuota"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "No aparecen Noemí y Jennyfer, desaparecieron en Navidad en Irapuato",
-    "fecha": "26/12/2026 16:44",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/no-aparecen-noemi-y-jennyfer-desaparecieron-en-navidad-en-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- La Fiscalía General del Estado de Guanajuato activó la Alerta Amber para localizar a dos adolescentes de Irapuato, de 14 años, de las que no se sabe nada desde el viernes 25 de diciembre. Las irapuatenses Noemí Ruíz Patlán de 14 años y de Jennyfer Guadalupe Aylin Cervantes Sánchez, de 15 años aparecen con las …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Muere mujer herida en el ataque de Navidad en Playa Azul, Irapuato",
-    "fecha": "26/12/2026 15:21",
-    "fuente": "Notus",
-    "url": "https://notus.com.mx/muere-mujer-herida-en-el-ataque-de-navidad-en-playa-azul-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Laura Inés “N”, murió en el hospital general, luego del ataque ocurrido el viernes 25 de diciembre en la colonia Playa Azul, en Irapuato. El ataque ocurrió alrededor de las 6 de la madrugada del viernes 25 de diciembre en la calle Casimiro Chowell, cuando hombres armados llegaron en un vehículo y dispararon contra …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Visita a los babuinos del Zoológico de Irapuato estas vacaciones",
-    "fecha": "26/12/2026 12:13",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/visita-a-los-babuinos-del-zoologico-de-irapuato-estas-vacaciones/",
-    "resumen": "Irapuato, Guanajuato.- En estas vacaciones de fin de año, el Zoológico de Irapuato es una excelente opción para pasar un día divertido, al mismo tiempo que aprendes y conoces de la naturaleza. Y uno de sus habitantes es el Papión de Guinea, también conocido como Babuino. Originario de África, tiene una longevidad de 35 a …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Del jaguar al mono araña, así trabaja el Zoológico de Irapuato para conservar cinco especies",
-    "fecha": "26/12/2026 06:51",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/del-jaguar-al-mono-arana-asi-trabaja-el-zoologico-de-irapuato-para-conservar-cinco-especies-33734209",
-    "resumen": "El ZooIra mantiene programas de conservación de jaguares, leopardos africanos, bisontes americanos, cebras de Grant y monos araña, cuyos cuidados incluyen desde el seguimiento de las crías hasta la prevención de enfermedades durante el invierno"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Cada vez más familias de Irapuato buscan atención para sus hijos con autismo y discapacidad intelectual",
-    "fecha": "26/12/2026 06:21",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/cada-vez-mas-familias-de-irapuato-buscan-atencion-para-sus-hijos-con-autismo-y-discapacidad-intelectual-33733997",
-    "resumen": "La demanda de rehabilitación rebasa la capacidad de atención del DIF municipal, mientras que las familias enfrentan gastos constantes en medicamentos, pañales y terapias que pueden prolongarse durante años"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Con espíritu navideño, jubilados de la UG en Irapuato celebran su tradicional desayuno",
-    "fecha": "26/12/2026 06:13",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/gossip/con-espiritu-navideno-jubilados-de-la-ug-en-irapuato-celebran-su-tradicional-desayuno-33642127",
-    "resumen": "Entre muestras de cariño, actividades artísticas, exhibiciones y regalos, los integrantes de la AJUG, compartieron una inolvidable convivencia y fortalecieron lazos de amistad"
   }
 ]
