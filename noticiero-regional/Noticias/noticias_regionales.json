@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Asesinan a balazos a un hombre en la colonia La Rinconada, en el centro de Pénjamo",
+    "fecha": "27/12/2026 18:11",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/27/asesinan-a-balazos-a-un-hombre-en-la-colonia-la-rinconada-en-el-centro-de-penjamo-174842.html",
+    "resumen": "El ataque armado ocurrió en la Privada Ojo de Agua, a dos cuadras de la Presidencia Municipal; la víctima permanece sin identificar"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Ataque armado deja dos jóvenes de 23 años lesionados en Pénjamo",
     "fecha": "27/12/2026 16:50",
     "fuente": "Notus",
@@ -49,22 +57,6 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Secretario de Ayuntamiento de Pénjamo nuevo presidente de MORENA en Guanajuato",
-    "fecha": "26/12/2026 23:15",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/secretario-de-ayuntamiento-de-penjamo-nuevo-presidente-de-morena-en-guanajuato/",
-    "resumen": "Pénjamo, Guanajuato.- El secretario del Ayuntamiento de Pénjamo, Christian David Tejeda Alatorre, dio a conocer que fue designado delegado en funciones de presidente del Comité Ejecutivo Estatal de Morena en Guanajuato. En un mensaje publicado en sus redes sociales, informó que el nombramiento proviene del Comité Ejecutivo Nacional del partido y de su presidenta, Ariadna …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Incendio en negocio de comida moviliza a Bomberos de Pénjamo",
-    "fecha": "26/12/2026 20:17",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/incendio-en-negocio-de-comida-moviliza-a-bomberos-de-penjamo/",
-    "resumen": "Bomberos atendieron un incendio en un establecimiento de comida de la colonia Palo Blanco. Según los primeros reportes, no hubo lesionados."
-  },
-  {
-    "prioridad": 0,
     "titulo": "Christian David Tejeda Alatorre asume la presidencia morenista en Guanajuato",
     "fecha": "27/12/2026 18:02",
     "fuente": "Periódico Correo",
@@ -73,19 +65,27 @@
   },
   {
     "prioridad": 1,
+    "titulo": "Cruces de cantera salen a la luz durante restauración de templo del Señor de la Piedad en Celaya",
+    "fecha": "27/12/2026 19:27",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/celaya/2026/dec/27/cruces-de-cantera-salen-a-la-luz-durante-restauracion-de-templo-del-senor-de-la-piedad-en-celaya-174845.html",
+    "resumen": "La intervención en el Señor de la Piedad, edificio del siglo XVIII en Celaya, permitió recuperar elementos arquitectónicos con aval del INAH"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Accidente en carretera Huanímaro-Peralta: automóvil queda debajo de un camión y reportan lesionados",
+    "fecha": "27/12/2026 18:37",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/27/accidente-en-carretera-huanimaro-peralta-automovil-queda-debajo-de-un-camion-y-reportan-lesionados-174843.html",
+    "resumen": "El choque ocurrió cerca de la comunidad de Peralta; los ocupantes del automóvil quedaron atrapados y fueron trasladados a un hospital"
+  },
+  {
+    "prioridad": 1,
     "titulo": "Detectan posibles irregularidades en dos bancos de material en Manuel Doblado",
     "fecha": "27/12/2026 16:14",
     "fuente": "Notus",
     "url": "https://notus.com.mx/detectan-posibles-irregularidades-en-dos-bancos-de-material-en-manuel-doblado/",
     "resumen": "Manuel Doblado, Guanajuato.- Dos bancos de material pétreo que se encontraban en operación fueron identificados durante un recorrido de inspección realizado en el municipio de Manuel Doblado, por lo que las autoridades ambientales iniciarán un procedimiento jurídico-administrativo. El hallazgo fue dado a conocer por la Procuraduría Ambiental, luego de realizar una revisión de expedientes de …"
-  },
-  {
-    "prioridad": 1,
-    "titulo": "El Guanajuato que vive de los dólares: en un mes, migrantes mandan casi lo que un municipio recibe en un año",
-    "fecha": "26/12/2026 23:00",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/el-guanajuato-que-vive-de-los-dolares-en-un-mes-migrantes-mandan-casi-lo-que-un-municipio-recibe-en-un-ano-33717019",
-    "resumen": "En Manuel Doblado, las remesas de nueve meses equivalen a más de ocho años de ingresos de su ayuntamiento; los dólares que llegan de Estados Unidos sirven para comprar las tortillas que el campo dejó de dar, surtir recetas y llevar a los enfermos al médico"
   },
   {
     "prioridad": 2,
