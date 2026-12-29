@@ -9,6 +9,14 @@
   },
   {
     "prioridad": 0,
+    "titulo": "“Vamos a ver quién se cansa primero”: alcalde de Abasolo promete reconstruir altar destruido en el Brinco del Diablo",
+    "fecha": "28/12/2026 15:10",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/destruyen-altar-en-el-cerro-del-brinco-del-diablo-presidente-de-abasolo-anuncia-su-reconstruccion-33758243",
+    "resumen": "El altar reúne cada 14 de septiembre a familias de distintas comunidades de Abasolo para una celebración religiosa"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Síndico de Pénjamo renuncia a MORENA",
     "fecha": "28/12/2026 15:04",
     "fuente": "Notus",
@@ -24,28 +32,28 @@
     "resumen": "Abasolo, Guanajuato.- La cadena internacional de comida rápida Little Caesars confirmó la apertura de su primera sucursal en Abasolo. La empresa prevé comenzar su servicio a principios de febrero de 2027, luego de que un estudio mercadológico en la zona determinó una alta demanda de comida rápida. Los habitantes actualmente deben trasladarse a Irapuato o municipios …"
   },
   {
-    "prioridad": 0,
-    "titulo": "Asesinan a balazos a un hombre en la colonia La Rinconada, en el centro de Pénjamo",
-    "fecha": "27/12/2026 18:11",
+    "prioridad": 2,
+    "titulo": "Bracero olvidado desata incendio en colonia Ganadera de Irapuato",
+    "fecha": "28/12/2026 20:34",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/27/asesinan-a-balazos-a-un-hombre-en-la-colonia-la-rinconada-en-el-centro-de-penjamo-174842.html",
-    "resumen": "El ataque armado ocurrió en la Privada Ojo de Agua, a dos cuadras de la Presidencia Municipal; la víctima permanece sin identificar"
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/28/bracero-olvidado-desata-incendio-en-colonia-ganadera-de-irapuato-174915.html",
+    "resumen": "Las llamas se extendieron por el patio de una vivienda en la colonia Ganadera; los habitantes salieron ilesos y no hubo personas intoxicadas"
   },
   {
-    "prioridad": 1,
-    "titulo": "Cruces de cantera salen a la luz durante restauración de templo del Señor de la Piedad en Celaya",
-    "fecha": "27/12/2026 19:27",
+    "prioridad": 2,
+    "titulo": "Canaco pide incentivos para evitar más cierres de negocios en Irapuato",
+    "fecha": "28/12/2026 19:54",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/celaya/2026/dec/27/cruces-de-cantera-salen-a-la-luz-durante-restauracion-de-templo-del-senor-de-la-piedad-en-celaya-174845.html",
-    "resumen": "La intervención en el Señor de la Piedad, edificio del siglo XVIII en Celaya, permitió recuperar elementos arquitectónicos con aval del INAH"
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/28/canaco-pide-incentivos-para-evitar-mas-cierres-de-negocios-en-irapuato-174911.html",
+    "resumen": "Avenidas como Guerrero y la calle Revolución muestran negocios en renta; Canaco atribuye las dificultades a mayores costos laborales e impuestos"
   },
   {
-    "prioridad": 1,
-    "titulo": "Accidente en carretera Huanímaro-Peralta: automóvil queda debajo de un camión y reportan lesionados",
-    "fecha": "27/12/2026 18:37",
+    "prioridad": 2,
+    "titulo": "Casa de la Cultura de Chinacos en Irapuato fue cerrada por fallas estructurales advertidas desde hace años",
+    "fecha": "28/12/2026 18:45",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/27/accidente-en-carretera-huanimaro-peralta-automovil-queda-debajo-de-un-camion-y-reportan-lesionados-174843.html",
-    "resumen": "El choque ocurrió cerca de la comunidad de Peralta; los ocupantes del automóvil quedaron atrapados y fueron trasladados a un hospital"
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/28/casa-de-la-cultura-de-chinacos-en-irapuato-fue-cerrada-por-fallas-estructurales-advertidas-desde-hace-anos-174905.html",
+    "resumen": "Protección Civil había señalado riesgos en el inmueble desde administraciones anteriores; Irapuato busca reubicar sus actividades culturales y académicas"
   },
   {
     "prioridad": 2,
