@@ -63,6 +63,31 @@ def obtener_imagen(item):
     return ""
 
 
+
+def noticia_sospechosa(titulo):
+    texto = titulo.casefold()
+    bloqueados = (
+
+        "cuba",
+        "díaz-canel",
+        "raúl castro",
+        "inapam alegra",
+        "inocentada",
+        "inocente palomita",
+        "broma del día",
+        "broma de los santos inocentes",
+        "noticia satírica",
+        "noticia ficticia",
+        "cachorro chow chow",
+        "la sep cambió el regreso a clases",
+        "ataque militar a cuba",
+        "ataque de eeuu a cuba",
+        "ataques de eu",
+        "ataques de trump contra cuba",
+    )
+    return any(palabra in texto for palabra in bloqueados)
+
+
 def actualizar():
     peticion = urllib.request.Request(
         RSS_URL,
@@ -85,6 +110,10 @@ def actualizar():
         fecha = obtener_texto(item, "pubDate")
 
         if not titulo or not enlace.startswith("https://"):
+            continue
+
+        if noticia_sospechosa(titulo):
+            print("En revisión:", titulo)
             continue
 
         fuente = obtener_texto(item, "source")
