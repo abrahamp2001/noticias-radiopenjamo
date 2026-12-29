@@ -1,6 +1,30 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Ataque armado en barbería de la calle Degollado deja un muerto y un lesionado en Pénjamo",
+    "fecha": "29/12/2026 00:38",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/ataque-armado-en-barberia-de-la-calle-degollado-deja-un-muerto-y-un-lesionado-en-penjamo/",
+    "resumen": "De acuerdo con información preliminar de El Suroeste Informa, un hombre perdió la vida y otra persona resultó lesionada en un ataque armado en la Zona Centro de Pénjamo. Se espera información oficial."
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Ataque armado en barbería de Zona Centro deja un muerto y un lesionado en Pénjamo",
+    "fecha": "28/12/2026 23:41",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/28/ataque-armado-en-barberia-de-zona-centro-deja-un-muerto-y-un-lesionado-en-penjamo-174933.html",
+    "resumen": "Un hombre murió y otro quedó herido tras un ataque a balazos dentro de una barbería de la calle Degollado, en el Centro de Pénjamo"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Asesinan a un hombre y hieren a otro dentro de una barbería en pleno centro de Pénjamo",
+    "fecha": "28/12/2026 17:43",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/asesinan-a-un-hombre-y-hieren-a-otro-dentro-de-una-barberia-en-pleno-centro-de-penjamo-33759367",
+    "resumen": "Dos hombres que viajaban en un vehículo se detuvieron frente al establecimiento de la calle Santos Degollado y dispararon contra las víctimas"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Frutería “Filomeno Rodríguez” de Abasolo",
     "fecha": "28/12/2026 15:17",
     "fuente": "Notus",
@@ -33,10 +57,26 @@
   },
   {
     "prioridad": 2,
-    "titulo": "Bracero olvidado desata incendio en colonia Ganadera de Irapuato",
+    "titulo": "Ramón Hernández, “El Monchis”, plantea un proyecto político de mayor alcance rumbo al 2027 en Irapuato",
+    "fecha": "29/12/2026 01:07",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/ramon-hernandez-el-monchis-plantea-un-proyecto-politico-de-mayor-alcance-rumbo-al-2027-en-irapuato/",
+    "resumen": "En entrevista con En Tinta Negra, Ramón Hernández habló de sus aspiraciones políticas, la importancia del Distrito 11 y los retos de Morena rumbo a 2027 en Irapuato."
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Fuentes danzarinas y juegos mecánicos animan la Villa Navideña de Irapuato",
+    "fecha": "28/12/2026 22:43",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/28/fuentes-danzarinas-y-juegos-mecanicos-animan-la-villa-navidena-de-irapuato-174927.html",
+    "resumen": "Mediante la campaña Regalando Sonrisas, el DIF Municipal invita a donar juguetes a cambio de boletos para los juegos mecánicos de la Villa Navideña"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Brasero olvidado desata incendio en colonia Ganadera de Irapuato",
     "fecha": "28/12/2026 20:34",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/28/bracero-olvidado-desata-incendio-en-colonia-ganadera-de-irapuato-174915.html",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/28/brasero-olvidado-desata-incendio-en-colonia-ganadera-de-irapuato-174915.html",
     "resumen": "Las llamas se extendieron por el patio de una vivienda en la colonia Ganadera; los habitantes salieron ilesos y no hubo personas intoxicadas"
   },
   {
@@ -118,37 +158,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/28/se-incrementa-demanda-de-taxis-y-ubers-en-irapuato-174866.html",
     "resumen": "Los taxis y ubers están aprovechando este periodo por el aumento de demanda de viajes, ya que después del 7 de enero el trabajo escasea"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Localizan cuerpo en Irapuato tras ataque armado ‘sin respuesta’ policial",
-    "fecha": "28/12/2026 12:43",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/localizan-cuerpo-en-irapuato-tras-ataque-armado-sin-respuesta-policial/",
-    "resumen": "Irapuato, Guanajuato.- Vecinos de la comunidad de Santa Elena en Irapuato reportaron el cuerpo de un hombre sin vida sobre la calle 3 de Mayo. El hallazgo ocurrió después de un ataque armado en la madrugada, que al parecer también había sido notificado a las autoridades sin obtener respuesta. De acuerdo con los testimonios, horas …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Villa Navideña de Irapuato mantiene sus atracciones y campaña de donación de juguetes",
-    "fecha": "28/12/2026 10:53",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/villa-navidena-de-irapuato-mantiene-sus-atracciones-y-campana-de-donacion-de-juguetes/",
-    "resumen": "Irapuato, Guanajuato.- La Villa Navideña, Fiestas de Paz, continúa con sus atracciones y actividades en el Centro Histórico de Irapuato, donde las familias pueden disfrutar de los juegos mecánicos, las fuentes danzarinas y participar en la campaña Regalando Sonrisas, que busca reunir juguetes para niñas y niños de colonias y comunidades rurales. Las actividades se …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "No construir el nuevo hospital del IMSS en Irapuato podría pasarle factura política a la Federación, advierte Canaco",
-    "fecha": "28/12/2026 09:24",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/no-construir-el-nuevo-hospital-del-imss-en-irapuato-podria-pasarle-factura-politica-a-la-federacion-advierte-canaco-33754074",
-    "resumen": "Héctor Carlo León advirtió que los patrones podrían comenzar a cuestionar el destino de las cuotas que pagan al Seguro Social, si sus trabajadores continúan enfrentando dificultades para recibir atención médica oportuna"
-  },
-  {
-    "prioridad": 3,
-    "titulo": "¿Los jóvenes ya no quieren trabajar en el campo? Esto responde la Secretaría del Campo de Guanajuato",
-    "fecha": "28/12/2026 09:41",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/los-jovenes-ya-no-quieren-trabajar-en-el-campo-esto-responde-la-secretaria-del-campo-de-guanajuato-33754319",
-    "resumen": "Marisol Suárez Correa aseguró que las nuevas generaciones mantienen interés en la agricultura, aunque reconoció que la falta de agua y los bajos precios han reducido los ciclos de siembra"
   }
 ]
