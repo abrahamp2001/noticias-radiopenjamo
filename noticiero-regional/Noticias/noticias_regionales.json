@@ -32,22 +32,6 @@
     "resumen": "El ataque armado ocurrió en la Privada Ojo de Agua, a dos cuadras de la Presidencia Municipal; la víctima permanece sin identificar"
   },
   {
-    "prioridad": 0,
-    "titulo": "Ataque armado deja dos jóvenes de 23 años lesionados en Pénjamo",
-    "fecha": "27/12/2026 16:50",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/ataque-armado-deja-dos-jovenes-de-23-anos-lesionados-en-penjamo/",
-    "resumen": "Pénjamo, Guanajuato.- Dos jóvenes resultaron lesionados tras ser víctimas de una agresión con arma registrada la tarde de este domingo, en las inmediaciones de la colonia Lindavista, cerca de la Unidad Deportiva, en la cabecera municipal de Pénjamo. De acuerdo con los primeros reportes, las víctimas fueron identificadas como Marco Antonio M. V. y Carlos …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Christian David Tejeda Alatorre asume la presidencia morenista en Guanajuato",
-    "fecha": "27/12/2026 18:02",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/27/christian-david-tejeda-alatorre-asume-la-presidencia-morenista-en-guanajuato-174841.html",
-    "resumen": "El penjamense dejó la Secretaría del Ayuntamiento de Pénjamo para asumir la presidencia estatal de Morena, en sustitución de Adriana Guzmán"
-  },
-  {
     "prioridad": 1,
     "titulo": "Cruces de cantera salen a la luz durante restauración de templo del Señor de la Piedad en Celaya",
     "fecha": "27/12/2026 19:27",
@@ -62,6 +46,22 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/27/accidente-en-carretera-huanimaro-peralta-automovil-queda-debajo-de-un-camion-y-reportan-lesionados-174843.html",
     "resumen": "El choque ocurrió cerca de la comunidad de Peralta; los ocupantes del automóvil quedaron atrapados y fueron trasladados a un hospital"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Iglesias de Irapuato aceptarán transferencias y limosna con tarjeta",
+    "fecha": "28/12/2026 16:53",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/iglesias-de-irapuato-aceptaran-transferencias-y-limosna-con-tarjeta/",
+    "resumen": "Irapuato, Guanajuato.-  Las iglesias de Irapuato comenzarán a aceptar transferencias electrónicas y pagos con tarjeta como alternativa a la limosna en efectivo y especie a partir de enero del 2027. Entre los templos que se adaptarán a esta medida se encuentran las parroquias Nuestra Señora de la Soledad, Nuestra Señora de Guadalupe del Puente, Nuestra señora de los dolores …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Inseguridad en Irapuato podría convertirse en voto de castigo contra el PAN, advierte David Saucedo",
+    "fecha": "28/12/2026 16:39",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/28/inseguridad-en-irapuato-podria-convertirse-en-voto-de-castigo-contra-el-pan-advierte-david-saucedo-174892.html",
+    "resumen": "El consultor señaló que las métricas oficiales no son creíbles para ciudadanía y empresarios, y que Morena puede aprovechar el descontento"
   },
   {
     "prioridad": 2,
@@ -83,7 +83,7 @@
     "prioridad": 2,
     "titulo": "Adiós chatarrabuses: llega el Fresibús a Irapuato",
     "fecha": "28/12/2026 14:15",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/adios-chatarrabuses-llega-el-fresibus-a-irapuato/",
     "resumen": "Por Elvio Argote Irapuato, Guanajuato.- El Sistema Integrado de Transporte de Irapuato (SITI) será una realidad en 2027: tendrá autobuses eléctricos con piso bajo, distribuidos en cinco líneas. Cada línea partirá de la terminal ubicada en 5 de Mayo, que ahora se llamará CETRAM “Centro Histórico” y llegarán a terminales periféricas a donde llegarán rutas …"
   },
@@ -91,7 +91,7 @@
     "prioridad": 2,
     "titulo": "CEAIV acerca atención a víctimas en Guanajuato; conoce las oficinas y números de WhatsApp",
     "fecha": "28/12/2026 13:56",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/ceaiv-acerca-atencion-a-victimas-en-guanajuato-conoce-las-oficinas-y-numeros-de-whatsapp/",
     "resumen": "Guanajuato, Gto.- La Comisión Estatal de Atención Integral a Víctimas (CEAIV) cuenta con oficinas regionales en León, Irapuato y San Miguel de Allende, además de atención por WhatsApp, para orientar a quienes necesitan conocer sus derechos y cómo ejercerlos. Estos canales permiten recibir asesoría sin trasladarse a la oficina central en Guanajuato capital. ¿Dónde contactar …"
   },
@@ -123,7 +123,7 @@
     "prioridad": 2,
     "titulo": "Villa Navideña de Irapuato mantiene sus atracciones y campaña de donación de juguetes",
     "fecha": "28/12/2026 10:53",
-    "fuente": "Notus página 2",
+    "fuente": "Notus página 3",
     "url": "https://notus.com.mx/villa-navidena-de-irapuato-mantiene-sus-atracciones-y-campana-de-donacion-de-juguetes/",
     "resumen": "Irapuato, Guanajuato.- La Villa Navideña, Fiestas de Paz, continúa con sus atracciones y actividades en el Centro Histórico de Irapuato, donde las familias pueden disfrutar de los juegos mecánicos, las fuentes danzarinas y participar en la campaña Regalando Sonrisas, que busca reunir juguetes para niñas y niños de colonias y comunidades rurales. Las actividades se …"
   },
@@ -134,22 +134,6 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/no-construir-el-nuevo-hospital-del-imss-en-irapuato-podria-pasarle-factura-politica-a-la-federacion-advierte-canaco-33754074",
     "resumen": "Héctor Carlo León advirtió que los patrones podrían comenzar a cuestionar el destino de las cuotas que pagan al Seguro Social, si sus trabajadores continúan enfrentando dificultades para recibir atención médica oportuna"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Balean a repartidor durante asalto en la colonia Gámez, Irapuato; agresores huyen en motocicleta",
-    "fecha": "27/12/2026 17:49",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/27/balean-a-repartidor-durante-asalto-en-la-colonia-gamez-irapuato-agresores-huyen-en-motocicleta-174840.html",
-    "resumen": "Un hombre resultó herido por disparos de arma de fuego en la colonia Gámez; los presuntos responsables escaparon en una motocicleta"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "San Máñez, el hombre que se ganó un lugar eterno en la historia del Irapuato",
-    "fecha": "27/12/2026 17:10",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/san-manez-el-hombre-que-se-gano-un-lugar-eterno-en-la-historia-del-irapuato/",
-    "resumen": "Irapuato, Guanajuato.- Hay nombres que permanecen ligados para siempre a la historia de un equipo y, para la afición de la Trinca Fresera, uno de ellos es José Samuel Máñez Reyes, conocido como San Máñez, el guardameta que defendió el arco del Irapuato y se convirtió en uno de los protagonistas del histórico ascenso a …"
   },
   {
     "prioridad": 3,
