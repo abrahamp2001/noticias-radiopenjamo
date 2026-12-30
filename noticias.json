@@ -1,5 +1,40 @@
 [
   {
+    "titulo": "Envía Ejército a cien \"Murciélagos\" a Mazatlán ante disputa entre Los Chapitos y La Mayiza - La Jornada",
+    "descripcion": "Información publicada por La Jornada. Consulta la nota completa.",
+    "fecha": "29/12/2026 23:22",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVF94YzZMS2ZqU3VaX3pxbW90M1NNakJEY2VpUHBOaG1WQVY1Nlhqbk9oWVctRzE4dVE4VTRvM3VEeUZ4dnIwRllhVXoyQ2ZpQjJCTmk1TVVfdTVDZmhBRFlhVmtTSG55c0J6NFRWcWZYdW1xMTBzcVVXcmQ5bGRiM1dUWGJmVzZzMHlaSlp1WUwwcXI4RkpNcThsUEJTRHlPV3d4bS10VEoyYVQtNVRBYzlpdUVwUVQ1d0x4RmVVcUhLam1rOUN3VUFQb3R6TXZfMDdvZy01UEpPdUE?oc=5"
+  },
+  {
+    "titulo": "Air Europa y Air China cancelan sus vuelos Madrid-La Habana - La Jornada",
+    "descripcion": "Información publicada por La Jornada. Consulta la nota completa.",
+    "fecha": "29/12/2026 16:33",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNU9PdmUtR3FlNFIzendZb1dmd0Z2OFhzWFR3Z1pKSllzSmhHTm9DeWRmRWxjejFZWUVuQUhaMmRkdnlyZHBkU2NGSHg2em9rZVZZdmM2dzE0R2liWEFnZjVzMWctVmpQZHJnRktHOEx3eVpQd2RFNDdzdzd6N2RBcEpSelBkV3c5dk9lX09PSXZFOFdHU09GdnY5dF9rcXNkSXhSNGg0cDVmUG0tU0lj?oc=5"
+  },
+  {
+    "titulo": "ÙLTIMOS CARTONES - El Sol de México",
+    "descripcion": "Información publicada por El Sol de México. Consulta la nota completa.",
+    "fecha": "30/12/2026 04:13",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02b1oyV1pzUTlEY0pIZlVwY0lHZXdVRDVBUXJ6V0UxaGdOOUdNM0g2UUlQTk1sTktNeU9uNFp0Y29aNnpZOG5yLXhiNmVBdklsMjhyeld3cHZ3V2E1eDB0djB4Z3ZjSHRpVHVLbA?oc=5"
+  },
+  {
+    "titulo": "Ucrania captura al primer mexicano que combatía para Rusia; pasó un mes dentro de un gasoducto - UnoTV",
+    "descripcion": "Información publicada por UnoTV. Consulta la nota completa.",
+    "fecha": "25/12/2026 18:21",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaXFGLWRpYWp0WVIwcHBwYm04UUpMZkxOUHJ0Qmd3QThERWlLbDFNcm5QQTlVVEpyMW9Sd1ZZb21CRjRkdHpxckpUNWw2MGp3VjF4WTlndzNQTUd4aVM0R3Bqc0hJRVc5c2xlUUt0ai1SVFNGV1d0Vl9qT1dNSDktbGNhR05PdlZEdWFXQmNzYnZzdmlRZEVQc05xOA?oc=5"
+  },
+  {
+    "titulo": "Renuncia la contralora de Nuevo León en medio de investigaciones contra Samuel García - El Financiero",
+    "descripcion": "Información publicada por El Financiero. Consulta la nota completa.",
+    "fecha": "30/12/2026 01:26",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ2VkMUp5c2JtNGp6dVRwTTRqb3o3aEgwaTZaMWJBMFVSb25kVUhMelloQ1FBUDNQS3pjQlZlbEk2a2FqTW1qSW1NRG8wRnJjbV9SZGlZWW5ZTkdpbFVYN21Cd2o3RGZ3M3ZMZXVrbGliMGNOTDJ5enNsWVZjdFJSZ3oxdFZNTFRDQ2kzRTdEUEtIcXl5SGZ5bEF3Rkh0M0txUmRTMjlsWktreXNRN3NJMDNQcUgzZEUyZWJkZnhJOFBtdGZWRnFjaE5xNTczYVJiWlFF?oc=5"
+  },
+  {
     "titulo": "Asesinan al ‘brujo mayor’ de Catemaco, conocido como ‘Unicornio Negro’, y a su esposa - Aristegui Noticias",
     "descripcion": "Información publicada por Aristegui Noticias. Consulta la nota completa.",
     "fecha": "29/12/2026 08:19",
@@ -7,88 +42,32 @@
     "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYnIzbXVkUW9VQVNMc3FTVzNYanBndlkwbE12RVBXZzBmZ2JMLU9tX2RNVHR2NlNsTXg4dUIySzF6Z2wwRU5sZ1BPT3o2NGFlbHpvODkzRmRBd2lzVVNlVTM3NzItZk5UeWk5TGZFLUt6UElBb2x1SVAxSm1zS0MyWjVhN0pDaDJwRlZHRTBOQzdNMm9JdGZEdEVoSDEwbG1mYVJsOVJpM3BLLXZoTkNlMEd5SklBQVdaT3pfSTh1Vjg1Y0U?oc=5"
   },
   {
-    "titulo": "Ejecutaron a familia en Mazatlán, entre ellos una niña de 10 años - Tiempo La Noticia Digital",
-    "descripcion": "Información publicada por Tiempo La Noticia Digital. Consulta la nota completa.",
-    "fecha": "29/12/2026 20:51",
+    "titulo": "Chocan dos cazas F-16 en aeropuerto de Arizona - El Diario",
+    "descripcion": "Información publicada por El Diario. Consulta la nota completa.",
+    "fecha": "29/12/2026 21:43",
     "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZUMzSDd5Nzc4OGtrYmNzcS1IT3VLYUktbnFpb1VmMnI2VW9iYUsyYjMwNEszdjhzVWFsZlhYZ3RTUHdJYk1nZmRVUks5N1dGb2Vqemtlc0VIeFQyLUtNVXVjYzhZajBIOGN0S2NrNGFaQWJUbHVOUGxJYkR4NU1QMkRR?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXdDbHZvNlJKQzNNX2Q4VTlaaW12SjlNcGxMRGtQX2t5ODNHOGZZcFdrUUh4Y0swMF9HQ0d2YzZnTXVUQVdrU3JOdnpNS3ZVdWh1ZkJxWWJ4Z0tLSGpKRWNCNXdRaVlBX0ZxMVlKMXNXRWVfaHJoVnlsZGw0WG80VGRBZDhtUVptWk5BaGFjREdLNUtETTR6X240Q3JXVDhGU0VDREpTUdIBrAFBVV95cUxQV0lQOUFfRndTc2xrVVllSWk5YzBwczRYNGRSQlVYN09qemRrVGxmcXp6M0QySGtzZHpzcXZPSjlWS1p0SkhVbUo2T2R2MGdzSWJZZUFIRHkxeUJFZFQ1QVFic3VPOW5iS1ljODVKLVdJWDRyb1g0RmN4WVJPY2VYUlhCb3JPVVBBYktEZlpKSU1OdVFURXQwYllENTFCSUREejhkM0g0akN1aGVa?oc=5"
   },
   {
-    "titulo": "IMSS ya concretó contratación y basificación de médicos y otros trabajadores; se prevén más plazas - La Jornada",
+    "titulo": "En retiro privado, jefe de Meta AI llama 'retrasados' a los humanos y afirma que la IA los reemplazará - El Diario",
+    "descripcion": "Información publicada por El Diario. Consulta la nota completa.",
+    "fecha": "29/12/2026 21:12",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPd0xuaXdYaXBLZHktYVNkRDlrd0EzSlJjQW9sZ0pXdkkxQ3R5eHdFeGR6SWVyTEtPQkEtRzVrRUFoZXg0eG4zZXA5MUVrYk44ODFEQkNuNjdXODI1cU9oWWFZYlV4QWJJWlVnVU1NSXhzV3ZZX0hVc3htT2pfcXFUX2kyek1uYjhoeTRLSUYxbFZBcDNFaVQtZEVad3dmS3RqZDdaSkJZLTk5eUhNbjN1UWpzWEFSWC05Tnl5NWlxSllmWnM2TVFURERSVzJEUmo3bTdmSXZmWHo1T2I3UzYyZVlfSUJBYVExcU5SdtIB8gFBVV95cUxPM1d4Mk5SSXRRWWJ4VWVkcFFSek9ldHdUR3pQeXV1elc0ZllWTWphQzZ0ajdSeDVWRWdySThvNmZMYm5KRlZYWVFRNWN6emVQM0FmcUJMVGZ6alNib2NhM1I1ZmRrSmhvTXEzb08yRzl5NndXV2dMb0RlekRHUnNWdE03SEl2ekc1N2lKYm5mY2dyNl94d3RaUnFzTmVuWHI5dTUxU1U1cVg5U1pudklNVzBHV2VHd0pJdTk2X3FFS2hISzA1NjFCSkU1R0JHYlo1b29pQlBsOGt2LXR3LTRlRFI0RUxtZkpuUTBzS2wyNmxLZw?oc=5"
+  },
+  {
+    "titulo": "Cetes suben en todos los plazos en la última subasta de 2026: ¿Cuánto aumentaron sus rendimientos? - El Economista",
+    "descripcion": "Información publicada por El Economista. Consulta la nota completa.",
+    "fecha": "29/12/2026 20:21",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU3NjUktsSXk5UG5EaHR1QjhtTjd6Y1pwVzlfTlROY2ptR2paelZYUGF6RVd2eHpQWExwS1h1WFVSMW9pdDdSUDk1dTZDWE15NVVSbmR1eHV5Y2lkNTZ4WGthSk9VeEN6a3BsVGY0RG1LYlRqNC1XSnNORlNIaW11RUpwUERYYWF1NVRxcmRUdHdHbDlKdng2cFlwTkhzbW5UX3ozeFNWNkpmRjlaa2tid1BqbkRZMWRtSEFPVTJ1ZkQtYUhxcDVpdC1fUzN5Tll0R29V0gHYAUFVX3lxTFBvaW9hT0xhakdfMTNGMmJ6R2pZZEpDNGU2SDNybUpXUUwyVmdodlpwQ3VDZE81d3hhUm5HWjdka2w1Tk8yQ1ZpWWIzdkd2TDJVZXY1LUdyVUxLa1NmVVo4Um5BSy1Ga3F0T3JqS2xnWno1WTBYeGhFMFZEZFh6Ni1qQ0VyTXhFZlFDOE9pamZsUE9YT2hOc0NMZVV4VkFlZmdZS2FGRmw0YkNpQzVkQnU2Um1RQjdBX0hHZjVpSDQ4bGRESENwclVRZ2E2eG0xcnJBUkZVVThVNw?oc=5"
+  },
+  {
+    "titulo": "Google reporta robo de código de modelos de IA de Gemini tras intrusión de pirata informático - La Jornada",
     "descripcion": "Información publicada por La Jornada. Consulta la nota completa.",
-    "fecha": "29/12/2026 14:18",
+    "fecha": "29/12/2026 15:08",
     "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQZmZxUXhtTGJ3cFg2NVVFQ3FKVWtfdXZWczYyM21hZVYxSFlDUVF6S2tpMXI1TmwwZVM2VjJMQ182OTlPVzVhMDlzSjdRLWhHTmdNUXRvTTRQRW11NkN4SXRIVThWaWdwOElzYUpablJIM05vb3R3M0toNVpTaVVnbG9lc2E3WGJSeE9xdDVsd0k5cUFpUmJRSUFRNFVtUXEzR0c3UmpKZ0JJSmZWRmxJY2pDMXZHcVVPMjZ4TDZReDlxcGN0aFA2UmVGYkd5QzlRUTV6S29VaVM5X3UtREFjZklLMTNsMkpld3RSX3ppSG5DamswaVRVcXRaU3FUNlFoaWlr?oc=5"
-  },
-  {
-    "titulo": "Nuevo apoyo de Bienestar sin importar si tienes IMSS o ISSSTE inicia el 1 de enero 2027: requisitos y cómo registrarse - Ambito",
-    "descripcion": "Información publicada por Ambito. Consulta la nota completa.",
-    "fecha": "29/12/2026 19:27",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbzR5bDk2SHQzMjdtd2puMldxNU5QRjF6c2VEMWpfZEpjZXI4UEJkUm1HVkRWZlAyaGlfVGNXcXB5UThRNkk4a29kdDlXRGY0eUx4dVJHd2l2cTljVUhnYmdiOEg3eWNLU1M4R2pibzNjVnJSVllmV0JIcW43Mmg0WUpiYU5uaU1saWdWc3cyeGVLUDJDV2hOeE9zSmVXQ2YwajlPX0VCa0xqZzlodzExdGp6MkZVY3V1bF9IMVpmNGpHM1FKZUlFZEV6UERvWTlKZHlURG1NaDdycFU3ZmstdXVDamlJYjFhM0tEbVNfWkpkRTlza3k5dTJR0gH_AUFVX3lxTE9lRFpSdzVwOHZ5WmE5OHI4ZW5Qd3NOQnl1VjdRTDlObUZUUDIxWkxNamh3Z3hpUDZfejV4NjI2TEEtQjYwWEZPLW5GX09IVGlzS1lmRlFmVGpodjNxQVh2Y0UwVG1Ibk9NU3ZTQnVKQmZZcnRTU2lXWHNvOTJOU3VMWHI5b05fYnB1WjctS2pYVWF4WGxvbkNkRUJxMlNsRXZ1d1lOQTcwTFAxSWVZMWJUTVFuVWNpeVpJNF9pbHJNREp2c0ZRYjFoN3E0YW1ma1lVcEFHdW4ybWN5Yi1QT3U5S09Cb3FDMnVuUHlxUXVpN21ocUktS1EyWUZKdC1fdw?oc=5"
-  },
-  {
-    "titulo": "Aeropuerto de La Habana suma 26 cancelaciones; 99 vuelos registran demoras en el AICM - La Jornada",
-    "descripcion": "Información publicada por La Jornada. Consulta la nota completa.",
-    "fecha": "29/12/2026 05:07",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMlZTSklDYXhSY2RVSmF6U095YkkwMWlYcmczYlhDdm1BZzRRNlIwZDNZMEFWNDlSZzVQbUlzWGc5S0Jycm5WQTZqQU9FWHlEODdrQ3k5Wm1UTUhSRUlEc3Y0ZmtGX1FGMTQxWEN6NHozcnkyUjhEcWlja29MN2s5OVFXZ0FrWlZpQTNGUWhzRXBrN2gwTi0yYTM3a1F1ZTJUcWZVTk53cmdYaGtGVGdOVTMyTFhqVnNwLVIzbDBaVGlQU0x1ZFBLc2VFNWVfcjR6WmI5Vkp3?oc=5"
-  },
-  {
-    "titulo": "Bomba ciclónica deja al menos cuatro muertos en el noreste de EE.UU. y hay decenas de millones de personas bajo alerta - CNN en Español",
-    "descripcion": "Información publicada por CNN en Español. Consulta la nota completa.",
-    "fecha": "29/12/2026 03:53",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQODFLQWhRYU02S196RmNLMjhvTWIyRTBvcU0zWlQzR2tZdTU0RXpLcXpPcXhNc1JCOTVITjhTbzhlTUIxNlZ6NUhkS2plUXR4bzZTVi1EeXBMMnRzTEpHOW9XaWRHNzNOQ0JUbS1SMF9PTzF3cFJYNWdQYTkzMHFSdkozWmgzbjlsSUF1d3g2WTNxRXZ2TV9SY1BLMHZDN0J2Um1VX3lHYw?oc=5"
-  },
-  {
-    "titulo": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado - Xataka",
-    "descripcion": "Información publicada por Xataka. Consulta la nota completa.",
-    "fecha": "29/12/2026 16:13",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMk53TWUtZGRvd1czZ2YtU3poUXlUTjNpVmEyMEt5UF9oeUdvMFFYY1hsQ09DU1JyRmxuQ1JsUXA4T29OQ1lDTjFTT3pxd2hMdkhheGFRSy01allENUI0M1dMLU0wVzJJX1Nnd0VIcFpPMFY0YkJnWDdGTkJLV3VDMzdQNF92Ym1ZNTVWVHRvTjNpMzNRSzg5Mkx5T3lrZTRXQXV3Z0xSaF9JYk10OXFDNmwtRm5wV2tnUWQybFdFaTBtd9IBxwFBVV95cUxNWGdvamNlbEcxQlpHNWdXckQtdG9PTldEbmNZYU85REtjbWpkVi1ESzRmc1pGWkcyNEx2M2RVWEdXNXo4UlZtcmVvYzE5c3UzNjlQMW14UHAzeU9wNm9TRml1NTFUM0huVnFOR3pPa2c0XzFDeTF2TFhNN3UxVk5zM2FjMmd6MXRZTmRsb1JhRjVKZzgyS1o1MnoyTzYxTU9vNlNEcG1VNU91Qmx5LTYtdy04eTF6Vmdnay1EMnA0aXJ6Tl9LR2xR?oc=5"
-  },
-  {
-    "titulo": "Precio del dólar HOY martes 29 de diciembre de 2026 en México: Peso mexicano retrocede hacia 19.89 unidades a - Milenio",
-    "descripcion": "Información publicada por Milenio. Consulta la nota completa.",
-    "fecha": "29/12/2026 21:30",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTEs0YjUzaHpnM3VOVEtXM1ZSQ1FMNzFkTUhyTUtQa3ZyRDEzd0x1V3NlcDMtVWk5MG52Q20xZWdKQl9oN2o0Q0ZiY2J4X1Z1RFhoaWVDdXBFbTJVZDQtaklCaEN1ZkFCLXBPYXpaYnphVVlZN1dVNnhHdjI5LUJPbWlmQlh6VTIxdkZEQWI5U3QycXphSm92aHlqeVBkTDNQ0gGgAUFVX3lxTE9DcXFFZzd1VUdHWm9zd2dhUWE3eWRjYkNJbnFPNVB2RHp0d0dlZmtkRDB3QXFPLVJFMmZXNHkwdWpnamVtankwdThUdHE2bXZINF90TlB0N2VRNm5JVnJjQUtfaFh3LVVGSWxvTklYdFUyT0RpRVJhUHJrYThWRWswSWxZMjV5aWxCeGRRVTRKSmFwYl9HMGhmb2lsYlFQRGs?oc=5"
-  },
-  {
-    "titulo": "Las ofertas del Martes y Miércoles del Campo de Soriana del 29 y 30 de diciembre 2026 - Ambito",
-    "descripcion": "Información publicada por Ambito. Consulta la nota completa.",
-    "fecha": "28/12/2026 18:15",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZFBuNElCRTJfSUhaOWg4clNvZkhrVGo2R0FDaTMxaVFSTjhnWE1iQnRzXzFYSXhEejBkdFVwMllsdWVLNWVFbG1UR0xBV0FqdFBjUEJFaV9xUV9SNmtWT2dZdGI1VExHVkNsM1doSmJxNGdsb045N2dveUs3QkRVclRZS1lHTkh3ZW1PWUpHaENKUkRPWU8yUzlPTWRyb1hoaGlURW5RVml6RGFTbC1JSVZrQXQzNm1UTXNrdjdCN19rYlZheXfSAcsBQVVfeXFMUERYeW1vcjNUVjdyWU1LZEE0RjQzMEprWnM1dzlIWm96SzhwejFTM3Y0eklUWmpTZlJEQnZ1cmFyd0tuSVZWajhSc0FaWml1X3B2NVRWeGRhUXA2T2xXYVZSRHQ5MFE3b1JlXy04dXZOZmZYWGpxWnVvbFN4WEtscm1zdGhPVFNUY3dMT252b0ZDcjFwNUhiVEkyZHdkVV9qU2EtTXc3MEpyM1Fxc1ZmNGlYOS15Uzl3QkZXWWlXVUlvM05HaW45ZEJMR2s?oc=5"
-  },
-  {
-    "titulo": "Caída del peso ante dólar produciría remanente de Banxico: Citi🎦 - Tiempo La Noticia Digital",
-    "descripcion": "Información publicada por Tiempo La Noticia Digital. Consulta la nota completa.",
-    "fecha": "29/12/2026 13:37",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWWg4aGlHYVd3OHNicWhtYzl6eTRqZVNvZnRwN2RIM0tyb0NuN0hJZDlPUHNSRlNHTHkwMmQzYWV4UVdURlROanBJX2FwbnlPOU1Ca2czMWNId2IzcUxEd3JqODFjRmo0Ri1NVk1Jdmd6cWl0Ujd5a3p2SjdjYVdTYkNEbndOa2RPQl9wYXpwOENBV3BwUXBnTjdjdUtna3N6R0VB?oc=5"
-  },
-  {
-    "titulo": "PlayStation regalará suscripciones a PS Plus y más recompensas que los jugadores de PS5 pueden conseguir gratis de una forma muy sencilla - LEVELUP",
-    "descripcion": "Información publicada por LEVELUP. Consulta la nota completa.",
-    "fecha": "29/12/2026 16:36",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQWnYxaEZTN2VoWXd1a0VpRUJMTkF6RW1RLXZyWXhtOGt3QW8yYkNaZC1HVmlfeVgzTTBTWXlvSUN3MEx1eWhPYWI1bENhVWxGTy1GVmh0U2dIVmZra0tPemN6aFFMQXpUbHRpVlpFRUtXQjFhNVJZVWo2MDlOTXR4eEpvQS1MYVVBWVJ6eFNfa1lwak9sVjAwTllzaW56T05adUdJYWtseG1xWlZZb2hHVjU0ZnBxNTMxUENTbGx6NHE2MFZIN3Ywc0wxTHl1OXBHQldxaDhRNzZvemFteVk3NFc2X3NTVWZ5SmR3cWFrMkthdm1raThIalpDdG1LT1h3?oc=5"
-  },
-  {
-    "titulo": "Usuarios de Claude están cancelando enojados, pero los inversores de Anthropic no están vendiendo - Yahoo",
-    "descripcion": "Información publicada por Yahoo. Consulta la nota completa.",
-    "fecha": "29/12/2026 17:07",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU0cwZE52Vkk4c0xLZWp5Y0ROa3pqT09IU1dER2VyRlVNT2ozYmNBeDc2NnhiSXpPa05IOWtnMU5BMGI4d1NzS3BKZVRYMFc0M1pSQXFIVkZsdXY1bmFMd1BKaXVSQjRodGU1OWFfamV4R2JEUXBod1FoNndfLVFqVGo0Qzl6RXB1TUdLdkVkb2stZlFWOXlqQWZBSk9SNEVi?oc=5"
-  },
-  {
-    "titulo": "Ciberataque a Springer Nature deja fuera de línea a más de mil revistas científicas - La Jornada",
-    "descripcion": "Información publicada por La Jornada. Consulta la nota completa.",
-    "fecha": "29/12/2026 03:21",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM3JRZnl3YUpKRmpQeDJETXhSTmM0a254NFY5UkdJZXhsM3R4b3BUQTNyR0dBODZ2ZU8tVzhlekNLNlVjcDhZUDQ4emQ3OU82eXhqOXlXZ3hPelYycFlPR0JTZDdhVXpmWktDejJJb2NJbHZYeUVwdGJBTVlNaDZ5bHRGbDFxellwSTJ6RDJSMmZDUk5GOTFKQko3cnR3R1FxTkdoVnVaUXdNUzk4VXRHM3gtMENJYmg1T3dzYU1odE0yNTNGNnExUW1LZUFyOUlPVDZYaEZ4cHg2WlF3WHg1dnRmLVc?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNnpfejlWNklhYmhBWkxHZF9LekZndHg0c25hRExodkpQSFJ0NmozT1F4QjFEUFRZM2pBS3RFa3ZBMk56QmNwYjZOUnZxSm51b1ZQdllRaFMyTWlLNlBWVnNOak5FOFl6NWRWbWw1VTBFalZFNFU2Z0JUelloVDltdWhJWUplSFAxdXlNZVAzRHY1NnhPTUhNOWxwQnNwV2N4WFNTQ25LdmRnYXhBV3hLRWdiR3pEOWljUVptb3F5UjMtZlhoN0dkd2lfTHFCc29QaGNUTm4wZWFiUXZDRjlVT09n?oc=5"
   },
   {
     "titulo": "6 de los mayores descubrimientos científicos de 2026 (y una revelación exclusiva) - BBC",
@@ -98,6 +77,34 @@
     "enlace": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50Umc0U25OODZPT1E2WDIxZFMzUDRyVTlSY1E1eUxJR2g2dlI3dU5MX0c3Y1hhOGkyOC13ZnRIdGl5NEFSaC0xVnZ3ZmlxNjc5OVRXa3ZXX0R6c0Nv0gFiQVVfeXFMT3V1NTB0bkh1R2YtVFR3SjkwaXh1cDFFR0VCeWNRTHluNGNUREwzRUlZWmZSOXBsTHc4eVJrWDBXU0d4QWRYdHBXdUxRWE10djlMZnhKZmhFOU1IWGRPLVRFVHc?oc=5"
   },
   {
+    "titulo": "Ciberataque a Springer Nature deja fuera de línea a más de mil revistas científicas - La Jornada",
+    "descripcion": "Información publicada por La Jornada. Consulta la nota completa.",
+    "fecha": "29/12/2026 03:21",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM3JRZnl3YUpKRmpQeDJETXhSTmM0a254NFY5UkdJZXhsM3R4b3BUQTNyR0dBODZ2ZU8tVzhlekNLNlVjcDhZUDQ4emQ3OU82eXhqOXlXZ3hPelYycFlPR0JTZDdhVXpmWktDejJJb2NJbHZYeUVwdGJBTVlNaDZ5bHRGbDFxellwSTJ6RDJSMmZDUk5GOTFKQko3cnR3R1FxTkdoVnVaUXdNUzk4VXRHM3gtMENJYmg1T3dzYU1odE0yNTNGNnExUW1LZUFyOUlPVDZYaEZ4cHg2WlF3WHg1dnRmLVc?oc=5"
+  },
+  {
+    "titulo": "PlayStation regalará suscripciones a PS Plus y más recompensas que los jugadores de PS5 pueden conseguir gratis de una forma muy sencilla - LEVELUP",
+    "descripcion": "Información publicada por LEVELUP. Consulta la nota completa.",
+    "fecha": "29/12/2026 16:36",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQWnYxaEZTN2VoWXd1a0VpRUJMTkF6RW1RLXZyWXhtOGt3QW8yYkNaZC1HVmlfeVgzTTBTWXlvSUN3MEx1eWhPYWI1bENhVWxGTy1GVmh0U2dIVmZra0tPemN6aFFMQXpUbHRpVlpFRUtXQjFhNVJZVWo2MDlOTXR4eEpvQS1MYVVBWVJ6eFNfa1lwak9sVjAwTllzaW56T05adUdJYWtseG1xWlZZb2hHVjU0ZnBxNTMxUENTbGx6NHE2MFZIN3Ywc0wxTHl1OXBHQldxaDhRNzZvemFteVk3NFc2X3NTVWZ5SmR3cWFrMkthdm1raThIalpDdG1LT1h3?oc=5"
+  },
+  {
+    "titulo": "Ghost of Yōtei recibe un Port Experimental para PC basado en KytyPS5 con DLSS, Ray Tracing y Frame Generation - Guía, Rendimiento y Videos - PC Master Race Latinoamérica",
+    "descripcion": "Información publicada por PC Master Race Latinoamérica. Consulta la nota completa.",
+    "fecha": "29/12/2026 16:48",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aUUhTcFBKa3VlVlEyTDFNWFVkSnM2aUtkakt2aVZRNHdMZDRNSkkwRFVUQlZyWkdXX0JTNFM5RU1FWlJJNUFOa0ZLRFJSSy1SYXk3SzNwdEI0X1E2RmVZQTFvTE5RSTE3eUc3emczaGg?oc=5"
+  },
+  {
+    "titulo": "J.K. Rowling afirma que su familia le dio a la nueva serie de Harry Potter de HBO una calificación de 10: \"Esta vez lo hicimos bien\" - Espinof",
+    "descripcion": "Información publicada por Espinof. Consulta la nota completa.",
+    "fecha": "28/12/2026 09:40",
+    "imagen": "",
+    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWWZNX0dESkd1OHNLSDFOYW5lNW54QzlyeFhpTjBmUWFZd0pXVzlrWXNBYlNvSGh6SDBMc09HMUt2UGVfajZCQ3J1dTg2M005VWw1QktRemtqMG5sdy1KWkZEcUhtTmN5LWlKbUpZb0I5ZGZwbjIzVmtkTFd1YWw1TFJjQnBkazduM0FXcUd2cVNMNXN6VWNqMTlzc25xajFVWllSdzJEMkozVlNVVXNyNmxJc0pCNmd0Z0JTci1UeU5OT19sd2I2ZzNzcFllUHZFd1F6YjhCMnM2OVl1bk9kbkdEaDQ1bEtTTkxOT0tR0gHzAUFVX3lxTE1sTFlaTGYxQkJMbWVFUVVUdXI1OTNxOTh0LXNDdzFra3dNNGtCOURVR3prSzBfRWpFVVVEaml3RFhDX3JuZzFTdHAwdWJ1ZTFranFaSWxVTmFsdWFkOGZGYnV3MzhaRVJQcHRCc3FWblZ6eXhhRDRpaXBxR0F2amdOcUJHanJNYThCWjU0UjJRamQ2WHVaS3dMb2tpcFBOSEY5M044MlRhV2ttN0tRRktmSWdyZGhEQlUtRWlHUGpocGtQcHhsLXRERFBseGRNbm1LUU1XR3Q5bkNnUXdvU1YzN0owTmpxbnpsZUJETDFjSXpEZw?oc=5"
+  },
+  {
     "titulo": "Muere José Antonio Iturriaga, actor de \"Muchachitas\", \"Dos mujeres y un camino\" y \"El premio mayor\"; tenía 56 años - El Universal",
     "descripcion": "Información publicada por El Universal. Consulta la nota completa.",
     "fecha": "29/12/2026 19:07",
@@ -105,38 +112,31 @@
     "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOek5hcTItTk9hNWJZZXh4MW93RnFaaWNvSDNKejNOdTZFRHlCVHFrUUpuYmwtalRTTFJuVnVHbHlrSTJKYk45T0hLSWdHdWRrWWhvc1g5U2E1dW9xOVA3RGlJQjZ3Y2R0U0M1RjRUdFBuem1EYjdrRHdNXzFUYTNRTVFKLUtHdUgtd1dSclJDd05aMnhUN194dTVxbTIxUkJCWXBBOGlWM3M1d2w3RlltZVpjczRrb2dDZ0pPRDhzQlE3N1pLa0wtRTBTWHJ1YlU2X05DTUhtOGVkaHdUOUdqb1FOQWR5Zw?oc=5"
   },
   {
-    "titulo": "Cuándo y a qué hora se estrena el tercer episodio de \"Harry Potter y la piedra filosofal\" en México - UnoTV",
-    "descripcion": "Información publicada por UnoTV. Consulta la nota completa.",
-    "fecha": "28/12/2026 17:02",
+    "titulo": "Luto en Televisa: muere talentosa actriz y conmociona a la televisora en vísperas de Año Nuevo - Ambito",
+    "descripcion": "Información publicada por Ambito. Consulta la nota completa.",
+    "fecha": "29/12/2026 21:00",
     "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTG4zZjNRZ3p2RkVzUngzV1hZMkFMTVotUDVmV2EwQlRjQzNackN1RzMwZzljVGJsSFd5OS1fdDd1SkxTWHZSN0xxdlRfeTYyTXFSNGJTcG1kbDA0eDFwTWN6RTZlck5teWJhQ3dYeWk4NWpuTHNQa29jSDBjWm5VaWs3NDRWeF9JME5rZ2prX1JYTk40Vk93Q0RhUjA2c1NOSWpNMWlqM1k5dlZFY0RhenRScWQ0dWFXSnRteTV4eTNZQTA4Uk55aUNMVGZIdzFyWXc?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWWQ1LUR2RkFOM0pUbzdQOG9zRUYtaFk1a0J6TzRRNXpNeFZmM3lwSTVyWTlhYXFpblVEZ3hkYURhQVFlQm9zNHhBb2otalBpTk94U294VXZRZEFWOHE1SjRwRU91T0NFSkNQMkI5UlNJaHNGLThKc3lxMExITVZORTR3RHE5alFtd2c2MGVZa05NSUpFTjFFYzdSMkgtVzdJSTFxcDFlM25HRjlvYTRUR1M4ellfVkoybzJXSlN1ZFY2Vk90bjlqZ9IBzgFBVV95cUxQWmJ1d2ZDekNpZDNYNDB2M0NKUURVWFJ0Yjd4QkszcEFxejlOWEhwYUptZWQyNGpkeWloVlI5N1dCWVdIelplWlhhak5SY0QybVFfNG1kOE5aZDY5UjBMQ2xkYXlkbzhEa3dGd3FpajVPQW9lWTJ4b3M1U0p2RjNmMDhDUjRoZVNWampsUU5ickU4X3RJTk9KOUM1UVJ0R0tlWDQ0QTRrZU85R3NWSXRxTTkzdTIwdHh5dllKbUpWdFNYd1pKYVVlYjJ1THQtUQ?oc=5"
   },
   {
-    "titulo": "El momento de Olivia Wilde - Reforma",
-    "descripcion": "Información publicada por Reforma. Consulta la nota completa.",
-    "fecha": "29/12/2026 06:28",
+    "titulo": "Hija de Clint Eastwood muestra la última foto del actor \"con un brillo en sus ojos\" - Sin Embargo",
+    "descripcion": "Información publicada por Sin Embargo. Consulta la nota completa.",
+    "fecha": "29/12/2026 16:29",
     "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAweXJ3T3VPazRHNUtxX1ZEc2hJcUdZbGZKOHUzRVFjekFqRFpsNDFWSlVhai11a2NURjZCT05HaGduTFBra0FuZkFkdUJZVGhQWkdMdnBDZllhbjlIYUNzMGJJNGtJaktPQk9TQw?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3EyMTh0OXlKS0JyRW1IZEZoQ0U3M1d3Z3pNRUZZV0Q5dHFDM2xvclRBUGZ2Mkppa2VyNFd4ak1IblFSR0tydmVpTlpaMkNrNFpsLVo0Z1VHVmZKRlJnWnFnN1AxS3FmRTAyeF9BRXQtZXAtbEQwQS1Ocmx2XzVBbkpXVUhxTE1XOVprTjlmLXVUaVE2WGxydHY1RTE2M25DSWJ3X1Z5ZkNHU25PN2tvTWZKa0xHZjA?oc=5"
   },
   {
-    "titulo": "Muere Gilda Méndez, actriz de ‘La rosa de Guadalupe’ y ‘Como dice el dicho’ - Infobae",
-    "descripcion": "Información publicada por Infobae. Consulta la nota completa.",
-    "fecha": "29/12/2026 02:47",
+    "titulo": "Quiñones desaparece de redes sociales tras muerte de su esposa - TUDN",
+    "descripcion": "Información publicada por TUDN. Consulta la nota completa.",
+    "fecha": "29/12/2026 17:33",
     "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONVAxb1pWSW5RNEFOaTUwMlFJSFNPNzVJbG43YnVxaUJMV1QzWVRPREU5UHEzVkpLNUY2dk9CREcyeUhhcjdxZjktMEFNSXBWUEFpUjN1c1FObjczaXZybFlsMXo2eXA0R2ZqZ2Nnak9BR2g5cEJKNWFodElVV0hnNmd6UmJUQXZSWFVvTjRoc181SVdNeWx1aS1jeWp5ZkVuRHhWNVhvTGNrYkxCNU5kOVpzSdIBzgFBVV95cUxNdXpuS2FPYlpkRlRqcW55ZU1nZ3hrTEtZdGpzZkNnd2hnd2l0SFU5YmgwUmo2dXlIdlV4NUQ0MjFhYkZQZDVqX202U2pUR2JUOW8wM2I1TEJHOEh4YkFiNGNPMkNPdVA4MEJWLVVBSzNNQ001WVh5QWdxOVhHdnRFOXhxQU9vNkRZZW1SRXFkVS1QTGM5YlBoZ0NsT2xoWDl4WVM3dDFMRzB1X2JBYk5YVFhmUWtXOERMLUszRHJHRHdvMXV2RGdrNE5IV0Jzdw?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdllRdDdaMTI0NVdWX0pCbDVkX0VJR2tSUWtHUDA4clRWVXRsdi1tNE82d1MzX1NfMEtYYmhMMEVCd1EwSVRRMkVnYjhBblJFMUY3Sm9HVWVSaS1TZVlESTdKbkVOdkJkYm1WbHdRNXBydWxBMlFocUZkSjAyZW9RYTRBT0VrVXpIbmsydDdqVzZLQldWY1F5SnI2dHZ5NWFzWHc?oc=5"
   },
   {
-    "titulo": "¿Qué sabemos de la muerte de Ana Gabriela Amato, esposa del futbolista Julián Quiñones? - Univision",
-    "descripcion": "Información publicada por Univision. Consulta la nota completa.",
-    "fecha": "29/12/2026 19:47",
+    "titulo": "¿Dónde ver a tu equipo? Así quedaron los derechos de transmisión de la Liga MX para el Clausura 2027 - Mediotiempo",
+    "descripcion": "Información publicada por Mediotiempo. Consulta la nota completa.",
+    "fecha": "29/12/2026 18:58",
     "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZVUyeDdwQXdiM1Fnd3gyclVuLUpRVUVIS0RXRXBvOVRTN0ZXa0hqSlJ4VlNVb3licnpRcWFPaFVmU01tc2dPZXZtc2ZIUzU0MWs1QjRvWEFDUGkzZDFRbnlkZXJMdHBQM0dyMzVvS2xDNUtsbnFTeUoteE1RZjVhWFlBZ2k4THRuVlplNDFENDN0T1NhNlB4NjRSNUJrQlpWNV9PcnBoZUJXM3BrV2R2Ul9rblRwYi1ScUxIaVRXMGZjMEszSG53Ml9ENnRZeFU?oc=5"
-  },
-  {
-    "titulo": "Jahmyr Gibbs, de Lions, sufre contusión de cadera en victoria de MNF vs. Giants - ESPN México",
-    "descripcion": "Información publicada por ESPN México. Consulta la nota completa.",
-    "fecha": "29/12/2026 16:49",
-    "imagen": "",
-    "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlF5UC1Oenk4Q3huN3Y4c1pYRU1xM0xCQTF5aXkxcWxyb2hESlZMckt1ZmRDMW5Oa3QxRlJVWmkyd290RXFyYTNlbkc5NGFtWldHaFNRdS02dExyN2o0dGFBUFhHZDAxVnpzLTZRTmZDUTdCNzhuVGRGc2NGemR5WDJLWFo2bjcyS0N2T0lCQ2E2cGVGemYzVUJNd0I1UzlJN3Vpei1CNmVGZllSSnc?oc=5"
+    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNm1mamduQVF6dGVnZVV5UGlvRmRlLWk0eGROR3BzdG40dUV6Q3FVSzhyNWx2LUxKbkpUWFNGTmR6SWdlYzQ0VTNsU3NHTThrUlZPX0FvR2ZMZEwyem04Q0hRSnlrNkV1NUhILVplOFBfeENMeFlhR1V4dFUzd3lBUndxaFNUc3NGQ01VZmhWT0RDQnJpSnpnT1RhV1BEOWV3N2o3T01kY1dqaW1iTk9vVERIY3NoUmJmTXfSAboBQVVfeXFMUHdnSEFtZ1lsZGtGZXI1dGJ2R2w5bTBSWGQ3bHdaUUJVQklzSnJyZWk3ckcyRmhLeXBraW4yOTJ0a0J2d0ZsR01ZN1MyNWxEb3M3ME5qdjl5NEt0NXNCeW9zUXgydnFVMjd6ZEwwUVRNRWI1bEJzSmdyZ0J5YmtCc0VpNHlMbmlQZU1GZzM0dzY3d2Nzc2dKZF9taEt1Smp1WDZCMWZkcm5hcXoyb05JOHN4VXZNSHkyeWhB?oc=5"
   }
 ]
