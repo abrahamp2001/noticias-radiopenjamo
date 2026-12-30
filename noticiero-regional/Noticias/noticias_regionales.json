@@ -1,6 +1,22 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Vandalizan el altar de la Cruz del \"Brinco del Diablo\" en Abasolo",
+    "fecha": "29/12/2026 22:54",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/29/vandalizan-el-altar-de-la-cruz-del-brinco-del-diablo-en-abasolo-175019.html",
+    "resumen": "El nicho, usado cada 14 de septiembre en una fiesta tradicional, fue destruido; el alcalde de Abasolo lamentó los hechos"
+  },
+  {
+    "prioridad": 0,
+    "titulo": "Persiguen y balean a motociclista en carretera federal 1110 de Pénjamo",
+    "fecha": "29/12/2026 19:34",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/29/persiguen-y-balean-a-motociclista-en-carretera-federal-1110-de-penjamo-174996.html",
+    "resumen": "El conductor fue alcanzado a la altura de la colonia La Loma, sobre la carretera federal 1110; vecinos reportaron las detonaciones y fue llevado a un hospital"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Algunos habitantes de Abasolo criticaron adornos navideños y piden más atractivos para las familias",
     "fecha": "29/12/2026 17:16",
     "fuente": "Notus",
@@ -49,27 +65,35 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Ataque armado en barbería de la calle Degollado deja un muerto y un lesionado en Pénjamo",
-    "fecha": "29/12/2026 00:38",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/ataque-armado-en-barberia-de-la-calle-degollado-deja-un-muerto-y-un-lesionado-en-penjamo/",
-    "resumen": "De acuerdo con información preliminar de El Suroeste Informa, un hombre perdió la vida y otra persona resultó lesionada en un ataque armado en la Zona Centro de Pénjamo. Se espera información oficial."
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Ataque armado en barbería de Zona Centro deja un muerto y un lesionado en Pénjamo",
-    "fecha": "28/12/2026 23:41",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/28/ataque-armado-en-barberia-de-zona-centro-deja-un-muerto-y-un-lesionado-en-penjamo-174933.html",
-    "resumen": "Un hombre murió y otro quedó herido tras un ataque a balazos dentro de una barbería de la calle Degollado, en el Centro de Pénjamo"
-  },
-  {
-    "prioridad": 0,
     "titulo": "Choque entre dos tráileres provoca afectaciones viales en Laguna Larga de Cortés",
     "fecha": "29/12/2026 12:15",
     "fuente": "Pénjamo TV",
     "url": "https://www.penjamotv.com/choque-entre-dos-traileres-provoca-afectaciones-viales-en-laguna-larga-de-cortes/",
     "resumen": "Choque entre unidades de carga generó afectaciones viales en Laguna Larga de Cortés, sobre la carretera Pénjamo–La Piedad."
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Padre de Cuerámaro mantiene viva su tradición de nacimientos monumentales",
+    "fecha": "29/12/2026 23:21",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/29/padre-de-cueramaro-mantiene-viva-su-tradicion-de-nacimientos-monumentales-175020.html",
+    "resumen": "El padre Octavio Cervantes dedicó su montaje monumental a San Francisco de Asís y busca transmitir valores familiares a través de esta tradición"
+  },
+  {
+    "prioridad": 1,
+    "titulo": "Ayuntamiento de Huanímaro aprueba presupuesto 2027 y rechaza modificación de obra pública",
+    "fecha": "29/12/2026 20:02",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/huanimaro-aprueba-presupuesto-2027-y-rechaza-modificacion-de-obra-publica/",
+    "resumen": "La decisión pone en riesgo la aplicación de 574 mil 471 pesos destinados a la primera etapa de un parque en La Tinaja."
+  },
+  {
+    "prioridad": 2,
+    "titulo": "“Me dijeron que me necesitaban en Irapuato”: Irma Leticia González dejará la SICT para encabezar a Morena",
+    "fecha": "29/12/2026 23:00",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/me-dijeron-que-me-necesitaban-en-irapuato-irma-leticia-gonzalez-dejara-la-sict-para-encabezar-a-morena-33767578",
+    "resumen": "En entrevista con El Sol de Irapuato, aseguró que su designación obedeció a un “mandato superior” y descartó que Morena necesite una operación cicatriz, pues reveló que antes de ser elegida había convocado a otros aspirantes para ofrecerles su respaldo"
   },
   {
     "prioridad": 2,
@@ -134,29 +158,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/29/conductor-y-copiloto-de-trailer-se-salvan-de-milagro-tras-volcar-en-libramiento-sur-de-irapuato-174954.html",
     "resumen": "El accidente dificultó el tráfico en la zona del Libramiento Sur de Irapuato, mientras se retiraba la unidad accidentada, pues se redujo a un carril"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Dani Flow ofrece pagar su propio espectáculo para entrar a la Feria de las Fresas 2027 en Irapuato",
-    "fecha": "29/12/2026 13:05",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/ocio/2026/dec/29/dani-flow-ofrece-pagar-su-propio-espectaculo-para-entrar-a-la-feria-de-las-fresas-2027-en-irapuato-174952.html",
-    "resumen": "Dani Flow busca presentarse gratis en la Feria de las Fresas 2027 con un show familiar y canciones censuradas; aún no hay confirmación"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Tras seis meses de obras y largas filas, concluye la rehabilitación de la carretera Irapuato-León",
-    "fecha": "29/12/2026 12:51",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/tras-seis-meses-de-obras-y-largas-filas-concluye-la-rehabilitacion-de-la-carretera-irapuato-leon-33767756",
-    "resumen": "La rehabilitación de los seis carriles entre Irapuato, Silao y Comanjilla requirió una inversión de casi 277 millones de pesos. Por primera vez en Guanajuato se utilizaron más de mil 800 toneladas de hule de llantas recicladas para renovar el pavimento"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Familia de un joven irapuatense dona sus órganos para ayudar a cuatro menores",
-    "fecha": "29/12/2026 12:37",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/familia-de-un-joven-irapuatense-dona-sus-organos-para-ayudar-a-cuatro-menores/",
-    "resumen": "Irapuato, Guanajuato.- La familia de un adolescente de 14 años, originario de Irapuato, decidió donar sus órganos y tejidos tras su fallecimiento. La procuración se realizó en el Hospital General Regional (HGR) No. 58 del IMSS, en León, y permitió obtener dos riñones y dos córneas para cuatro pacientes menores de edad. El joven, identificado …"
   }
 ]
