@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "PAN y PRI dejan fuera a Pénjamo y Abasolo de su propuesta de alianza municipal; PAN encabezaría el Distrito XVIII",
+    "fecha": "30/12/2026 21:35",
+    "fuente": "Pénjamo TV",
+    "url": "https://www.penjamotv.com/pan-pri-alianza-2027-penjamo-abasolo-distrito-xviii/",
+    "resumen": "La propuesta de coalición estatal contempla 12 ayuntamientos y 16 distritos locales. Pénjamo y Abasolo quedan fuera del acuerdo municipal, mientras PAN encabezaría el Distrito XVIII."
+  },
+  {
+    "prioridad": 0,
     "titulo": "Buscan en Pénjamo a familia de hombre de Mexicali; entró a urgencias sin saber quién es",
     "fecha": "30/12/2026 13:25",
     "fuente": "Periódico Correo",
@@ -25,22 +33,6 @@
   },
   {
     "prioridad": 0,
-    "titulo": "Vandalizan el altar de la Cruz del \"Brinco del Diablo\" en Abasolo",
-    "fecha": "29/12/2026 22:54",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/29/vandalizan-el-altar-de-la-cruz-del-brinco-del-diablo-en-abasolo-175019.html",
-    "resumen": "El nicho, usado cada 14 de septiembre en una fiesta tradicional, fue destruido; el alcalde de Abasolo lamentó los hechos"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Persiguen y balean a motociclista en carretera federal 1110 de Pénjamo",
-    "fecha": "29/12/2026 19:34",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/29/persiguen-y-balean-a-motociclista-en-carretera-federal-1110-de-penjamo-174996.html",
-    "resumen": "El conductor fue alcanzado a la altura de la colonia La Loma, sobre la carretera federal 1110; vecinos reportaron las detonaciones y fue llevado a un hospital"
-  },
-  {
-    "prioridad": 0,
     "titulo": "De Corralejo de Hidalgo a Hiroshima: estudiante penjamense representó a Guanajuato en Japón",
     "fecha": "30/12/2026 13:42",
     "fuente": "Pénjamo TV",
@@ -49,19 +41,43 @@
   },
   {
     "prioridad": 1,
-    "titulo": "Padre de Cuerámaro mantiene viva su tradición de nacimientos monumentales",
-    "fecha": "29/12/2026 23:21",
+    "titulo": "Huanímaro aprueba presupuesto, pero frena modificación de obras",
+    "fecha": "30/12/2026 22:13",
     "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/29/padre-de-cueramaro-mantiene-viva-su-tradicion-de-nacimientos-monumentales-175020.html",
-    "resumen": "El padre Octavio Cervantes dedicó su montaje monumental a San Francisco de Asís y busca transmitir valores familiares a través de esta tradición"
+    "url": "https://periodicocorreo.com.mx/municipios/2026/dec/30/huanimaro-aprueba-presupuesto-pero-frena-modificacion-de-obras-175097.html",
+    "resumen": "Regidores del PAN y Morena cuestionaron que se asignaran recursos municipales a una obra en La Tinaja, mientras otras comunidades de Huanímaro quedaron fuera"
   },
   {
-    "prioridad": 1,
-    "titulo": "Ayuntamiento de Huanímaro aprueba presupuesto 2027 y rechaza modificación de obra pública",
-    "fecha": "29/12/2026 20:02",
-    "fuente": "Pénjamo TV",
-    "url": "https://www.penjamotv.com/huanimaro-aprueba-presupuesto-2027-y-rechaza-modificacion-de-obra-publica/",
-    "resumen": "La decisión pone en riesgo la aplicación de 574 mil 471 pesos destinados a la primera etapa de un parque en La Tinaja."
+    "prioridad": 2,
+    "titulo": "Choque entre tres vehículos deja una mujer lesionada en colonia Reforma Agraria en Irapuato",
+    "fecha": "31/12/2026 00:12",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/31/choque-entre-tres-vehiculos-deja-una-mujer-lesionada-en-colonia-reforma-agraria-en-irapuato-175108.html",
+    "resumen": "El choque ocurrió sobre la avenida Independencia, en la colonia Reforma Agraria de Irapuato; una mujer recibió atención médica"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Rituales de Año Nuevo llenan el mercado Hidalgo de Irapuato",
+    "fecha": "30/12/2026 23:55",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/30/rituales-de-ano-nuevo-llenan-el-mercado-hidalgo-de-irapuato-175107.html",
+    "resumen": "En el mercado Hidalgo de Irapuato, comerciantes ofrecen veladoras, semillas y amuletos para recibir el 2027 con salud y prosperidad"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato alerta por fraudes telefónicos que suplantan a Protección Civil y Bomberos",
+    "fecha": "30/12/2026 22:21",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/30/irapuato-alerta-por-fraudes-telefonicos-que-suplantan-a-proteccion-civil-y-bomberos-175099.html",
+    "resumen": "La SSCI exhortó a la ciudadanía a desconfiar de llamadas que piden depósitos para supuestas supervisiones o trámites, pues los servicios son gratuitos"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Carne asada o pozole, los platillos que marcaron el gasto de la cena de Año Nuevo en Irapuato",
+    "fecha": "30/12/2026 19:41",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/30/carne-asada-o-pozole-los-platillos-que-marcaron-el-gasto-de-la-cena-de-ano-nuevo-en-irapuato-175078.html",
+    "resumen": "El bistec y la arrachera se ofrecieron a 250 pesos el kilo, el chorizo a 180 y la longaniza a 170; para el pozole, el maíz precocido costó 35 pesos el kilo"
   },
   {
     "prioridad": 2,
@@ -142,21 +158,5 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/puede-la-inteligencia-artificial-evitar-que-irapuato-se-quede-sin-agua-esto-dicen-los-especialistas-33775280",
     "resumen": "El presidente del Colegio de Ingenieros del Agua de Guanajuato advirtió que la tecnología puede ayudar a anticipar problemas de abastecimiento, aunque utilizar información imprecisa podría llevar a tomar decisiones equivocadas"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Aldo Uriel Serna se incorpora al Irapuato para la segunda vuelta de la Liga Premier",
-    "fecha": "30/12/2026 08:24",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/deportes/aldo-uriel-serna-se-incorpora-al-irapuato-para-la-segunda-vuelta-de-la-liga-premier-33774046",
-    "resumen": "El equipo tendrá dos días de receso para regresar al entrenamiento el sábado 2 de enero"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Freseras Voleibol realiza tryout en Irapuato para integrar su equipo rumbo a 2027",
-    "fecha": "30/12/2026 07:09",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/deportes/freseras-voleibol-realiza-tryout-en-irapuato-para-integrar-su-equipo-rumbo-a-2027-33766459",
-    "resumen": "Alistan la segunda temporada de la Liga profesional que inicia el sábado 16 de enero"
   }
 ]
