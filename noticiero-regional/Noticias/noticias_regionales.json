@@ -3,7 +3,7 @@
     "prioridad": 0,
     "titulo": "Villa Navideña inclusiva: Alison disfruta la pista de hielo en Pénjamo",
     "fecha": "31/12/2026 14:25",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/villa-navidena-inclusiva-alison-disfruta-la-pista-de-hielo-en-penjamo/",
     "resumen": "Pénjamo, Guanajuato.- Para Alison Daniela Reyes, de 17 años, visitar la Villa Navideña de Pénjamo fue una oportunidad para disfrutar de sus atracciones y vivir una experiencia diferente en la pista de hielo. La joven, quien tiene discapacidad visual, encontró apoyo de parte del personal para participar en las actividades y recorrer el lugar con …"
   },
@@ -27,7 +27,7 @@
     "prioridad": 0,
     "titulo": "Abasolo: estampan camioneta contra restaurante en intento de robo",
     "fecha": "31/12/2026 11:26",
-    "fuente": "Notus página 2",
+    "fuente": "Notus página 3",
     "url": "https://notus.com.mx/abasolo-estampan-camioneta-contra-restaurante-en-intento-de-robo/",
     "resumen": "Abasolo, Guanajuato.- La madrugada es de 31 de diciembre, personas a bordo de una camioneta la impactaron contra un restaurante de mariscos en Abasolo en un presunto intento de robo. Los propietarios de Mariscos Tostadas Byron informaron que la sucursal inaugurada apenas 20 días atrás únicamente quedaron daños materiales. Mediante una publicación de Facebook, se dio …"
   },
@@ -73,6 +73,54 @@
   },
   {
     "prioridad": 2,
+    "titulo": "¿Ya tienes listos los calzones para recibir el año nuevo?",
+    "fecha": "31/12/2026 17:21",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/ya-tienes-listos-los-calzones-para-recibir-el-ano-nuevo/",
+    "resumen": "Irapuato, Guanajuato.- Ya sea por superstición o por simple gusto, los calzones rojos y amarillos son los más buscados para recibir el Año Nuevo, pues son los colores que se relacionan con los deseos de encontrar el amor y mejorar la economía. Nos dimos una vuelta por el centro de la ciudad de Irapuato y …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Año Nuevo en Irapuato: cuidado con las multas de hasta 17 mil pesos",
+    "fecha": "31/12/2026 17:17",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/ano-nuevo-en-irapuato-cuidado-con-las-multas-de-hasta-17-mil-pesos/",
+    "resumen": "Irapuato, Guanajuato.- Conoce el costo de las multas por manejar en estado de ebriedad, andar en motocicleta sin casco y conducir a exceso de velocidad de acuerdo con Joel Reyes Meza, un oficial de tránsito de Irapuato. Este 31 de diciembre, algunas personas buscarán despedir el 2026 brindando con la familia o los amigos y …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "“Aquí se viene a competir”: llegan refuerzos al Club Irapuato",
+    "fecha": "31/12/2026 16:46",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/aqui-se-viene-a-competir-llegan-refuerzos-al-club-irapuato/",
+    "resumen": "Irapuato, Guanajuato.– El Club Irapuato anunció la incorporación de cinco nuevos jugadores que se suman a las filas de la Trinca, como parte de los movimientos del equipo para fortalecer su plantilla y buscar el campeonato. El conjunto fresero dio la bienvenida a Efraín Jr. González, Aldo Uriel Serna López, Mauricio Aguilar Renovales, Francisco Negrete …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¿Cuándo juega la Trinca? Comienza la segunda vuelta de la Liga Premier 2026-2027",
+    "fecha": "31/12/2026 16:39",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/cuando-juega-la-trinca-comienza-la-segunda-vuelta-de-la-liga-premier-2026-2027/",
+    "resumen": "Irapuato, Guanajuato.- El Club Irapuato presentó el calendario que tendrá durante la segunda vuelta de la temporada 2026-2027 de la Liga Premier, en la que buscará cerrar de la mejor manera la fase regular y mantenerse en la pelea por sus objetivos deportivos. La actividad para el conjunto fresero comenzará el próximo 11 de enero, …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Fuentes danzarinas y juegos despiden la Navidad en Irapuato",
+    "fecha": "31/12/2026 16:25",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/31/fuentes-danzarinas-y-juegos-despiden-la-navidad-en-irapuato-175126.html",
+    "resumen": "En el Centro Histórico de Irapuato, la Villa Navideña conserva sus juegos, fuentes danzarinas y campaña de juguetes durante los últimos días"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Irapuato registra disminución de homicidios dolosos",
+    "fecha": "31/12/2026 16:17",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/irapuato-registra-disminucion-de-homicidios-dolosos/",
+    "resumen": "Irapuato, Guanajuato.- La Secretaría de Seguridad de Irapuato registro una disminución de 41 por ciento en homicidio doloso durante noviembre de este año respecto al mismo mes de 2025. El Observatorio Ciudadano Irapuato Cómo Vamos documentó 33 víctimas. La dependencia municipal señaló que las cifras del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública (SESNSP), …"
+  },
+  {
+    "prioridad": 2,
     "titulo": "Homicidio doloso se reduce un 41% en Irapuato durante noviembre pero robo a negocio y extorsión se mantienen",
     "fecha": "31/12/2026 14:54",
     "fuente": "Periódico Correo",
@@ -83,7 +131,7 @@
     "prioridad": 2,
     "titulo": "IECA supera meta de capacitación juvenil en Guanajuato; más de 33 mil jóvenes recibieron constancia",
     "fecha": "31/12/2026 13:39",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/ieca-supera-meta-de-capacitacion-juvenil-en-guanajuato-mas-de-33-mil-jovenes-recibieron-constancia/",
     "resumen": "Irapuato, Guanajuato.- Más de 33 mil jóvenes recibieron una constancia de capacitación del Instituto Estatal de Capacitación (IECA), organismo que superó la meta anual de atención establecida en el Programa Estatal para el Desarrollo y Atención de las Juventudes de Guanajuato, de acuerdo con los resultados registrados al cierre de noviembre de 2026. IECA fortalece …"
   },
@@ -110,53 +158,5 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/casi-se-duplican-las-investigaciones-por-narcomenudeo-en-irapuato-las-de-extorsion-aumentan-38-33775513",
     "resumen": "Entre enero y noviembre se abrieron mil 771 carpetas por narcomenudeo, 838 más que en el mismo periodo de 2025"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Choque entre tres vehículos deja una mujer lesionada en colonia Reforma Agraria en Irapuato",
-    "fecha": "31/12/2026 00:12",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/31/choque-entre-tres-vehiculos-deja-una-mujer-lesionada-en-colonia-reforma-agraria-en-irapuato-175108.html",
-    "resumen": "El choque ocurrió sobre la avenida Independencia, en la colonia Reforma Agraria de Irapuato; una mujer recibió atención médica"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Rituales de Año Nuevo llenan el mercado Hidalgo de Irapuato",
-    "fecha": "30/12/2026 23:55",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/30/rituales-de-ano-nuevo-llenan-el-mercado-hidalgo-de-irapuato-175107.html",
-    "resumen": "En el mercado Hidalgo de Irapuato, comerciantes ofrecen veladoras, semillas y amuletos para recibir el 2027 con salud y prosperidad"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato alerta por fraudes telefónicos que suplantan a Protección Civil y Bomberos",
-    "fecha": "30/12/2026 22:21",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/30/irapuato-alerta-por-fraudes-telefonicos-que-suplantan-a-proteccion-civil-y-bomberos-175099.html",
-    "resumen": "La SSCI exhortó a la ciudadanía a desconfiar de llamadas que piden depósitos para supuestas supervisiones o trámites, pues los servicios son gratuitos"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Carne asada o pozole, los platillos que marcaron el gasto de la cena de Año Nuevo en Irapuato",
-    "fecha": "30/12/2026 19:41",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/30/carne-asada-o-pozole-los-platillos-que-marcaron-el-gasto-de-la-cena-de-ano-nuevo-en-irapuato-175078.html",
-    "resumen": "El bistec y la arrachera se ofrecieron a 250 pesos el kilo, el chorizo a 180 y la longaniza a 170; para el pozole, el maíz precocido costó 35 pesos el kilo"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "¿Ya hay fecha para la presentación de la Feria de las Fresas?",
-    "fecha": "30/12/2026 17:43",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/ya-hay-fecha-para-la-presentacion-de-la-feria-de-las-fresas/",
-    "resumen": "Irapuato, Guanajuato.-  ¡Ahora sí, ‘fresitas’, saquen la agenda! La cuenta oficial de la Feria de las Fresas aseguró que ya tiene el día para la presentación de la próxima edición y hasta compartió un enlace para que sus seguidores descubrieran la fecha. “Fresitas, ya me dijeron qué día va a ser la presentación”, publicó la …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Detienen a hombre que disparó al aire en plena zona centro de Irapuato",
-    "fecha": "30/12/2026 17:31",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/seguridad/2026/dec/30/detienen-a-hombre-que-disparo-al-aire-en-plena-zona-centro-de-irapuato-175066.html",
-    "resumen": "El sujeto disparó en varias ocasiones sobre la calle Matamoros del Barrio de San Vicente, Irapuato, durante las compras de Año Nuevo"
   }
 ]
