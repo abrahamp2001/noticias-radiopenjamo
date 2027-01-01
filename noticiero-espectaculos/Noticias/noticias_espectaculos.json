@@ -1,5 +1,41 @@
 [
   {
+    "titulo": "Alicia Keys to Host 2027 Grammys",
+    "fuente": "Rolling Stone",
+    "url": "https://www.rollingstone.com/music/music-news/alicia-keys-2027-grammys-host-1235685964/",
+    "fecha": "2027-01-01T05:20:00+00:00"
+  },
+  {
+    "titulo": "Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’",
+    "fuente": "Rolling Stone",
+    "url": "https://www.rollingstone.com/music/music-news/taylor-swift-surprise-message-new-years-rockin-eve-1235685995/",
+    "fecha": "2027-01-01T04:37:08+00:00"
+  },
+  {
+    "titulo": "¿Quién inventó el muñeco de nieve? La curiosa historia detrás de uno de los símbolos más queridos de la Navid - TVNotas",
+    "fuente": "TVNotas",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVS1OR251UzhBQ0VONUo3UEoxUjBaV1RNeVVoZ0dIT1V6S1B6eTFYWDRZU25YeTEwdXpNS08yVHQzWFdZbm1oUnpVdHZPd25Wd2dvc0xBOC1aVGVPRkllcndKWmN6NGJQSnYwajhhV3F1b25oQmtfRVdWRksyWnNXdHMta2hXYktYRExIRlhFeDdING9tQWY0bHh30gGnAUFVX3lxTE40clNMdDF3LUFiLUlETVVOT1JyclBIaW44TUJFR1hSZW93TzlNOXZJXy14WGhiZUVjOUdQaTBUQ2tZTkcwNlY4UXoyZkxNMU1DYWk3YUlPTFZlTFUxY0lCRjRPMGo3cHlWYVo0SExhaW9yUExGcmltaWJUUDF4cXRVWUpXc1dUa1F4cXRWTm1SVjFQWDhRX3FQOU5zTXg4R19ycU5nMkhv?oc=5",
+    "fecha": "2027-01-01T03:32:00+00:00"
+  },
+  {
+    "titulo": "De Alicia Villarreal a Luis Felipe Tovar: Celebridades que anunciaron que serán abuelos o lo fueron este 2026 - TVNotas",
+    "fuente": "TVNotas",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONzZ1N1plWlNtT2cyRzhLVXNKVnNsekNyNHl4dGFUc2w5MkVxTGp1aXAzYTI4R0o5T3BrOUtGclpveGw3QVk3dl9aN2Q1RlRjMVV4cC0zWlRnY3lZaldwU3JOYzFReFRfOEU5OWtsWFdzTXpTYVNCNzJXd0pjQVhwTzZPYTd5dHVKZG1FVTBNaFhrV1JRQnByMUpVOVNLNU13T0djeTN0Z3FyWFBNUk5ROTBUN2xhX0x2dzBF0gHIAUFVX3lxTE0zcGh2VVlER0ZfVEhEd2lXVWpPd3VuZnlINzJoUEdJdS1Tb3MyaXAzY0VzQWd3YlFqQ3pTX3hwc0JRTXJCZDlpa1dQcTdqUWdCRmZLbFpQNzBjNG5IcEpCZW1EeG5kR3V3VjY1Q19WRmZLOVE3Y3BwYThiOWYyVnE2OFRIYnNEcmhPbFgxb1dNQVpKUmRqcTJmRndNaElGalR6RmowV25kc2R0dnZSVlVsY183bHlFYzZpZlA5aVE0VUxlbGNGWHJw?oc=5",
+    "fecha": "2027-01-01T03:02:00+00:00"
+  },
+  {
+    "titulo": "¡Quema lo que quieres dejar atrás! El ritual de Año Nuevo para cerrar ciclos y comenzar el 2027 con energía r - TVNotas",
+    "fuente": "TVNotas",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3FkdTlwejNEQ2xBb0dNdG9aakJsbDVwZ21SMWdha3dWZEdRa3dIVVlzTUZSRzV6SVVDcHJJQjQ5el8zaDI2cE8ycmtHeU1JYlVpSFVLRDVoSEpTNG15NEhHU0hMQXJreGkwU0lOTDI1RUZCLU8xbE12cWNKbnhwVjB0UzZSQTRh0gGWAUFVX3lxTE52c18wUG9WbnA1WXVic1B1NzRCb0tKLUtaRjdPTGhaa2dDWDN4cy1YOENKLWpNR3NzbGFWNER5Sm9aamtMa19peGFuRlZFeG5DbktHQU1kbmRWSFZOZEoxY2V0TkxQLV9PSzNRb0lQMkRXaXIzNWdmUzBFTkgzOWZKc3lRTW1yaXEzTVN2eUlhRHVpc3RnUQ?oc=5",
+    "fecha": "2027-01-01T02:31:00+00:00"
+  },
+  {
+    "titulo": "¡Hasta las últimas instancias! Los pleitos legales entre famosos más polémicos de 2026 - TVNotas",
+    "fuente": "TVNotas",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUEZvRkg2a1p2U2xLbDROenVoSVZhbUo3c0pJV0R4bWxNLVJRWnU3SlNEdDl3elBkR3FQZmJvSFNkVkJEY2hCdWRpUHN5YkR3Sng0SFVidFBTOTNGcWtGSFpVOHJQQzE2eF9WZnVlOENrUjhDcEYweW9NWWhOR1V5YmlLUUNTY3NveWZaT19tN3gwNEMwcGZqV1Q2b0FIalHSAawBQVVfeXFMUEU5M1dDWllQVkU0V00xb2gyMEJEUUc5ZXdhbXdsNWxZNlc4bmFwazk2dFBlVXU5eklWblpma3UwM0VSRGtCU21JSkhVSnlEQW41dHBxMG9Vd0dKcGZZT3M0Tkx3eldsWVVZUDRjTDdNMURJNlh1VU8tZnByV29GVkdEUDhCclNMVUxHZkM0QVQyX3ZEMWprUW1qZ1RRTnltNklWVU1WU0hFbWZzNQ?oc=5",
+    "fecha": "2027-01-01T02:01:00+00:00"
+  },
+  {
     "titulo": "¡Esculturas de rábanos en Navidad! Así es la peculiar tradición mexicana que sorprende al mundo, FOTOS - TVNotas",
     "fuente": "TVNotas",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOFBGR2lEVXA2Z2gxbEhGOGNpMmRQTHpUVmJzdGs0SHp1d2pzWDVNTk1zWExiU0Q1LTdROGRFVXlsOEJ4TXhwZnZ6Z0s0VVJlSlZ5czkzUDYtb09NMXpodFd1WWVaa08wMFlTb1l5N1JXVWE4VU05V0hta2NWTHNMaC1qZlR5c0xnNHpQVUlIcHV3bTZHcTh30gGkAUFVX3lxTE54X1YwSWtSMFlhTjBUZXM1d2lkTmMyaG1iTkZqRkdld0NzN0Nyc1VvMzhOTVJicWVvUGJBUm5MMDMwaUxqZEtQdF9kazQzRFU0eWFwaVV1SWhieHFWMjhPVzNXS05rajVsc0Y5b01WZEZTSU02ck03Qm1fSTBWZk1vMHpoczloN3BndXlzT1g0TjVfbTJQOWl0V1E4dndubjlMbERv?oc=5",
@@ -12,22 +48,16 @@
     "fecha": "2027-01-01T01:01:00+00:00"
   },
   {
+    "titulo": "¿Por qué besar a alguien en Año Nuevo es de buena suerte para las personas? ¡Esto es lo que se dice! - TVNotas",
+    "fuente": "TVNotas",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa1FSVFRwN0tJN3QwZFVSbDVMSUZrZWpWcXRUdWE1aU4yMDhSZFVUOENBSEtxNzdOMVRhc0daM3VsQy12cDBDNW9NY0dZbHp3UjlCVEcxYnZaalpHNzV3R2V0QllPYnRLTVpuaWhDZ0tlZnpkNEFGM1MzMEY4RlczY09UTkNIUWwtdVlZOXpELTA2d1HSAaABQVVfeXFMTWViNWRQQWRvZWx2aHVvMnpYeHRROVh2MW8ySGpRSG9uNzlUd3V4ckM1TzB4T1c3S0xDVDk5SWZQLVVFVW1TaVFjX1ZxV0NLMWVxdHo3d3FJSTlRS2pNOUNDaVhsLVFrcHVkNUFKRnNzV2NoeFpFakxoc0FRbElkYlN6S1FLWUcyQ2Zrcnc2ZHBTN2EwQ1p3ckt1SlNVaVI3dQ?oc=5",
+    "fecha": "2027-01-01T00:32:00+00:00"
+  },
+  {
     "titulo": "¿Quieres buena suerte en Año Nuevo 2027? Esta es la persona que debería entrar primero a tu casa, según tradi - TVNotas",
     "fuente": "TVNotas",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVzdrWE9CSGVnWjVKRFVWbkw2eUFGNE53X1pZbVpDX0xNTUp5eTM0UGQtV2dPRXprSlk2TWl4U1hBSHpQNEpxc2xLLV9tUzdsdzhKTzBVaHVobGo0RC01NlBUWnpIaDZuQjdtNFk1enBiVm9iOG5mb2E2SXZ6S2lka2lxV0tZcDYwc3NfNFBfQUNuU09hRGhodkJrONIBqAFBVV95cUxOODVvMVdWcndDSGtTTkNZam5iVjNwZXBRNkdhLUo0aURwMUY0X3dJZWdTU05mcU9XSkd4TjVFY0I5UG5tN01HRkpjeVdUX24yYlRuNjktaFFJa2x0Q1RwZEdNUER4cUp0U2xRUTN5dmhpNU9NcDRGTmFEUkZPekFkeE9lLV9Ec0lDUXEyWi15M2lMSm9DN3poNUhGdEItUEVueUJIWUhDRVg?oc=5",
     "fecha": "2027-01-01T00:01:00+00:00"
-  },
-  {
-    "titulo": "¿Por qué comemos 12 uvas en Año Nuevo? La curiosa historia de una tradición que se popularizó hace más de 100 - TVNotas",
-    "fuente": "TVNotas",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSFZSRG5vdUN1dFVmeXFlT2M4c1M4LWlNWjhCMFB3OWxHcXlRNmJmdmVoOGJ4QjY5TFFvNm1Va0V4aHl1S1JPTUJBZUdTRGhlb0xLWFBuaHRFSm5Dcno0UE1tbEFyZHB0cklkaWJRc1FFZjZ1S1FncExQVXhuQkt1V21BWHhaT3hMZ3hB0gGYAUFVX3lxTE1iZ0JNLXFWcmFtRnFtNXhwX2o2Z0hrMm9paGRtS1hKQ2hrakJDdE1ELVp4SWkxZE5NRG9ZNUE5M3VHQktBeUVJNkJBMDYycWVPWFNMVFhNbWFsMXRWeV90ZUhkY0ZZaUpKajMxZVNBWlc5TTEyb2VqYmJZM0dpX3FiMmJVcWNxTER2QUxoc0I2RlVvOVVnM0lw?oc=5",
-    "fecha": "2026-12-31T23:31:00+00:00"
-  },
-  {
-    "titulo": "¡Ni Salma Hayek lo ha conseguido! El propósito de Año Nuevo que lleva años sin cumplir - TVNotas",
-    "fuente": "TVNotas",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcXNwVWN1bFdQaV85ZjZ0M2gtQk1EYzB1dE9UaUNVRDZXYWxiV3QyYlVqZXJCM2VvNWZxLVNIcWx3X2REZDZkLUFORWtKZUx6alJxWkxLOGpILXUwZG1mWlZVaEFwWjdmRHdVV2g0TFBWSlpXTHhVS2JMX1I1R2ZQVUpBcFlqVWhzSHRKQjdQY2F0Zno1ODl4eHYzTWtJLXk30gGuAUFVX3lxTE0zSWJhY3BGVm5Yb0p0TGJHb0l1SUFsU2RJeVhIVVVQS0ZEQUhBam9ULWVfRkVDOG1xVU5CX1pLNW5pTk1DV3NNVFV0MFM5R3Q4VzhidnRPWllDVjM2cHlrWmR2Rk0tcEVKUVJ5TE1uQTFFMFhYNkxmTW9odm9ta1g1RjI0VlBBNkN0S1ZWdmpTdk03eE90b0JzQXNJcUpKaXowNEQtUDlON19YbEp4Zw?oc=5",
-    "fecha": "2026-12-31T23:03:00+00:00"
   },
   {
     "titulo": "Kiefer Sutherland Charged With Misdemeanor Assault and Battery for Alleged Uber Incident",
@@ -42,40 +72,10 @@
     "fecha": "2026-12-31T23:00:00+00:00"
   },
   {
-    "titulo": "¿Por qué hacemos propósitos de Año Nuevo? De Babilonia a México, así nació esta antigua tradición - TVNotas",
-    "fuente": "TVNotas",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUWNkUWQ3anlReVp0OXRiWTlUdmNORUdScndFYjl1SVFsVllhd0NEQnl5cVBqRmlvcndBdzN0STdzSFltS25lY3FRMnZNaVlZbURnNHotM0JibU40MUFJb1pGOGd2c3pVNS1MMU5KSDRPeEVpbjd4c3o4STU2U21tQkVEamhlNTFNSnFCTFkwQU56SEVUamJTR0Nn0gGnAUFVX3lxTE90YTIxX1phSGlaQ1JaRk9JSzRSeG85UkVvOTZTdnk0UXV1cmlSTHE5RXdsMmg4aUFQZEI5QXJLaUJQWVBiWE95YWFWMVA4S2JuR0dtTThBeUNuTzJFUGVzYVdrd2tmVE5WdnFLVjVPRWF0X1JsX1JFWG5JVWdtWUVkUFVja0dVMmtOX0k4OG1PeG43R0hSeVN4RWZIbzI4SlNvRzhYa3A4?oc=5",
-    "fecha": "2026-12-31T22:32:00+00:00"
-  },
-  {
     "titulo": "Where to Watch ‘Dick Clark’s New Year’s Rockin Eve’ Online Free",
     "fuente": "Rolling Stone",
     "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-dick-clark-new-years-rockin-eve-2026-2027-free-stream-1235685275/",
     "fecha": "2026-12-31T22:08:00+00:00"
-  },
-  {
-    "titulo": "Galilea Montijo revela su ritual con lentejas para atraer dinero en Año nuevo: ¡Olvídate de las uvas! VIDEO - TVNotas",
-    "fuente": "TVNotas",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTTFIaHNONmgtcFlieEVMTzhwajlUVDJLX1BsOTU5eUVHSmtrX1pTU191SFY2UXZ3RUYtT09tcjJhX18tRFBRR0E0eWpwcGFubndiZDZ6a256d2NPZnRETFVyOUtvdWdxM1VOMFNaR2lHRVdQY3haS1ZERXU4WGtjT0VxaHZ0bmlPbWNWZzdTWGxUQ0hSbDJNemh1R3BmS3ZFSkpQSjRVUUFoX3BDcFdnZ2VyeC3SAcIBQVVfeXFMTjhsSkEwMVZvZEtuVzZpZURkdG5nTXgwaUJzYktNQ0Zka1ByQmNTZjZfUFVQX2NyaG1mM1dZendnUzRnWDE0TURoMXdDWDdWY1VRMjBXVG9CV2VkbGxHdFBoVE5DYlltZ3BOSGhfZjVlU0dCY25FclAtd296MzQwLXJ0aHEzRXltVHJxUDVtcUxkeVFNU01Wdlo3ZEtGcWh6T21LNjV6WEptWDdXTmRmay1pdVVNQm9CdEg1VktMSl9XLWc?oc=5",
-    "fecha": "2026-12-31T22:02:00+00:00"
-  },
-  {
-    "titulo": "Where to Watch CNN’s New Year’s Eve Special With Anderson Cooper and Andy Cohen",
-    "fuente": "Rolling Stone",
-    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-cnn-new-years-eve-anderson-cooper-andy-cohen-2026-2027-1235684898/",
-    "fecha": "2026-12-31T22:00:00+00:00"
-  },
-  {
-    "titulo": "How to Watch NBC’s 2026 New Year’s Eve Broadcast Online for Free",
-    "fuente": "Rolling Stone",
-    "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/watch-nbc-new-years-eve-special-2026-2027-online-free-stream-1235685303/",
-    "fecha": "2026-12-31T22:00:00+00:00"
-  },
-  {
-    "titulo": "Pablo Lyle: Revelan dónde está detenido por el ICE tras salir de prisión en Florida, ¿en hacinamiento? - TVNotas",
-    "fuente": "TVNotas",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZGQwaXZqMFVhV1ZEMUFtZXRNN0k4Q0ttb3o3UmFMWjdXWER2dmFmRGVVMzJQcEZxZ1BkNHRYcW1QbTJvZ0xuN2NYRnlqdFdwMjVQb1NXVFo0SWZMSWZUV2dUX19tVEI1Vmc5MG1DSkdrRW80R1k1RGo3dHQ0N29RRmc1WC1FZWFneS1zVG5vRXFaSHlMUWVPR3BhSnFkSmhKbkx2Q3FuaVJVVXlhODM4Sk0wa2JWTFh2ME1xQ0ZkY09UWUlQdjdZTUpuYmhUUC1wMFN4QnhLSEhkYTl4U2fSAesBQVVfeXFMTmpHX0hoeDdyZmVYX3BQdnVRWnpEUjk4SDlXcW8yM193SUVObFRZbmFwbUxQNmt0X1NSMGx1MVJJLVllM0xFZjk0bmRSdlROQms5LV9Lc3NtQldNOTFfVDF1Rmgwb3NKU0pKYjl3NzRWdC1BcGJGaWJvdDRxMUZJQnhsaG9qZ3Q3cDlHbFhhcFlNUmVUYW9UblUxYVpMOF9kNW1VX2t3MkEzWWttNVAtY3lLVmEwUEhFbWlTbDhKODhCLVJGa3o2c29lbUpTUG15cW55VDY0MGo4Mng0cFNiN1VnN3dLS1pJTE93VQ?oc=5",
-    "fecha": "2026-12-31T21:50:49+00:00"
   },
   {
     "titulo": "Venga La Alegría, Programa 31 de diciembre 2026 Parte 1: ¡Nos preparamos para el Año Nuevo con recetas, rituales, espectáculos y más! - TV Azteca",
@@ -108,15 +108,15 @@
     "fecha": "2026-12-30T23:40:00+00:00"
   },
   {
+    "titulo": "¡Kristal será mamá y Ricardo llegará al altar en 2027! Así lo predijo Flor Rubio en VLA - TV Azteca",
+    "fuente": "Ventaneando",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMFhydmV5c3c1bGlzTUt0SE5rbGpDNXU2cXZBbktfUWkwZmU2WWZuMlJzOHN0bkM1c3Q4QklteUNNLU9pOGtrdTY0blIyMXBfWHVjcVlGWWFCdF9NMm1GSEJoQXc2WmlEdm1hREN0RTYxTGk4QkRVZ25qZ1kxd0k4blZ6SjA5OExEX2czZFY2YUVJUGZTcW1LcmZaM1AxMl84M3ZxaW1KXzNYZWtwdEpyN0JQR2lXQms1alcxR3lJbWY4V2Vjdnk5eVN2czFFclVnUXhCVQ?oc=5",
+    "fecha": "2026-12-30T20:06:14+00:00"
+  },
+  {
     "titulo": "“¡Todo lo que tengo es mío!”, Leticia Perdigón es firme sobre las cirugías estéticas - TV Azteca",
     "fuente": "Ventaneando",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQjRqd05LWEtBVktMNl9TT1BldGRWLWtZMjFReS1jV1F0RjBrUFlrcUVFUFJna3M0Z3k3Y2ZZMWYzZVBSWTRGeE9XdUpFX0hkT0xxQ1VxQnFRaUZsdUtQal92WUo2MUpERGZGb1ktaFVfV3B3NG1Ec1BlZ2ZZUjc2Wmc4Y3ZIS1ZWRzR0ZDRLekl4N2dEbEhDVEI3WnN0aHlfQWdyeTVUX3hQNWZpemJxdXVUVjRzTS1pT01TRjkyZTA5SlRBNHp4SGhKMU4?oc=5",
     "fecha": "2026-12-30T18:59:43+00:00"
-  },
-  {
-    "titulo": "Pablo Lyle sale de prisión, pero ICE lo detiene - https://www.aztecamichoacan.com/",
-    "fuente": "Ventaneando",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQWR5eEo4QTkxVUZrX0FaLWJrblFITXJTRThhejBJQXdLUHlYVTVxOWRpRy1ESDlRNFMtWjVIMFlnV0JqdEM3dk14Nzllc1Z4VnBYd29BUDk5dHh5LThCVkIwc3R6bXdIdUtreDg1THgtbU1iWmlNc3ZpWUhFZDQ5WXNsc3FIOXU5aG84R2VGdEJkN054RFVR?oc=5",
-    "fecha": "2026-12-30T16:22:45+00:00"
   }
 ]
