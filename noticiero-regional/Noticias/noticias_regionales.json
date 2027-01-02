@@ -19,7 +19,7 @@
     "prioridad": 0,
     "titulo": "Condenan a 90 años de prisión a hombre por secuestro agravado en Abasolo",
     "fecha": "01/01/2027 13:43",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/condenan-a-90-anos-de-prision-a-hombre-por-secuestro-agravado-en-abasolo/",
     "resumen": "Abasolo, Guanajuato.- Un hombre identificado como Ernesto Daniel “N” fue sentenciado a 90 años de prisión por su participación como coautor en el delito de secuestro agravado, luego de que la Fiscalía General del Estado de Guanajuato acreditara su responsabilidad en un caso ocurrido en el municipio de Abasolo. La víctima permanece sin ser localizada …"
   },
@@ -27,7 +27,7 @@
     "prioridad": 0,
     "titulo": "Tres casas y un negocio incendiados en Año Nuevo, en Abasolo",
     "fecha": "01/01/2027 11:31",
-    "fuente": "Notus",
+    "fuente": "Notus página 2",
     "url": "https://notus.com.mx/tres-casas-y-un-negocio-incendiados-en-ano-nuevo-en-abasolo/",
     "resumen": "Abasolo, Guanajuato.- Tres casas y un negocio incendiado, fue el saldo que dejaron los festejos de Año Nuevo en Abasolo. La al parecer fue la causa, así lo informó el cuerpo de Bomberos del municipio. Una de las viviendas afectadas estaba en la calle León, entre Morelos y Guanajuato, donde los bomberos trabajaron desde la …"
   },
@@ -38,14 +38,6 @@
     "fuente": "Notus página 2",
     "url": "https://notus.com.mx/penjamo-enfrentamiento-en-churipitzeo-y-ataque-a-una-vivienda-en-magallanes/",
     "resumen": "Pénjamo, Guanajuato.- Dos hechos armados en comunidades de Pénjamo marcaron la madrugada del 31 de diciembre. Primero suceso Alrededor de las 4:30 de la madrugada, hombres armados en varios vehículos entraron a la comunidad de Churipitzeo y ahí al parecer, hubo un enfrentamiento de entre 20 y 30 minutos con un grupo rival. Después, los …"
-  },
-  {
-    "prioridad": 0,
-    "titulo": "Fue a cobrar una deuda en Abasolo y sigue sin aparecer; dan 90 años de prisión a uno de sus secuestradores",
-    "fecha": "01/01/2027 09:38",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/fue-a-cobrar-una-deuda-en-abasolo-y-sigue-sin-aparecer-dan-90-anos-de-prision-a-uno-de-sus-secuestradores-33793758",
-    "resumen": "La víctima fue citada en una granja el ocho de marzo de 2023; casi cuatro años después, las autoridades continúan su búsqueda"
   },
   {
     "prioridad": 0,
@@ -70,6 +62,30 @@
     "fuente": "Notus página 2",
     "url": "https://notus.com.mx/alan-lopez-martinez-gana-encuesta-interna-del-pan-en-cueramaro/",
     "resumen": "Cuerámaro, Guanajuato.- Alan López Martínez “ganó” la encuesta interna del Partido Acción Nacional en Cuerámaro, según dio a conocer el Comité Directivo Estatal a los aspirantes, con lo que se perfila como candidato a la presidencia municipal en 2027. López Martínez, quien trabaja en el Instituto de Alfabetización y Educación Básica para Adultos (INAEBA), fue …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Reyes Magos visitarán el Zoológico de Irapuato para recibir cartas de los niños",
+    "fecha": "02/01/2027 10:31",
+    "fuente": "Notus",
+    "url": "https://notus.com.mx/reyes-magos-visitaran-el-zoologico-de-irapuato-para-recibir-cartas-de-los-ninos/",
+    "resumen": "Irapuato, Guanajuato.- Los niños de Irapuato tendrán la oportunidad de entregar personalmente sus cartas a los Reyes Magos y tomarse una fotografía con ellos durante su visita al Zoológico de Irapuato (ZooIra), programada para el próximo lunes 4 de enero. El director del parque, Mario Ceja, confirmó que Melchor, Gaspar y Baltazar estarán conviviendo con …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¿Por qué los comerciantes de Irapuato venden más, pero cada vez ganan menos?",
+    "fecha": "02/01/2027 04:18",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/por-que-los-comerciantes-de-irapuato-venden-mas-pero-cada-vez-ganan-menos-33793152",
+    "resumen": "Canaco anticipa que las dificultades económicas podrían extenderse durante los primeros tres meses de 2027, tanto para comerciantes como para las familias"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "“Que no solamente quede una foto”, pide Coparmex que candidatos de Irapuato y Salamanca dejen por escrito sus promesas",
+    "fecha": "02/01/2027 04:14",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/que-no-solamente-quede-una-foto-pide-coparmex-que-candidatos-de-irapuato-y-salamanca-dejen-por-escrito-sus-promesas-33793117",
+    "resumen": "Fernando González López llamó a los partidos políticos a postular personas con capacidad para gobernar y a los aspirantes a presentar soluciones a los problemas de ambos municipios"
   },
   {
     "prioridad": 2,
@@ -126,29 +142,5 @@
     "fuente": "Periódico Correo",
     "url": "https://periodicocorreo.com.mx/vida-publica/2027/jan/01/guanajuato-inicia-2027-con-danos-en-calidad-del-aire-en-irapuato-es-extremadamente-mala-175144.html",
     "resumen": "Las celebraciones y fiestas de fin de año ocasionaron un impacto en la calidad del aire en Guanajuato, por lo que autoridades piden tomar precauciones"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Inicia Irapuato 2027 con dos homicidios en comunidades rurales",
-    "fecha": "01/01/2027 09:54",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/policiaca/inicia-irapuato-2027-con-dos-homicidios-en-comunidades-rurales-33793958",
-    "resumen": "Un hombre fue localizado con los pies atados en Venado de San Lorenzo y otro fue asesinado a balazos mientras convivía con su familia en Carrizal Grande"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "“Dicen que el PRIAN no existe, pero en Irapuato ya es una realidad”, dice Eliane Hernández",
-    "fecha": "01/01/2027 07:04",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/dicen-que-el-prian-no-existe-pero-en-irapuato-ya-es-una-realidad-dice-eliane-33792189",
-    "resumen": "La aspirante de Movimiento Ciudadano a la alcaldía acusó al PAN de abandonar sus principios para conservar el poder"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato recibe 2027 con mala calidad del aire tras una noche de pirotecnia y fogatas",
-    "fecha": "01/01/2027 06:17",
-    "fuente": "El Sol de Irapuato",
-    "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-recibe-2027-con-mala-calidad-del-aire-tras-una-noche-de-pirotecnia-y-fogatas-33791591",
-    "resumen": "Las partículas PM2.5, capaces de penetrar profundamente en los pulmones, alcanzaron una concentración de 61 microgramos por metro cúbico durante la mañana"
   }
 ]
