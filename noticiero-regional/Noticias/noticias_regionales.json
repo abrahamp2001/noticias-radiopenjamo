@@ -1,6 +1,14 @@
 [
   {
     "prioridad": 0,
+    "titulo": "Cierra diciembre con 10 ataques en Pénjamo; dejan 11 muertos y varios heridos",
+    "fecha": "01/01/2027 18:40",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/municipios/2027/jan/01/cierra-diciembre-con-10-ataques-en-penjamo-dejan-11-muertos-y-varios-heridos-175169.html",
+    "resumen": "Al menos 10 ataques armados se suscitaron en el municipio de Pénjamo, dejando como saldo once personas sin vida y varias heridas"
+  },
+  {
+    "prioridad": 0,
     "titulo": "Uso de pirotécnia ocasiona incendios en tres casas y un negocio de Abasolo; reportan pérdidas materiales",
     "fecha": "01/01/2027 14:19",
     "fuente": "Periódico Correo",
@@ -48,12 +56,36 @@
     "resumen": "Irapuato, Guanajuato.- Irapuato empezó 2027 con la peor calidad del aire de Guanajuato. El Sistema de Monitoreo de la Calidad del Aire del estado lo ubicó en la categoría de extremadamente mala. Con corte a las 10:25, Celaya, León y Silao estaban en categoría muy mala; Salamanca, Abasolo y San Miguel de Allende registraban mala …"
   },
   {
+    "prioridad": 0,
+    "titulo": "Gemelitas reciben el 2027 en Irapuato; nacieron con apenas dos minutos de diferencia",
+    "fecha": "01/01/2027 11:03",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/gemelitas-reciben-el-2027-en-irapuato-nacieron-con-apenas-dos-minutos-de-diferencia-33793773",
+    "resumen": "Las pequeñas, originarias de Abasolo, llegaron al mundo este 1 de enero en el Hospital Materno Infantil de Irapuato, a las 10:34 y 10:36 de la mañana. Su madre ingresó con trabajo de parto expulsivo y fue atendida mediante cesárea; el personal médico reportó que ambas bebés se encuentran en buenas condiciones."
+  },
+  {
     "prioridad": 1,
     "titulo": "Alan López Martínez gana encuesta interna del PAN en Cuerámaro",
     "fecha": "01/01/2027 11:09",
     "fuente": "Notus página 2",
     "url": "https://notus.com.mx/alan-lopez-martinez-gana-encuesta-interna-del-pan-en-cueramaro/",
     "resumen": "Cuerámaro, Guanajuato.- Alan López Martínez “ganó” la encuesta interna del Partido Acción Nacional en Cuerámaro, según dio a conocer el Comité Directivo Estatal a los aspirantes, con lo que se perfila como candidato a la presidencia municipal en 2027. López Martínez, quien trabaja en el Instituto de Alfabetización y Educación Básica para Adultos (INAEBA), fue …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Se incendia camioneta en taller mecánico de Irapuato",
+    "fecha": "01/01/2027 19:30",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/seguridad/2027/jan/01/se-incendia-camioneta-en-taller-mecanico-de-irapuato-175173.html",
+    "resumen": "La tarde de este viernes después de las 3 de la tarde ocurrió el incendio en la zona sur de Irapuato sobre el bulevar San Roque"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "Comité de la carretera San Miguel de Allende-Los Rodríguez teme que la salida de la delegada de la SICT frene la obra",
+    "fecha": "01/01/2027 16:43",
+    "fuente": "Periódico Correo",
+    "url": "https://periodicocorreo.com.mx/san-miguel/2027/jan/01/comite-de-la-carretera-san-miguel-de-allende-los-rodriguez-teme-que-la-salida-de-la-delegada-de-la-sict-frene-la-obra-175162.html",
+    "resumen": "Concepción López Hernández señaló que los trabajos avanzan lentos y que la fecha prometida de conclusión es el 30 de enero; preocupa que Irma Leticia González deje la delegación estatal para contender por la alcaldía de Irapuato tras su designación en Morena"
   },
   {
     "prioridad": 2,
@@ -70,6 +102,14 @@
     "fuente": "Notus",
     "url": "https://notus.com.mx/asesinan-a-2-personas-en-carrizal-grande-de-irapuato/",
     "resumen": "Irapuato, Guanajuato.- Dos personas fueron asesinadas y sus cuerpos fueron “abandonado”, en el poblado de Carrizal Grande. Una de las víctimas fue identificado como Nico. Según la información que se dio a conocer en el sitio en el acceso carretero hacia Carrizal Grande, fue encontrado el cuerpo de una persona embolsada, esto al parecer en …"
+  },
+  {
+    "prioridad": 2,
+    "titulo": "¿Tu hijo se enoja cuando le quitas el celular? Estas son las señales que debes atender",
+    "fecha": "01/01/2027 11:47",
+    "fuente": "El Sol de Irapuato",
+    "url": "https://oem.com.mx/elsoldeirapuato/local/tu-hijo-se-enoja-cuando-le-quitas-el-celular-estas-son-las-senales-que-debes-atender-33791851",
+    "resumen": "Cambios repentinos de humor, ansiedad y dificultades para aceptar límites son algunas de las reacciones que pueden presentar niños y adolescentes al quedarse sin el teléfono. En Irapuato, Mauricio Laguna Belmonte advierte que estos conflictos también llegan a las aulas"
   },
   {
     "prioridad": 2,
@@ -102,53 +142,5 @@
     "fuente": "El Sol de Irapuato",
     "url": "https://oem.com.mx/elsoldeirapuato/local/irapuato-recibe-2027-con-mala-calidad-del-aire-tras-una-noche-de-pirotecnia-y-fogatas-33791591",
     "resumen": "Las partículas PM2.5, capaces de penetrar profundamente en los pulmones, alcanzaron una concentración de 61 microgramos por metro cúbico durante la mañana"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "¿Ya tienes listos los calzones para recibir el año nuevo?",
-    "fecha": "31/12/2026 17:21",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/ya-tienes-listos-los-calzones-para-recibir-el-ano-nuevo/",
-    "resumen": "Irapuato, Guanajuato.- Ya sea por superstición o por simple gusto, los calzones rojos y amarillos son los más buscados para recibir el Año Nuevo, pues son los colores que se relacionan con los deseos de encontrar el amor y mejorar la economía. Nos dimos una vuelta por el centro de la ciudad de Irapuato y …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Año Nuevo en Irapuato: cuidado con las multas de hasta 17 mil pesos",
-    "fecha": "31/12/2026 17:17",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/ano-nuevo-en-irapuato-cuidado-con-las-multas-de-hasta-17-mil-pesos/",
-    "resumen": "Irapuato, Guanajuato.- Conoce el costo de las multas por manejar en estado de ebriedad, andar en motocicleta sin casco y conducir a exceso de velocidad de acuerdo con Joel Reyes Meza, un oficial de tránsito de Irapuato. Este 31 de diciembre, algunas personas buscarán despedir el 2026 brindando con la familia o los amigos y …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "“Aquí se viene a competir”: llegan refuerzos al Club Irapuato",
-    "fecha": "31/12/2026 16:46",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/aqui-se-viene-a-competir-llegan-refuerzos-al-club-irapuato/",
-    "resumen": "Irapuato, Guanajuato.– El Club Irapuato anunció la incorporación de cinco nuevos jugadores que se suman a las filas de la Trinca, como parte de los movimientos del equipo para fortalecer su plantilla y buscar el campeonato. El conjunto fresero dio la bienvenida a Efraín Jr. González, Aldo Uriel Serna López, Mauricio Aguilar Renovales, Francisco Negrete …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "¿Cuándo juega la Trinca? Comienza la segunda vuelta de la Liga Premier 2026-2027",
-    "fecha": "31/12/2026 16:39",
-    "fuente": "Notus página 2",
-    "url": "https://notus.com.mx/cuando-juega-la-trinca-comienza-la-segunda-vuelta-de-la-liga-premier-2026-2027/",
-    "resumen": "Irapuato, Guanajuato.- El Club Irapuato presentó el calendario que tendrá durante la segunda vuelta de la temporada 2026-2027 de la Liga Premier, en la que buscará cerrar de la mejor manera la fase regular y mantenerse en la pelea por sus objetivos deportivos. La actividad para el conjunto fresero comenzará el próximo 11 de enero, …"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Fuentes danzarinas y juegos despiden la Navidad en Irapuato",
-    "fecha": "31/12/2026 16:25",
-    "fuente": "Periódico Correo",
-    "url": "https://periodicocorreo.com.mx/irapuato/2026/dec/31/fuentes-danzarinas-y-juegos-despiden-la-navidad-en-irapuato-175126.html",
-    "resumen": "En el Centro Histórico de Irapuato, la Villa Navideña conserva sus juegos, fuentes danzarinas y campaña de juguetes durante los últimos días"
-  },
-  {
-    "prioridad": 2,
-    "titulo": "Irapuato registra disminución de homicidios dolosos",
-    "fecha": "31/12/2026 16:17",
-    "fuente": "Notus página 3",
-    "url": "https://notus.com.mx/irapuato-registra-disminucion-de-homicidios-dolosos/",
-    "resumen": "Irapuato, Guanajuato.- La Secretaría de Seguridad de Irapuato registro una disminución de 41 por ciento en homicidio doloso durante noviembre de este año respecto al mismo mes de 2025. El Observatorio Ciudadano Irapuato Cómo Vamos documentó 33 víctimas. La dependencia municipal señaló que las cifras del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública (SESNSP), …"
   }
 ]
